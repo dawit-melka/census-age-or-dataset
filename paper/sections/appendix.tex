@@ -1,0 +1,22 @@
+\section{Leakage and metric tests}
+\label{app:tests}
+The evaluation code (\texttt{scripts/evalkit.py}) is covered by unit tests (\texttt{tests/test\_evalkit.py}) that run on synthetic data with known structure:
+(i) every split regime yields disjoint training and test donors and assigns every donor to exactly one test fold, and LOCO folds never share a collection;
+(ii) fitted preprocessing is a function of training rows only: replacing all test-row features by extreme values (or, for count data, by counts drawn with a 100-fold higher mean) leaves predictions for training donors unchanged, both for the PCA and for the HVG-selection pipelines;
+(iii) imputation uses training-fold means;
+(iv) under LOCO the dataset prior reduces to the global training mean;
+(v) when features encode only collection identity, pooled correlation is inflated (in the simulation $r > 0.4$) while the within-collection meta-analytic correlation is near zero ($|\rho| < 0.15$) under both donor and LOCO splits;
+(vi) when features contain a true age signal, the within-collection correlation recovers it under LOCO;
+(vii) the DerSimonian--Laird implementation reproduces homogeneous and heterogeneous reference cases; and
+(viii) the closed-form ridge path matches \texttt{scikit-learn}. All tests pass.
+
+\section{Deviations from the pre-registered plan}
+\label{app:deviations}
+\begin{enumerate}
+  \item \textbf{Brain collections.} The plan listed 11 qualifying brain collections; after the pre-specified cortex criterion ($\ge$50\% cortical cells) the primary brain cohort comprises \NdonorsBrain{} donors from \NcollBrain{} collections. The donor count matches the plan.
+  \item \textbf{Fit-free audit values.} The collection $\eta^2$ values in the plan were computed on all qualifying collections before the primary exclusions; values on the primary cohort are reported in the main text (blood \EtaBlood, brain \EtaBrain, lung \EtaLung).
+  \item \textbf{Cell-level regimes.} To bound memory, the cell-level regimes (R0, R0g) use up to 30 sampled cells per donor for embeddings and 10 for expression, rather than all sampled cells.
+  \item \textbf{Learning curves.} To bound compute, the ridge penalty in the learning-curve analysis was fixed at the value selected in the corresponding full LOCO fold instead of being re-tuned for every subsample; all preprocessing was refitted on each subsample.
+  \item \textbf{Permutation test.} Because all preprocessing is label-free, transformed fold matrices were computed once and reused across permutations. This is mathematically identical to refitting and was done for speed.
+  \item \textbf{Geneformer coverage.} Census Geneformer embeddings exist only for datasets present in release \texttt{2025-01-30}; most AIDA cells and all PsychAD cells lack them. The Geneformer audit therefore uses much smaller donor subsets than planned (\cref{sec:geneformer}).
+\end{enumerate}
