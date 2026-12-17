@@ -1,0 +1,29 @@
+\begin{table}[t]\centering\scriptsize
+\caption{Meta-analysis details for the primary endpoint (leave-one-collection-out, within-collection Spearman $\rho$). Pooled over collections with $\ge$10 donors: number of collections $k$, heterogeneity $I^2$, DerSimonian--Laird estimate with Hartung--Knapp--Sidik--Jonkman (HKSJ) 95\% CI and 95\% prediction interval (PI) for a new collection. Pre-registered headline pool ($\ge$40 donors; in brain and lung a single collection) with its within-collection permutation $p$ (one-sided, 200 permutations, minimum 0.005), and the pool of collections with 10--39 donors.}\label{tab:meta}
+\begin{tabular}{llrrrrrrrr}\toprule
+& & \multicolumn{5}{c}{All collections $\ge$10 donors} & \multicolumn{2}{c}{$\ge$40 donors} & 10--39\\\cmidrule(lr){3-7}\cmidrule(lr){8-9}\cmidrule(lr){10-10}
+Tissue & Features & $k$ & $I^2$ & $\rho$ & HKSJ 95\% CI & 95\% PI & $\rho$ ($k$) & $p_{\text{perm}}$ & $\rho$ ($k$)\\\midrule
+Blood & scVI & 8 & 53\% & 0.37 & [0.22, 0.51] & [0.13, 0.57] & 0.37 (4) & 0.005 & 0.23 (4)\\
+ & TF-Sapiens & 8 & 19\% & 0.43 & [0.36, 0.50] & [0.32, 0.53] & 0.42 (4) & 0.005 & 0.58 (4)\\
+ & TF-Exemplar & 8 & 51\% & 0.42 & [0.29, 0.54] & [0.20, 0.60] & 0.40 (4) & 0.005 & 0.50 (4)\\
+ & HVG pseudobulk & 8 & 46\% & 0.48 & [0.36, 0.58] & [0.29, 0.63] & 0.48 (4) & 0.005 & 0.59 (4)\\
+ & Random projection & 8 & 56\% & 0.25 & [0.11, 0.38] & [-0.02, 0.48] & 0.22 (4) & 0.005 & 0.41 (4)\\
+ & Composition & 8 & 64\% & 0.01 & [-0.17, 0.19] & [-0.30, 0.32] & 0.09 (4) & 0.005 & -0.38 (4)\\
+ & QC only & 8 & 73\% & 0.03 & [-0.21, 0.26] & [-0.34, 0.39] & 0.12 (4) & 0.005 & -0.31 (4)\\
+\midrule
+Brain & scVI & 8 & 40\% & 0.52 & [0.31, 0.68] & [0.07, 0.79] & 0.63 (1) & 0.005 & 0.45 (7)\\
+ & TF-Sapiens & 8 & 46\% & 0.51 & [0.29, 0.68] & [-0.00, 0.81] & 0.67 (1) & 0.005 & 0.43 (7)\\
+ & TF-Exemplar & 8 & 48\% & 0.48 & [0.25, 0.66] & [-0.06, 0.80] & 0.66 (1) & 0.005 & 0.41 (7)\\
+ & HVG pseudobulk & 8 & 31\% & 0.59 & [0.43, 0.72] & [0.25, 0.80] & 0.68 (1) & 0.005 & 0.53 (7)\\
+ & Random projection & 8 & 34\% & 0.24 & [-0.01, 0.47] & [-0.20, 0.60] & 0.23 (1) & 0.005 & 0.24 (7)\\
+ & Composition & 8 & 72\% & -0.04 & [-0.39, 0.32] & [-0.75, 0.71] & -0.29 (1) & 1.000 & 0.02 (7)\\
+ & QC only & 8 & 0\% & 0.11 & [-0.01, 0.23] & [-0.02, 0.23] & 0.12 (1) & 0.010 & 0.07 (7)\\
+\midrule
+Lung & scVI & 6 & 0\% & 0.16 & [-0.06, 0.37] & [-0.07, 0.38] & 0.05 (1) & 0.289 & 0.29 (5)\\
+ & TF-Sapiens & 6 & 0\% & 0.15 & [-0.07, 0.36] & [-0.08, 0.37] & 0.09 (1) & 0.194 & 0.22 (5)\\
+ & TF-Exemplar & 6 & 0\% & 0.26 & [0.05, 0.45] & [0.03, 0.47] & 0.27 (1) & 0.015 & 0.26 (5)\\
+ & HVG pseudobulk & 6 & 0\% & 0.35 & [0.14, 0.52] & [0.12, 0.53] & 0.30 (1) & 0.010 & 0.39 (5)\\
+ & Random projection & 6 & 0\% & 0.10 & [-0.11, 0.31] & [-0.13, 0.33] & 0.23 (1) & 0.020 & -0.04 (5)\\
+ & Composition & 6 & 0\% & -0.12 & [-0.33, 0.10] & [-0.34, 0.12] & -0.15 (1) & 0.905 & -0.09 (5)\\
+ & QC only & 6 & 16\% & -0.25 & [-0.47, 0.01] & [-0.57, 0.15] & -0.42 (1) & 1.000 & -0.10 (5)\\
+\bottomrule\end{tabular}\end{table}

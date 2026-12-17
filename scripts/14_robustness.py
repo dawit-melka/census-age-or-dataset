@@ -25,7 +25,7 @@ df[["tag", "tissue", "feature", "n", "n_collections", "mae", "r", "skill_vs_b0",
     f"{R}/results/metrics/robustness_summary.csv", index=False)
 L = ["\\begin{table}[t]\\centering\\scriptsize",
      "\\caption{Ablations and robustness analyses. Entries are the within-held-out-collection Spearman $\\rho$ under leave-one-collection-out evaluation, "
-     "random-effects pooled over collections with $\\ge$10 donors; -- = not applicable or not run. TF-S/TF-E: TranscriptFormer Sapiens/Exemplar.}\\label{tab:robust}",
+     "random-effects pooled over collections with $\\ge$10 donors; -- = not applicable or not run. TF-S/TF-E: TranscriptFormer Sapiens/Exemplar. In A4 the QC column is QC plus composition; A4 was not run for HVG pseudobulk. A3 applies to pseudobulk only. Rb3 excludes all brain donors aged 89 or older.}\\label{tab:robust}",
      "\\begin{tabular}{ll" + "r" * len(FEATS) + "}\\toprule", "Tissue & Variant & " + " & ".join(HDR) + "\\\\\\midrule"]
 for t in ["blood", "brain", "lung"]:
     first = True

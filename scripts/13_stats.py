@@ -58,7 +58,10 @@ for t in TISSUES:
     g = d.groupby("collection_name").age; eta = ((g.transform("mean") - d.age.mean()) ** 2).sum() / ((d.age - d.age.mean()) ** 2).sum()
     T = t.capitalize(); M(f"Ndonors{T}", len(d), "{:,}"); M(f"Ncoll{T}", d.collection_name.nunique(), "{}"); M(f"Eta{T}", eta)
     M(f"AgeMean{T}", d.age.mean(), "{:.1f}"); M(f"AgeSD{T}", d.age.std(), "{:.1f}")
-M("NdonorsTotal", tot_d, "{:,}"); M("NcollTotal", tot_c, "{}"); M("NdupBrain", cs["brain"]["duplicates_dropped"], "{}")
+M("NdonorsTotal", tot_d, "{:,}"); M("NcollTotal", tot_c, "{}");
+alld = pd.concat([ek.load_donors(t) for t in TISSUES]); M("NcollDistinct", alld.collection_name.nunique(), "{}")
+M("NdonorsDistinct", alld.drop_duplicates(["collection_name", "donor_id"]).shape[0], "{:,}")
+M("NdupBrain", cs["brain"]["duplicates_dropped"], "{}")
 met = pd.concat([pd.read_csv(f"{R}/results/metrics/main__{t}.csv") for t in TISSUES])
 REG = {"R0": "Cell", "R0g": "CellG", "R1": "Don", "R2": "Loco"}
 abbr = {"geneformer": "GF", "scvi": "Scvi", "tf_sapiens": "TFS", "tf_exemplar": "TFE", "hvg": "HVG", "randproj": "RP", "composition": "Comp", "qc": "QC"}
@@ -100,17 +103,28 @@ for t in TISSUES:
     if not os.path.exists(p): continue
     g = pd.read_csv(p); pc = pd.read_csv(f"{R}/results/metrics/geneformer_per_collection__{t}.csv")
     T = t.capitalize(); M(f"GF{T}N", int(g.n.iloc[0]), "{:,}"); M(f"GF{T}K", int(g.wc_k_all.iloc[0]), "{}")
+    go = f"{R}/results/oof/geneformer_{t}__geneformer.parquet"
+    if os.path.exists(go): M(f"GF{T}Kall", pd.read_parquet(go).collection.nunique(), "{}")
     M(f"GF{T}Unseen", int(pc[(pc.seen == False) & (pc.n >= 10)].collection.nunique()), "{}")
     for _, r in g.iterrows(): M(f"GF{T}{abbr[r.feature]}WC", r.wc_rho_all); M(f"GF{T}{abbr[r.feature]}MAE", r.mae, "{:.1f}")
 # within-collection probes (k = 50 training donors, mean over repeats)
-WCN = {"AIDA": "Aida", "eQTL": "Onek", "lupus": "Lupus", "Multi-omic profiling": "Sound", "Population-scale": "Psych"}
-for t in ["blood", "brain"]:
+WCN = {"AIDA": "Aida", "eQTL": "Onek", "lupus": "Lupus", "Multi-omic profiling": "Sound", "Population-scale": "Psych", "Human Lung Cell Atlas": "Hlca"}
+for t in ["blood", "brain", "lung"]:
     p = f"{R}/results/metrics/within_collection__{t}.csv"
     if not os.path.exists(p): continue
     w = pd.read_csv(p); w = w[(w.k == 50) | w.k.isna()].groupby(["collection", "feature"]).rho.mean().reset_index()
     for _, r in w.iterrows():
         nm = next((v for s_, v in WCN.items() if s_ in r.collection), None)
         if nm and r.feature in abbr: M(f"Within{nm}{abbr[r.feature]}", r.rho)
+
+# H3 support per PCA dimension: collections where scVI < TF-Sapiens and scVI < HVG
+wall = pd.concat([pd.read_csv(f"{R}/results/metrics/within_collection__{t}.csv") for t in TISSUES if os.path.exists(f"{R}/results/metrics/within_collection__{t}.csv")])
+gk = wall.groupby(["collection", "feature", "k"]).rho.mean().reset_index()
+KW = {10: "Ten", 20: "Twenty", 50: "Fifty"}
+for k, nm in KW.items():
+    s_ = gk[gk.k == k].pivot(index="collection", columns="feature", values="rho")
+    M(f"HthreeSupport{nm}", int(((s_.scvi < s_.tf_sapiens) & (s_.scvi < s_.hvg)).sum()), "{}"); M("HthreeColls", len(s_), "{}")
+
 # learning curves
 NW = {25: "Tf", 50: "Fifty", 100: "Hundred", 200: "Twohundred", 400: "Fourhundred"}
 for t in ["blood", "brain"]:
@@ -132,14 +146,27 @@ with open(f"{GEN}/macros.tex", "w") as fh:
 print(f"{len(mac)} macros written")
 
 # ---------------- tables
+def assay_label(assays):
+    """Compact, untruncated assay label: 10x chemistries grouped by end, other assays abbreviated."""
+    import re
+    ABBR = {"particle-templated instant partition sequencing": "PIP-seq", "ScaleBio single cell RNA sequencing": "ScaleBio",
+            "BD Rhapsody Targeted mRNA": "BD Rhapsody"}
+    tenx, other = {}, set()
+    for a in set(assays.astype(str)):
+        m = re.match(r"10x (3|5)' (v\d|transcription profiling)$", a)
+        if m: tenx.setdefault(m.group(1), set()).add(m.group(2).replace("transcription profiling", "n.s.")); continue
+        other.add(ABBR.get(a, a))
+    lab = [f"10x {k}$'$ " + "/".join(sorted(v)) for k, v in sorted(tenx.items())] + sorted(other)
+    return "; ".join(lab)
+
 def tab_cohort():
     rows = []
     for t in TISSUES:
         d = ek.load_donors(t); sa = pd.read_parquet(f"{R}/data/sample_{t}.parquet", columns=["donor_unit"]); ns = sa.donor_unit.isin(d.donor_unit).sum()
         for c, g in sorted(d.groupby("collection_name"), key=lambda x: -len(x[1])):
-            rows.append((t.capitalize(), ek.short_name(c, 34), len(g), f"{g.age.mean():.1f}", f"{g.age.std():.1f}", f"{int(g.age.min())}--{int(g.age.max())}", ", ".join(sorted(set(g.assay)))[:28]))
-    L = ["\\begin{table}[t]\\centering\\scriptsize", "\\caption{Primary cohort: collections, donors and age distribution (Census 2025-11-08). Brain is restricted to donors with $\\ge$50\\% cortical cells.}\\label{tab:cohort}",
-         "\\begin{tabular}{llrrrll}\\toprule Tissue & Collection & Donors & Mean age & SD & Range & Assay(s)\\\\\\midrule"]
+            rows.append((t.capitalize(), ek.short_name(c, 34) + ("$^\\dagger$" if "Tissue immune" in ek.short_name(c, 34) else ""), len(g), f"{g.age.mean():.1f}", f"{g.age.std():.1f}", f"{int(g.age.min())}--{int(g.age.max())}", assay_label(g.assay)))
+    L = ["\\begin{table}[t]\\centering\\scriptsize", "\\caption{Primary cohort: collections, donors and age distribution (Census 2025-11-08). Brain is restricted to donors with $\\ge$50\\% cortical cells. $^\\dagger$The same 12 donors contribute to blood and lung. n.s.: chemistry version not specified.}\\label{tab:cohort}",
+         "\\setlength{\\tabcolsep}{4pt}\\begin{tabular}{llrrrl>{\\raggedright\\arraybackslash}p{3.6cm}}\\toprule Tissue & Collection & Donors & Mean age & SD & Range & Assay(s)\\\\\\midrule"]
     last = None
     for r in rows:
         if last and r[0] != last: L.append("\\midrule")
@@ -147,7 +174,7 @@ def tab_cohort():
     L += ["\\bottomrule\\end{tabular}\\end{table}"]; open(f"{GEN}/table_cohort.tex", "w").write("\n".join(L))
 
 def tab_main():
-    L = ["\\begin{table}[t]\\centering\\scriptsize", "\\caption{Donor-level results under donor 5-fold (R1) and leave-one-collection-out (R2) evaluation. Skill is relative to the dataset prior B0 (negative = worse than predicting each collection's mean training age; under R2, the training mean). WC $\\rho$: within-held-out-collection Spearman correlation, random-effects pooled over collections with $\\ge$10 donors [95\\% CI]. $p_{\\text{perm}}$: within-collection permutation test (200 permutations), BH-adjusted $q$ in parentheses.}\\label{tab:main}",
+    L = ["\\begin{table}[t]\\centering\\scriptsize", "\\caption{Donor-level results under donor 5-fold (R1) and leave-one-collection-out (R2) evaluation. Skill is relative to the dataset prior B0 (negative = worse than predicting each collection's mean training age; under R2, the training mean). WC $\\rho$: within-held-out-collection Spearman correlation, random-effects pooled over collections with $\\ge$10 donors [95\\% CI]. Values in parentheses: BH-adjusted $q$ of the one-sided within-collection permutation test (200 permutations; minimum attainable $p=0.005$). MAE in years.}\\label{tab:main}",
          "\\begin{tabular}{llrrrrrrl}\\toprule", "& & \\multicolumn{3}{c}{R1: donor 5-fold} & \\multicolumn{4}{c}{R2: leave-one-collection-out}\\\\\\cmidrule(lr){3-5}\\cmidrule(lr){6-9}",
          "Tissue & Features & MAE & $r$ & $R^2$ & MAE & $r$ & Skill & WC $\\rho$ [95\\% CI] ($q$)\\\\\\midrule"]
     for t in TISSUES:

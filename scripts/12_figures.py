@@ -167,11 +167,17 @@ def fig6():
         ax.scatter(s.mae, y + off, color=[FAM_COL[FFAM[f]] for f in feats], s=22, marker="o" if k == 0 else "s", zorder=3)
         ax.scatter(s.mae_recal, y + off, facecolors="none", edgecolors=[FAM_COL[FFAM[f]] for f in feats], s=22, marker="o" if k == 0 else "s", zorder=3)
         for yi, a, b in zip(y + off, s.mae, s.mae_recal): ax.plot([b, a], [yi, yi], color=GRID, linewidth=1.5, zorder=1)
+    nullp = f"{ek.ROOT}/results/metrics/supp_transfer_null.csv"
+    if os.path.exists(nullp):
+        nl = pd.read_csv(nullp)
+        for _, r in nl.iterrows():
+            ax.axvline(r.mae_null_recal, color=TEXT2, linewidth=0.8, linestyle=":" if r.source == "OneK1K" else "--", zorder=0)
     ax.set_yticks(y); ax.set_yticklabels([FNAME[f] for f in feats]); ax.set_xlabel("MAE in target cohort (years)")
     ax.set_title("a  Cross-cohort transfer (blood, ages 21–77)", loc="left"); ax.grid(axis="y", visible=False)
     from matplotlib.lines import Line2D
     ax.legend(handles=[Line2D([], [], marker="o", ls="", color=TEXT2, label="OneK1K → AIDA"), Line2D([], [], marker="s", ls="", color=TEXT2, label="AIDA → OneK1K"),
-                       Line2D([], [], marker="o", ls="", markerfacecolor="none", markeredgecolor=TEXT2, label="after 10% recalibration")], fontsize=6, loc="lower right")
+                       Line2D([], [], marker="o", ls="", markerfacecolor="none", markeredgecolor=TEXT2, label="after 10% recalibration"),
+                       Line2D([], [], color=TEXT2, ls=":", lw=0.8, label="null recal. (AIDA)"), Line2D([], [], color=TEXT2, ls="--", lw=0.8, label="null recal. (OneK1K)")], fontsize=6, loc="lower right")
     ax = axes[1]
     for t, ls in [("blood", "-"), ("brain", "--")]:
         p = f"{ek.ROOT}/results/metrics/learning_curve__{t}.csv"
