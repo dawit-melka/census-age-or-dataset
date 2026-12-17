@@ -1,7 +1,0 @@
-census version info:    soma_joinid                   label       value
-0            0   census_schema_version       2.4.0
-1            1       census_build_date  2025-11-08
-2            2  dataset_schema_version       7.0.0
-3            3        total_cell_count   217768036
-4            4       unique_cell_count   125463259
-mus_musculus cells scanned: 17673096 rows: 1853

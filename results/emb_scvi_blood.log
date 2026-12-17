@@ -1,7 +1,0 @@
-blood/scvi: 10,000/535,229 6s
-blood/scvi: 110,000/535,229 19s
-blood/scvi: 210,000/535,229 26s
-blood/scvi: 310,000/535,229 50s
-blood/scvi: 410,000/535,229 105s
-blood/scvi: 510,000/535,229 124s
-DONE blood/scvi: cells=535,229 found=535,229 groups=15945 in 136s
