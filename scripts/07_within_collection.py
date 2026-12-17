@@ -23,4 +23,7 @@ for feat in feats:
             g = pd.DataFrame(rows); g = g[(g.feature == feat) & (g.collection == c) & (g.k.fillna(0).astype(int) == (k or 0))]
             print(f"{T} {feat} k={k} {c[:45]} n={len(idx)} rho={g.rho.mean():.3f}±{g.rho.std():.3f} MAE={g.mae.mean():.2f} (null {g.mae_null.mean():.2f})", flush=True)
 os.makedirs(f"{ek.ROOT}/results/metrics", exist_ok=True)
-pd.DataFrame(rows).to_csv(f"{ek.ROOT}/results/metrics/within_collection__{T}.csv", index=False)
+out = f"{ek.ROOT}/results/metrics/within_collection__{T}.csv"
+old = pd.read_csv(out) if os.path.exists(out) else pd.DataFrame(); new = pd.DataFrame(rows)
+if len(old): old = old[~old.feature.isin(new.feature)]
+pd.concat([old, new], ignore_index=True).to_csv(out, index=False)

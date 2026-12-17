@@ -24,4 +24,7 @@ for feat in feats:
                  intercept=icpt, gap_age_corr=stats.pearsonr(yt, pred - yt)[0], mae_recal=rec[:, 0].mean(), mae_raw_same_split=rec[:, 1].mean(),
                  mean_age_src=y[tr].mean(), mean_age_tgt=yt.mean())
         rows.append(m); print({k: (round(v, 3) if isinstance(v, float) else v) for k, v in m.items()}, flush=True)
-pd.DataFrame(rows).to_csv(f"{ek.ROOT}/results/metrics/transfer__blood.csv", index=False)
+out = f"{ek.ROOT}/results/metrics/transfer__blood.csv"
+old = pd.read_csv(out) if os.path.exists(out) else pd.DataFrame(); new = pd.DataFrame(rows)
+if len(old): old = old[~old.feature.isin(new.feature)]
+pd.concat([old, new], ignore_index=True).to_csv(out, index=False)
