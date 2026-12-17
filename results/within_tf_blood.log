@@ -2686,3 +2686,196 @@ blood tf_sapiens k=20 Multi-omic profiling reveals age-related immu n=52 rho=0.6
   self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
 /home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
   self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+blood tf_sapiens k=50 Single-cell eQTL mapping identifies cell type n=976 rho=0.612±0.010 MAE=9.94 (null 12.73)
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
+/home/user/aging-research/scripts/evalkit.py:121: RuntimeWarning: Mean of empty slice
+  self.impute_ = np.nanmean(X, 0); self.impute_[np.isnan(self.impute_)] = 0.0
