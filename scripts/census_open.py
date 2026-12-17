@@ -10,6 +10,8 @@ TILEDB_CFG = {
     "vfs.s3.proxy_host": _px.hostname,
     "vfs.s3.proxy_port": str(_px.port),
     "vfs.s3.ca_file": "/root/.ccr/ca-bundle.crt",
+    "soma.init_buffer_bytes": str(256 * 1024**2),
+    "sm.mem.total_budget": str(6 * 1024**3),
 }
 def open_census():
     return cellxgene_census.open_soma(uri=URI, tiledb_config=TILEDB_CFG)

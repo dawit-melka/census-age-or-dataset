@@ -1,0 +1,135 @@
+cell_type,cells
+"naive thymus-derived CD4-positive, alpha-beta T cell",2062008
+"central memory CD4-positive, alpha-beta T cell",1384464
+"CD14-positive, CD16-negative classical monocyte",1190255
+"CD16-positive, CD56-dim natural killer cell, human",774833
+"effector memory CD4-positive, alpha-beta T cell",651719
+"naive thymus-derived CD8-positive, alpha-beta T cell",646088
+"effector memory CD8-positive, alpha-beta T cell",608644
+naive B cell,588877
+CD14-positive monocyte,445760
+natural killer cell,336143
+mucosal invariant T cell,304220
+"CD14-low, CD16-positive monocyte",279781
+memory B cell,278949
+"CD4-positive, alpha-beta T cell",251766
+B cell,251704
+hematopoietic precursor cell,246438
+"CD8-positive, alpha-beta T cell",215227
+hematopoietic multipotent progenitor cell,209012
+mature gamma-delta T cell,160085
+classical monocyte,159789
+"central memory CD8-positive, alpha-beta T cell",157931
+memory regulatory T cell,78705
+CD1c-positive myeloid dendritic cell,78319
+transitional stage B cell,77740
+"CD4-positive, alpha-beta memory T cell",71711
+"CD16-negative, CD56-bright natural killer cell, human",71232
+T cell,69964
+naive regulatory T cell,67384
+regulatory T cell,62625
+gamma-delta T cell,57657
+intermediate monocyte,53032
+platelet,50639
+"CD8-positive, alpha-beta memory T cell",48131
+"CD8-positive, alpha-beta cytotoxic T cell",47616
+plasmacytoid dendritic cell,44242
+mature alpha-beta T cell,43891
+Be cell,39824
+monocyte,37201
+"CD4-positive, alpha-beta cytotoxic T cell",33367
+neutrophil,32970
+myeloid cell,25999
+non-classical monocyte,24027
+erythrocyte,23296
+double negative thymocyte,18506
+conventional dendritic cell,17135
+unknown,12702
+CD8aa(I) thymocyte,12167
+plasma cell,11827
+memory CCR4-positive regulatory T cell,10801
+mature B cell,9654
+"activated CD4-positive, alpha-beta T cell",8339
+"effector CD4-positive, alpha-beta T cell",8337
+lymphocyte,7285
+dendritic cell,6594
+innate lymphoid cell,5497
+plasmablast,5377
+"CD8-positive, alpha-beta regulatory T cell",5051
+CD141-positive myeloid dendritic cell,4890
+common myeloid progenitor,4468
+professional antigen presenting cell,3635
+cytotoxic T cell,3296
+T-helper 22 cell,3070
+macrophage,2938
+"activated CD8-positive, alpha-beta T cell",2675
+"effector memory CD8-positive, alpha-beta T cell, terminally differentiated",2499
+"effector CD8-positive, alpha-beta T cell",2457
+megakaryocyte,2331
+immature innate lymphoid cell,2268
+"Axl+ dendritic cell, human",2024
+naive T cell,1616
+IgG-negative class switched memory B cell,1285
+"CD4-positive, CD25-positive, alpha-beta regulatory T cell",1278
+common lymphoid progenitor,1029
+"plasmacytoid dendritic cell, human",945
+pre-conventional dendritic cell,891
+class switched memory B cell,828
+CD4-positive helper T cell,788
+progenitor cell,740
+"effector memory CD4-positive, alpha-beta T cell, terminally differentiated",718
+type I NK T cell,676
+"CD14-positive, CD16-positive monocyte",662
+unswitched memory B cell,658
+IgG memory B cell,607
+mature NK T cell,517
+double negative T regulatory cell,488
+T follicular helper cell,479
+antibody secreting cell,450
+hematopoietic stem cell,416
+endothelial cell,377
+memory T cell,341
+basophil mast progenitor cell,311
+blood cell,309
+"dendritic cell, human",257
+granulocyte,250
+immature B cell,245
+"CD4-negative, CD8-negative, alpha-beta intraepithelial T cell",219
+erythroid lineage cell,141
+peripheral blood mononuclear cell,131
+myeloid dendritic cell,126
+"ILC1, human",117
+myelocyte,108
+T-helper 1 cell,79
+IgA plasmablast,66
+"double-positive, alpha-beta thymocyte",55
+IgA plasma cell,43
+basophil,41
+group 3 innate lymphoid cell,39
+IgG plasma cell,32
+cord blood hematopoietic stem cell,27
+"CD34-positive, CD38-negative hematopoietic stem cell",20
+IgG plasmablast,20
+basal cell,18
+"erythroid progenitor cell, mammalian",17
+megakaryocyte progenitor cell,15
+erythroid progenitor cell,14
+"group 2 innate lymphoid cell, human",14
+lymphoid lineage restricted progenitor cell,10
+"activated CD4-positive, alpha-beta T cell, human",9
+epithelial cell,7
+respiratory basal cell,6
+early promyelocyte,6
+group 1 innate lymphoid cell,6
+T-helper 2 cell,6
+IgM plasma cell,6
+megakaryocyte-erythroid progenitor cell,5
+club cell,5
+mast cell,4
+late promyelocyte,2
+T-helper 17 cell,1
+common dendritic progenitor,1
+"activated CD8-positive, alpha-beta T cell, human",1
+myeloid leukocyte,1
+"myeloid dendritic cell, human",1
+primordial germ cell,1

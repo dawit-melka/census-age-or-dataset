@@ -1,0 +1,36 @@
+{
+ "blood": {
+  "donor_units": 1988,
+  "duplicates_dropped": 0,
+  "qualifying_collections": 11,
+  "primary_collections": 10,
+  "primary_donors": 1830,
+  "sampled_cells": 535229,
+  "sampled_cells_primary": 507397,
+  "age_mean": 53.5,
+  "age_sd": 18.8
+ },
+ "brain": {
+  "donor_units": 513,
+  "duplicates_dropped": 17,
+  "qualifying_collections": 11,
+  "primary_collections": 11,
+  "primary_donors": 458,
+  "sampled_cells": 142008,
+  "sampled_cells_primary": 128427,
+  "age_mean": 61.8,
+  "age_sd": 19.5,
+  "primary_donors_cortex_ge50pct": 432
+ },
+ "lung": {
+  "donor_units": 211,
+  "duplicates_dropped": 0,
+  "qualifying_collections": 6,
+  "primary_collections": 6,
+  "primary_donors": 164,
+  "sampled_cells": 55812,
+  "sampled_cells_primary": 42378,
+  "age_mean": 49.5,
+  "age_sd": 16.3
+ }
+}
