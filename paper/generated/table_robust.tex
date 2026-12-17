@@ -5,6 +5,14 @@ Tissue & Variant & scVI & TF-S & TF-E & HVG & Comp. & QC\\\midrule
 Blood & Primary analysis & 0.37 & 0.43 & 0.42 & 0.48 & 0.01 & 0.03\\
  & A1: overall mean only (no per-class means) & -0.01 & 0.45 & 0.47 & -- & -- & --\\
  & A2: PCA $k=10$ & 0.16 & 0.19 & -- & 0.23 & -- & --\\
+ & A2: PCA $k=20$ & 0.35 & 0.40 & -- & 0.36 & -- & --\\
+ & A2: no PCA truncation & 0.44 & 0.57 & -- & 0.50 & -- & --\\
+ & A3: pseudobulk from all cells & -- & -- & -- & 0.67 & -- & --\\
+ & A4: features + composition & 0.37 & 0.43 & 0.42 & -- & -- & -0.01\\
+ & Rb2: blood incl.\ cHSPC collection & 0.27 & 0.39 & 0.36 & 0.38 & -0.13 & 0.00\\
+ & Rb4: LightGBM & 0.30 & 0.36 & 0.33 & 0.28 & 0.16 & -0.06\\
+ & Rb5: blood without OneK1K, AIDA & 0.36 & 0.44 & 0.40 & 0.05 & 0.21 & -0.12\\
+ & Rb7: donors $\ge$30 y & 0.35 & 0.36 & 0.35 & 0.45 & 0.01 & 0.06\\
 \midrule
 Brain & Primary analysis & 0.52 & 0.51 & 0.48 & 0.59 & -0.04 & 0.11\\
  & A1: overall mean only (no per-class means) & 0.16 & 0.50 & 0.46 & -- & -- & --\\
