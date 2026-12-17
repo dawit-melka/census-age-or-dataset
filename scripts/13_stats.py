@@ -1,0 +1,119 @@
+"""Statistics + paper artefacts: paired comparisons vs HVG (E3), BH-FDR over the pre-registered family,
+LaTeX macros (paper/generated/macros.tex) and tables (paper/generated/*.tex). All numbers come from result files."""
+import sys, os, json, numpy as np, pandas as pd
+sys.path.insert(0, "/home/user/aging-research/scripts")
+import evalkit as ek
+from scipy import stats
+R = ek.ROOT; GEN = f"{R}/paper/generated"; os.makedirs(GEN, exist_ok=True)
+TISSUES = ["blood", "brain", "lung"]
+FEATS = ["scvi", "tf_sapiens", "tf_exemplar", "hvg", "randproj", "composition", "qc"]
+FN = {"scvi": "scVI", "tf_sapiens": "TF-Sapiens", "tf_exemplar": "TF-Exemplar", "geneformer": "Geneformer", "hvg": "HVG pseudobulk",
+      "randproj": "Random projection", "composition": "Composition", "qc": "QC only"}
+
+def oof(t, f, reg="R2", tag="main"):
+    p = f"{R}/results/oof/{tag}/{t}__{f}__{reg}.parquet"
+    return pd.read_parquet(p) if os.path.exists(p) else None
+
+def pooled_wc(y, p, c):
+    wc = ek.within_collection(y, p, c, min_n=10); return ek.dersimonian_laird(wc.rho, wc.n)["rho"]
+
+def paired(t, f, ref="hvg", n_boot=1000):
+    a, b = oof(t, f), oof(t, ref)
+    if a is None or b is None: return None
+    m = a.merge(b, on=["donor_unit", "collection", "age"], suffixes=("_a", "_b"))
+    y, pa, pb, c = m.age.values, m.pred_a.values, m.pred_b.values, m.collection.values
+    obs = pooled_wc(y, pa, c) - pooled_wc(y, pb, c)
+    rng = np.random.default_rng(ek.SEED); idx = [np.where(c == k)[0] for k in np.unique(c)]; d = []
+    for _ in range(n_boot):
+        ii = np.concatenate([rng.choice(ix, len(ix)) for ix in idx]); d.append(pooled_wc(y[ii], pa[ii], c[ii]) - pooled_wc(y[ii], pb[ii], c[ii]))
+    d = np.array(d); p_boot = min(1.0, 2 * min((d <= 0).mean(), (d >= 0).mean()) + 1 / n_boot)
+    wa = ek.within_collection(y, pa, c); wb = ek.within_collection(y, pb, c); w = wa.merge(wb, on=["collection", "n"])
+    p_w = stats.wilcoxon(w.rho_x, w.rho_y).pvalue if len(w) >= 5 else np.nan
+    return dict(tissue=t, feature=f, ref=ref, n=len(m), diff=obs, lo=np.percentile(d, 2.5), hi=np.percentile(d, 97.5), p_boot=p_boot, p_wilcoxon=p_w, k=len(w))
+
+def bh(p):
+    p = np.asarray(p, float); ok = np.isfinite(p); q = np.full(len(p), np.nan); pv = p[ok]; n = len(pv)
+    o = np.argsort(pv); r = pv[o] * n / (np.arange(n) + 1); r = np.minimum.accumulate(r[::-1])[::-1]; qq = np.empty(n); qq[o] = np.minimum(r, 1); q[ok] = qq; return q
+
+# ---------------- paired comparisons + FDR family
+comp = [r for t in TISSUES for f in FEATS if f != "hvg" for r in [paired(t, f)] if r]
+comp = pd.DataFrame(comp)
+perm = pd.concat([pd.read_csv(f"{R}/results/metrics/permutation__{t}.csv") for t in TISSUES if os.path.exists(f"{R}/results/metrics/permutation__{t}.csv")])
+fam = pd.concat([perm.assign(test="perm_wc_all", p=perm.p_all)[["tissue", "feature", "test", "p"]],
+                 comp.assign(test="vs_hvg", p=comp.p_boot)[["tissue", "feature", "test", "p"]]], ignore_index=True)
+fam["q_bh"] = bh(fam.p); fam.to_csv(f"{R}/results/metrics/fdr_family.csv", index=False)
+comp = comp.merge(fam[fam.test == "vs_hvg"][["tissue", "feature", "q_bh"]], on=["tissue", "feature"], how="left")
+comp.to_csv(f"{R}/results/metrics/paired_vs_hvg.csv", index=False)
+perm = perm.merge(fam[fam.test == "perm_wc_all"][["tissue", "feature", "q_bh"]], on=["tissue", "feature"], how="left")
+print(comp.round(3).to_string()); print(perm[["tissue", "feature", "obs_wc_all", "p_all", "q_bh"]].round(4).to_string())
+
+# ---------------- macros
+mac = {}
+def M(name, val, fmt="{:.2f}"):
+    mac[name] = fmt.format(val) if not isinstance(val, str) else val
+cs = json.load(open(f"{R}/results/cohort_summary.json"))
+tot_d = tot_c = 0
+for t in TISSUES:
+    d = ek.load_donors(t); tot_d += len(d); tot_c += d.collection_name.nunique()
+    g = d.groupby("collection_name").age; eta = ((g.transform("mean") - d.age.mean()) ** 2).sum() / ((d.age - d.age.mean()) ** 2).sum()
+    T = t.capitalize(); M(f"Ndonors{T}", len(d), "{:,}"); M(f"Ncoll{T}", d.collection_name.nunique(), "{}"); M(f"Eta{T}", eta)
+    M(f"AgeMean{T}", d.age.mean(), "{:.1f}"); M(f"AgeSD{T}", d.age.std(), "{:.1f}")
+M("NdonorsTotal", tot_d, "{:,}"); M("NcollTotal", tot_c, "{}"); M("NdupBrain", cs["brain"]["duplicates_dropped"], "{}")
+met = pd.concat([pd.read_csv(f"{R}/results/metrics/main__{t}.csv") for t in TISSUES])
+abbr = {"scvi": "Scvi", "tf_sapiens": "TFS", "tf_exemplar": "TFE", "hvg": "HVG", "randproj": "RP", "composition": "Comp", "qc": "QC"}
+for _, r in met.iterrows():
+    if r.feature not in abbr: continue
+    k = f"{r.tissue.capitalize()}{abbr[r.feature]}{r.regime}"
+    for col, nm in [("mae", "MAE"), ("r", "R"), ("r2", "Rsq"), ("skill_vs_b0", "Skill"), ("wc_rho_all", "WC"), ("wc_lo_all", "WClo"), ("wc_hi_all", "WChi"), ("wc_rho_big", "WCbig")]:
+        if pd.notna(r[col]): M(f"{k}{nm}", r[col], "{:.1f}" if col == "mae" else "{:.2f}")
+    if r.regime == "R1": M(f"{r.tissue.capitalize()}BzeroRsq", r.r2_b0)
+for t in TISSUES:
+    m1 = met[(met.tissue == t) & (met.regime == "R1") & (met.feature == "scvi")]
+    if len(m1): M(f"{t.capitalize()}ScviBzeroFrac", m1.r2_b0.iloc[0] / m1.r2.iloc[0] * 100, "{:.0f}")
+tr = f"{R}/results/metrics/transfer__blood.csv"
+if os.path.exists(tr):
+    tr = pd.read_csv(tr)
+    for _, r in tr.iterrows():
+        if r.feature in abbr:
+            k = f"Tr{abbr[r.feature]}{'OA' if r.source == 'OneK1K' else 'AO'}"
+            M(f"{k}MAE", r.mae, "{:.1f}"); M(f"{k}Bias", r.bias, "{:.1f}"); M(f"{k}Recal", r.mae_recal, "{:.1f}"); M(f"{k}Slope", r.slope_pred_on_age)
+with open(f"{GEN}/macros.tex", "w") as fh:
+    fh.write("% AUTO-GENERATED by scripts/13_stats.py -- do not edit by hand\n")
+    fh.write("\\providecommand{\\AuthorName}{Dawit Melka}\n\\providecommand{\\AuthorAffiliation}{Independent researcher}\n\\providecommand{\\AuthorEmail}{}\n")
+    fh.write("\\providecommand{\\RepoURL}{https://github.com/dawit-melka/census-age-or-dataset}\n")
+    for k, v in sorted(mac.items()):
+        fh.write(f"\\newcommand{{\\{k}}}{{{v}}}\n")
+print(f"{len(mac)} macros written")
+
+# ---------------- tables
+def tab_cohort():
+    rows = []
+    for t in TISSUES:
+        d = ek.load_donors(t); sa = pd.read_parquet(f"{R}/data/sample_{t}.parquet", columns=["donor_unit"]); ns = sa.donor_unit.isin(d.donor_unit).sum()
+        for c, g in sorted(d.groupby("collection_name"), key=lambda x: -len(x[1])):
+            rows.append((t.capitalize(), ek.short_name(c, 34), len(g), f"{g.age.mean():.1f}", f"{g.age.std():.1f}", f"{int(g.age.min())}--{int(g.age.max())}", ", ".join(sorted(set(g.assay)))[:28]))
+    L = ["\\begin{table}[t]\\centering\\scriptsize", "\\caption{Primary cohort: collections, donors and age distribution (Census 2025-11-08). Brain is restricted to donors with $\\ge$50\\% cortical cells.}\\label{tab:cohort}",
+         "\\begin{tabular}{llrrrll}\\toprule Tissue & Collection & Donors & Mean age & SD & Range & Assay(s)\\\\\\midrule"]
+    last = None
+    for r in rows:
+        if last and r[0] != last: L.append("\\midrule")
+        L.append(" & ".join([r[0] if r[0] != last else ""] + [str(x).replace("&", "\\&").replace("_", "\\_").replace("%", "\\%") for x in r[1:]]) + "\\\\"); last = r[0]
+    L += ["\\bottomrule\\end{tabular}\\end{table}"]; open(f"{GEN}/table_cohort.tex", "w").write("\n".join(L))
+
+def tab_main():
+    L = ["\\begin{table}[t]\\centering\\scriptsize", "\\caption{Donor-level results under donor 5-fold (R1) and leave-one-collection-out (R2) evaluation. Skill is relative to the dataset prior B0 (negative = worse than predicting each collection's mean training age; under R2, the training mean). WC $\\rho$: within-held-out-collection Spearman correlation, random-effects pooled over collections with $\\ge$10 donors [95\\% CI]. $p_{\\text{perm}}$: within-collection permutation test (200 permutations), BH-adjusted $q$ in parentheses.}\\label{tab:main}",
+         "\\begin{tabular}{llrrrrrrl}\\toprule", "& & \\multicolumn{3}{c}{R1: donor 5-fold} & \\multicolumn{4}{c}{R2: leave-one-collection-out}\\\\\\cmidrule(lr){3-5}\\cmidrule(lr){6-9}",
+         "Tissue & Features & MAE & $r$ & $R^2$ & MAE & $r$ & Skill & WC $\\rho$ [95\\% CI] ($q$)\\\\\\midrule"]
+    for t in TISSUES:
+        mt = met[met.tissue == t]; first = True
+        b0 = mt[mt.regime == "R1"].r2_b0.iloc[0]
+        for f in FEATS:
+            a = mt[(mt.feature == f) & (mt.regime == "R1")]; b = mt[(mt.feature == f) & (mt.regime == "R2")]
+            if not len(a) or not len(b): continue
+            a, b = a.iloc[0], b.iloc[0]; q = perm[(perm.tissue == t) & (perm.feature == f)].q_bh
+            qs = f" ({q.iloc[0]:.3f})" if len(q) and pd.notna(q.iloc[0]) else ""
+            L.append(f"{t.capitalize() if first else ''} & {FN[f]} & {a.mae:.1f} & {a.r:.2f} & {a.r2:.2f} & {b.mae:.1f} & {b.r:.2f} & {b.skill_vs_b0:.2f} & {b.wc_rho_all:.2f} [{b.wc_lo_all:.2f}, {b.wc_hi_all:.2f}]{qs}\\\\"); first = False
+        L.append(f" & \\textit{{Dataset prior B0}} & & & {b0:.2f} & & & 0 & --\\\\")
+        if t != TISSUES[-1]: L.append("\\midrule")
+    L += ["\\bottomrule\\end{tabular}\\end{table}"]; open(f"{GEN}/table_main.tex", "w").write("\n".join(L))
+tab_cohort(); tab_main(); print("tables written")
