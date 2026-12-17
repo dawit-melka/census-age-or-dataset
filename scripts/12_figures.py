@@ -176,7 +176,9 @@ def fig6():
         for f in lc.feature.unique():
             g = lc[lc.feature == f].copy(); g["n"] = g.n_train.replace("all", np.nan).astype(float)
             full = g[g.n_train.astype(str) == "all"].wc_rho_all.mean(); s = g.dropna(subset=["n"]).groupby("n").wc_rho_all.agg(["mean", "std"])
-            ax.plot(s.index, s["mean"], ls, color=FAM_COL[FFAM[f]], marker="o", markersize=3, linewidth=1.3, label=f"{FNAME[f]} ({t})")
+            s = s[s["std"] > 0]  # drop sizes at or above the smallest training fold (identical to the full fit)
+            mk = {"scvi": "o", "tf_sapiens": "^", "tf_exemplar": "v", "hvg": "s", "composition": "D"}.get(f, "o")
+            ax.plot(s.index, s["mean"], ls, color=FAM_COL[FFAM[f]], marker=mk, markersize=3.5, linewidth=1.3, markeredgecolor=SURF, markeredgewidth=0.4, label=f"{FNAME[f]} ({t})")
             ax.fill_between(s.index, s["mean"] - s["std"], s["mean"] + s["std"], color=FAM_COL[FFAM[f]], alpha=0.12, linewidth=0)
     ax.set_xscale("log"); ax.set_xlabel("Training donors (LOCO)"); ax.set_ylabel("Within-collection ρ"); ax.set_title("Data efficiency"); ax.legend(fontsize=5.5, ncol=2)
     fig.tight_layout(); save(fig, "fig6_transfer_learning")

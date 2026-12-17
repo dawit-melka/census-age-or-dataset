@@ -1,0 +1,95 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{Donor age is confounded with collection in blood and brain}
+
+The primary cohort comprised \NdonorsTotal{} donors from \NcollTotal{} collection--tissue pairs (\cref{tab:cohort}, \cref{fig:cohort}). Collections differed strongly in their age distributions. Collection membership alone explained a fraction $\eta^2=\EtaBlood$ of the variance in donor age in blood and $\eta^2=\EtaBrain$ in brain, but only $\eta^2=\EtaLung$ in lung. In blood, for example, the two largest collections (OneK1K and AIDA, together more than three quarters of donors) had mean ages of about 60 and 41 years. Any model that can recognise a donor's collection therefore has access to a large part of the age variance in blood without reading age-related biology. In lung, this route is essentially closed.
+
+\input{generated/table_cohort.tex}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig1_cohort.pdf}
+  \caption{\textbf{Donor age distributions per collection.} Each row is a collection in the primary cohort; $\eta^2$ is the fraction of age variance explained by collection membership.}
+  \label{fig:cohort}
+\end{figure}
+
+\subsection{Pooled accuracy under donor-level splits is largely a dataset prior}
+
+Under donor 5-fold cross-validation (R1), every expression-derived feature set appeared to predict age well (\cref{tab:main}, \cref{fig:identity}). In blood, the pooled Pearson correlation was \BloodScviDonR{} for scVI, \BloodTFSDonR{} for TF-Sapiens, \BloodTFEDonR{} for TF-Exemplar and \BloodHVGDonR{} for HVG pseudobulk; in brain it was \BrainScviDonR{}--\BrainTFEDonR{} for the embeddings. The dataset prior B0, which uses no expression and predicts each collection's mean training age, already reached $R^2=\BloodBzeroRsq$ in blood and $R^2=\BrainBzeroRsq$ in brain. In blood, B0 alone thus accounted for \BloodScviBzeroFrac\% of the $R^2$ of scVI, \BloodTFSBzeroFrac\% of TF-Sapiens and \BloodHVGBzeroFrac\% of HVG pseudobulk; in brain, it accounted for \BrainScviBzeroFrac\% of scVI's $R^2$. Composition and QC-only models were worse than B0 under R1 in both tissues (skill $<0$), even though their pooled correlations in blood (composition $r=\BloodCompDonR$, QC $r=\BloodQCDonR$) look respectable in isolation.
+
+When whole collections were held out (R2), pooled metrics collapsed. In blood, all feature sets had negative pooled correlations (from \BloodTFEDonR{} to \BloodTFELocoR{} for TF-Exemplar, and from \BloodHVGDonR{} to \BloodHVGLocoR{} for HVG) and the expression-derived feature sets had mean absolute errors of \BloodHVGLocoMAE--\BloodTFELocoMAE{} years, against \BloodHVGDonMAE--\BloodScviDonMAE{} years under R1. The negative correlations are expected and do not by themselves imply the absence of age information. A model is forced to extrapolate a held-out collection's mean age from the remaining collections, and leaving out an old collection lowers the training mean while leaving out a young one raises it; leave-one-out predictions of the collection mean are therefore anti-correlated with the truth. Relative to the R2 version of B0, which predicts the training mean, skill was small or negative for every expression-derived feature set (blood: from \BloodTFELocoSkill{} for TF-Exemplar to \BloodHVGLocoSkill{} for HVG; brain: from \BrainHVGLocoSkill{} for HVG to \BrainTFELocoSkill{} for TF-Exemplar). Pooled metrics under any split that keeps collections in training therefore mostly measure the ability to recognise collections and their age offsets. Under collection hold-out they mostly measure the failure to predict those offsets.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig3_dataset_identity.pdf}
+  \caption{\textbf{How much of the apparent accuracy is the dataset prior.} Solid bars: $R^2$ under donor 5-fold cross-validation (R1). Hatched bars: skill relative to the dataset prior under leave-one-collection-out evaluation (R2). The dashed line marks the $R^2$ of the dataset prior B0 under R1.}
+  \label{fig:identity}
+\end{figure}
+
+\input{generated/table_main.tex}
+
+\subsection{Transferable within-collection age signal survives collection hold-out}
+
+The pre-registered primary endpoint, the within-held-out-collection Spearman correlation pooled by random-effects meta-analysis, is immune to collection offsets because it only compares donors from the same held-out collection. On this endpoint, all expression-derived feature sets retained significant age information under R2 in blood and brain (\cref{fig:forest}, \cref{tab:main}). In blood, pooled within-collection $\rho$ was \BloodScviLocoWC{} [\BloodScviLocoWClo, \BloodScviLocoWChi] for scVI, \BloodTFSLocoWC{} for TF-Sapiens, \BloodTFELocoWC{} for TF-Exemplar and \BloodHVGLocoWC{} [\BloodHVGLocoWClo, \BloodHVGLocoWChi] for HVG pseudobulk. In brain the values were \BrainScviLocoWC, \BrainTFSLocoWC, \BrainTFELocoWC{} and \BrainHVGLocoWC{} [\BrainHVGLocoWClo, \BrainHVGLocoWChi]. Each of these exceeded the 95th percentile of its within-collection permutation null by a wide margin (all $p_{\text{perm}}=\BloodHVGPermP$, the minimum attainable with 200 permutations; BH $q=\BloodHVGPermQ$). A random projection of the same pseudobulk profiles retained roughly half of the signal (blood \BloodRPLocoWC, brain \BrainRPLocoWC).
+
+In contrast, cell-type composition and technical covariates carried no transferable signal. Composition reached within-collection $\rho=\BloodCompLocoWC$ in blood ($q=\BloodCompPermQ$) and \BrainCompLocoWC{} in brain ($q=\BrainCompPermQ$). QC-only models reached \BloodQCLocoWC{} ($q=\BloodQCPermQ$) and \BrainQCLocoWC{} ($q=\BrainQCPermQ$). In lung, where collection explains almost no age variance and the cohort is small, HVG pseudobulk ($\rho=\LungHVGLocoWC$, $q=\LungHVGPermQ$) and TF-Exemplar ($\rho=\LungTFELocoWC$, $q=\LungTFEPermQ$) passed the FDR threshold; scVI ($\rho=\LungScviLocoWC$, $q=\LungScviPermQ$) and TF-Sapiens ($\rho=\LungTFSLocoWC$, $q=\LungTFSPermQ$) did not. We treat lung as exploratory throughout.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig4_forest.pdf}
+  \caption{\textbf{Primary endpoint: within-held-out-collection Spearman correlation under leave-one-collection-out evaluation.} Each row is one held-out collection (point size proportional to donors; lines are 95\% CIs). Diamonds and the numbers next to each feature set give the random-effects pooled estimate over collections with $\ge$10 donors.}
+  \label{fig:forest}
+\end{figure}
+
+\subsection{Census-hosted embeddings do not outperform pseudobulk expression}
+
+Pre-registered hypothesis H2 stated that HVG pseudobulk would perform at least as well as every embedding on the primary endpoint. It held in all three tissues (paired cluster bootstrap over donors within collections, BH-adjusted across the pre-registered family). No embedding exceeded HVG pseudobulk anywhere. In blood, the differences in pooled within-collection $\rho$ relative to HVG were \BloodScviVsHVGDiff{} [\BloodScviVsHVGLo, \BloodScviVsHVGHi] for scVI ($q=\BloodScviVsHVGQ$), \BloodTFSVsHVGDiff{} [\BloodTFSVsHVGLo, \BloodTFSVsHVGHi] for TF-Sapiens ($q=\BloodTFSVsHVGQ$) and \BloodTFEVsHVGDiff{} [\BloodTFEVsHVGLo, \BloodTFEVsHVGHi] for TF-Exemplar ($q=\BloodTFEVsHVGQ$). In brain they were \BrainScviVsHVGDiff, \BrainTFSVsHVGDiff{} and \BrainTFEVsHVGDiff{} (all $q>0.2$). Only scVI in blood was significantly worse than pseudobulk. Composition, QC-only and random-projection models were significantly worse than HVG pseudobulk in every tissue ($q\le\LungRPVsHVGQ$).
+
+Hypothesis H3 stated that scVI, whose Census model treats donor as a batch covariate, would underperform TF-Sapiens and pseudobulk when models are trained and tested within a single collection at a matched number of training donors ($k=50$). It was supported in four of the five collections large enough for this probe (\cref{fig:within}). Within AIDA, the within-collection $\rho$ was \WithinAidaScvi{} for scVI, \WithinAidaTFS{} for TF-Sapiens and \WithinAidaHVG{} for HVG; within OneK1K it was \WithinOnekScvi, \WithinOnekTFS{} and \WithinOnekHVG; within the lupus cohort \WithinLupusScvi, \WithinLupusTFS{} and \WithinLupusHVG; and within PsychAD (brain) \WithinPsychScvi, \WithinPsychTFS{} and \WithinPsychHVG. The exception was the Sound Life cohort (52 donors), where scVI (\WithinSoundScvi) matched TF-Sapiens (\WithinSoundTFS) and exceeded HVG (\WithinSoundHVG). The scVI deficit is consistent with partial removal of donor-level variation by donor-aware batch correction, but it is modest; scVI still carries substantial age information.
+
+The within-collection probes also show that cell-type composition does track age inside a single collection ($\rho=\WithinAidaComp$ in AIDA, \WithinOnekComp{} in OneK1K, \WithinSoundComp{} in Sound Life and \WithinPsychComp{} in PsychAD). Yet the same feature set transfers nothing across collections (previous section). Composition-based age models are therefore collection-specific: the direction and size of composition shifts with age are entangled with each study's sampling and annotation conventions.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig5_within_collection.pdf}
+  \caption{\textbf{Within-collection probes.} Models are trained and tested inside a single collection (5-fold cross-validation repeated over subsamples of $k=50$ training donors for the embeddings and pseudobulk; composition and QC use all training donors). Bars show the mean Spearman $\rho$; error bars show the standard deviation over repeats.}
+  \label{fig:within}
+\end{figure}
+
+\subsection{Cell-level evaluation conflates donor identity and collection offsets}
+
+Cell-level splits (R0) are common in the foundation-model literature. We compared them with a donor-grouped cell-level split (R0g), which uses the same model and inputs but keeps all cells of a donor in the same fold (\cref{fig:ladder}). In lung, donor leakage dominated: the pooled correlation fell from \LungTFECellR{} under R0 to \LungTFECellGR{} under R0g for TF-Exemplar, and from \LungScviCellR{} to \LungScviCellGR{} for scVI. In blood, R0 and R0g gave almost identical pooled correlations (scVI \BloodScviCellR{} vs \BloodScviCellGR; TF-Sapiens \BloodTFSCellR{} vs \BloodTFSCellGR). Here the cell-level signal was mostly collection offset rather than donor leakage: the within-collection correlation of the donor-averaged cell-level predictions was only \BloodScviCellGWC{} for scVI and \BloodTFSCellGWC{} for TF-Sapiens under R0g. In brain, R0g reduced pooled correlations modestly (TF-Exemplar \BrainTFECellR{} to \BrainTFECellGR). Contrary to the first part of H1, cell-level models were less accurate than donor-level models under R1 (e.g.\ blood scVI MAE \BloodScviCellMAE{} vs \BloodScviDonMAE{} years). Single-cell inputs are noisier than donor profiles, so the regimes differ in inputs as well as in leakage. The second part of the ordering, lower error under R1 than under R2, held for every feature set in blood and brain and for every expression-derived feature set in lung.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig2_ladder.pdf}
+  \caption{\textbf{Split-regime ladder.} Top: pooled Pearson correlation between predicted and chronological age. Bottom: pooled within-collection Spearman correlation. Regimes, left to right: random cell split (R0), donor-grouped cell split (R0g), donor 5-fold (R1) and leave-one-collection-out (R2). Pooled correlations fall sharply under R2, whereas within-collection correlations of the expression-derived models are largely preserved.}
+  \label{fig:ladder}
+\end{figure}
+
+\subsection{Transfer between the two largest blood cohorts requires recalibration}
+
+Training on OneK1K and testing on AIDA (and vice versa), restricted to the shared age range 21--77 years, gave large systematic biases (\cref{fig:transfer}a). From OneK1K to AIDA, the mean bias was $+\TrScviOABias$ years for scVI, $+\TrTFEOABias$ for TF-Exemplar and $+\TrHVGOABias$ for HVG. From AIDA to OneK1K it was \TrScviAOBias, \TrTFEAOBias{} and \TrHVGAOBias{} years. Every calibration slope was below 1 (range \TrQCOASlope--\TrTFEOASlope), as hypothesis H5 predicted. An affine recalibration fitted on 10\% of the target cohort reduced the mean absolute error to \TrTFSOARecal--\TrScviAORecal{} years for all expression-derived features. The age ranking is thus partly portable between cohorts, but the absolute scale is not. Any atlas-trained age predictor applied to a new cohort needs local recalibration.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig6_transfer_learning.pdf}
+  \caption{\textbf{(a) Cross-cohort transfer in blood.} Mean absolute error in the target cohort before (filled) and after (open) affine recalibration on 10\% of target donors. \textbf{(b) Data efficiency.} Within-collection $\rho$ under leave-one-collection-out evaluation as a function of the number of training donors (mean $\pm$ SD over 20 subsamples).}
+  \label{fig:transfer}
+\end{figure}
+
+\subsection{Geneformer audit}
+\label{sec:geneformer}
+
+The Census Geneformer model was fine-tuned on Census cell labels that include developmental stage, so its embeddings could encode age labels for collections seen during fine-tuning. Geneformer embeddings are available only for part of the cohort. We therefore compared all feature sets on the common donor subset (blood \GFBloodN{} donors in \GFBloodK{} collections; brain \GFBrainN{} in \GFBrainK; lung \GFLungN{} in \GFLungK). Geneformer showed no advantage that could shrink on unseen collections. Its pooled within-collection $\rho$ was \GFBloodGFWC{} in blood (TF-Sapiens \GFBloodTFSWC, scVI \GFBloodScviWC, HVG \GFBloodHVGWC), \GFBrainGFWC{} in brain (HVG \GFBrainHVGWC) and \GFLungGFWC{} in lung (HVG \GFLungHVGWC). Blood contained only \GFBloodUnseen{} unseen collection with at least 10 donors, so the pre-registered seen-versus-unseen test (H4) was not run there. In brain and lung it was run but remained underpowered (\GFBrainUnseen{} unseen collections each, with 11--23 donors), and Geneformer showed no consistent signal on either seen or unseen collections (per-collection $\rho$ between $-0.43$ and $0.25$). Within this limited coverage, we find no evidence that the Census Geneformer embeddings carry more transferable age information than the other embeddings, and no evidence of label leakage from fine-tuning.
+
+\subsection{Data efficiency}
+
+Within-collection performance under R2 increased with the number of training donors and had not clearly saturated in brain (\cref{fig:transfer}b). With 100 training donors, HVG pseudobulk reached \LCBloodHVGHundred{} in blood and \LCBrainHVGHundred{} in brain, against \LCBloodTFSHundred{} and \LCBrainTFSHundred{} for TF-Sapiens and \LCBloodScviHundred{} and \LCBrainScviHundred{} for scVI. TF-Sapiens was the most data-efficient feature set at the smallest training sizes (25 donors: blood \LCBloodTFSTf, brain \LCBrainTFSTf; HVG \LCBloodHVGTf{} and \LCBrainHVGTf). This is the one setting in which a foundation-model embedding showed an advantage. Composition stayed near zero at every training size (brain \LCBrainCompFourhundred{} at 400 donors).
+
+\subsection{Ablations and robustness}
+
+ROBUSTNESS-PLACEHOLDER
+
+\input{generated/table_robust.tex}
