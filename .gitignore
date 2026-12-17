@@ -4,3 +4,14 @@ features/
 __pycache__/
 *.pyc
 research/papers/*.html
+research/papers/*.txt
+research/papers/*.pdf
+*.aux
+*.log.tex
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk
+results/*.log

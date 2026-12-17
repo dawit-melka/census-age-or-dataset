@@ -1,0 +1,354 @@
+[
+ {
+  "key": "czi2025cellxgene",
+  "status": "verified",
+  "bibtex": "@article{czi2025cellxgene,\n  title={{CZ CELLxGENE Discover}: a single-cell data platform for scalable exploration, analysis and modeling of aggregated data},\n  author={{CZI Cell Science Program} and others},\n  journal={Nucleic Acids Research},\n  year={2025},\n  volume={53},\n  number={D1},\n  pages={D886--D900},\n  doi={10.1093/nar/gkae1142}\n}",
+  "evidence_urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/39607691/",
+   "https://academic.oup.com/nar/article/53/D1/D886/7912032",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11701654"
+  ],
+  "notes": "Re-confirmed title, venue, volume 53, issue D1, pages D886-D900 and DOI. Online 28 Nov 2024; issue dated 6 Jan 2025. The abstract names Census as the API for programmatic access, so it supports the 'data source (Census)' use. Preprint: bioRxiv 10.1101/2023.10.30.563174."
+ },
+ {
+  "key": "yazar2022onek1k",
+  "status": "verified",
+  "bibtex": "@article{yazar2022onek1k,\n  title={Single-cell {eQTL} mapping identifies cell type-specific genetic control of autoimmune disease},\n  author={Yazar, Seyhan and others},\n  journal={Science},\n  year={2022},\n  volume={376},\n  number={6589},\n  pages={eabf3041},\n  doi={10.1126/science.abf3041}\n}",
+  "evidence_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9842455",
+   "https://www.eurekalert.org/news-releases/948730",
+   "https://figshare.utas.edu.au/articles/journal_contribution/Single_cell_eQTL_mapping_identifies_cell_type_specific_genetic_control_of_autoimmune_disease/23011817"
+  ],
+  "notes": "Re-confirmed: Science, 8 Apr 2022, vol 376, no 6589, doi 10.1126/science.abf3041. This is the OneK1K paper (1.27M PBMCs from 982 donors), so it supports the 'OneK1K cohort' use."
+ },
+ {
+  "key": "psychad",
+  "status": "verified",
+  "bibtex": "@article{psychad,\n  title={Population-scale cross-disorder atlas of the human prefrontal cortex at single-cell resolution},\n  author={Fullard, John F. and others},\n  journal={Scientific Data},\n  year={2025},\n  volume={12},\n  pages={954},\n  doi={10.1038/s41597-025-04687-5}\n}",
+  "evidence_urls": [
+   "https://scholars.mssm.edu/en/publications/population-scale-cross-disorder-atlas-of-the-human-prefrontal-cor/",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12144096/",
+   "https://rcastoragev2.blob.core.windows.net/0e8821b1638a0e1239087f396c450785/41597_2025_Article_4687.pdf",
+   "https://www.mountsinai.org/about/newsroom/2026/nine-studies-led-by-mount-sinai-investigators-featured-in-coordinated-collection-of-papers-that-map-the-molecular-and-cellular-architecture-of-brain-disorders"
+  ],
+  "notes": "Corrected the author field. The co-first authors (equal contribution) are John F. Fullard, Prashant N.M. and Donghoon Lee, in that order, so Lee is third, not second as the input said. Rest of the list: Mathur, Therrien, Hong, Casey, ..., PsychAD Consortium, with Bendl and Roussos as senior authors. Shortened to 'Fullard, John F. and others' to avoid a wrong order. Title, venue, vol 12, article 954 and DOI confirmed. Dataset: 6.3M nuclei from 1,494 donors, which supports the 'PsychAD brain cohort' use. Mid-2025 publication (one record says 6 Jun 2025). I did not re-check the related Nature 2026 vulnerability paper (Lee et al., doi 10.1038/s41586-025-09573-z) from the input notes; the Mount Sinai release confirms only that a coordinated set of 2026 Nature-family papers exists."
+ },
+ {
+  "key": "zakarpolyak2024",
+  "status": "verified",
+  "bibtex": "@article{zakarpolyak2024,\n  title={Profiling the transcriptomic age of single-cells in humans},\n  author={Zakar-Poly{\\'a}k, Enik{\\H{o}} and Csordas, Attila and P{\\'a}lovics, R{\\'o}bert and Kerepesi, Csaba},\n  journal={Communications Biology},\n  year={2024},\n  volume={7},\n  doi={10.1038/s42003-024-07094-5}\n}",
+  "evidence_urls": [
+   "https://doaj.org/article/e177bd73166246529722a912546cbae5",
+   "https://eprints.sztaki.hu/10819/"
+  ],
+  "notes": "Search confirmed the full author names: Enik\u0151 Zakar-Poly\u00e1k, Attila Csordas, R\u00f3bert P\u00e1lovics, Csaba Kerepesi. Communications Biology, Oct 2024, vol 7, doi 10.1038/s42003-024-07094-5. Article number not seen, so pages are left out. The paper builds cell-type-specific transcriptomic clocks for human blood cells (508 donors), which supports the 'prior single-cell clocks' use."
+ },
+ {
+  "key": "idealage",
+  "status": "verified",
+  "bibtex": "@article{idealage,\n  title={{IDEAL-Age}: an interpretable deep learning framework for single-cell resolution profiling of immunological aging},\n  author={Xu, Yin and others},\n  journal={Genome Biology},\n  year={2026},\n  doi={10.1186/s13059-026-04188-7}\n}",
+  "evidence_urls": [
+   "https://link.springer.com/article/10.1186/s13059-026-04188-7",
+   "https://pubmed.ncbi.nlm.nih.gov/42503507/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13404583/",
+   "https://www.biorxiv.org/content/10.64898/2025.12.25.696528.full.pdf",
+   "https://www.ebiotrade.com/newsf/2026-7/20260727200449675.htm"
+  ],
+  "notes": "Upgraded from partially_verified. The Springer, PubMed and PMC entries confirm the title, Genome Biology, 2026, doi 10.1186/s13059-026-04188-7 and first author Yin Xu. Author list cut to 'Xu, Yin and others' because I could not re-confirm the other initials from the earlier draft (Luo Z, He K, Zhang F, Zhang Y, Wang J). Volume and article number not seen. Preprint: bioRxiv 10.64898/2025.12.25.696528 (v1 titled 'Ensemble-DeepSets: ...'). Method: per-cell MLP encoder, multi-head attention pooling (DeepSets-Attention) and a donor-level head, which supports the 'prior deep-set donor age models' use. Per the news summary, it is combined in an AutoGluon ensemble with a pseudobulk-feature baseline. Trained on AIDA and OneK1K. Benchmarked against 35 methods in the published version (31 in the preprint). I could NOT confirm the 'modest gain over pseudobulk' claim; the snippets report that it outperforms the other methods but give no effect size against pseudobulk alone. Check the full text before stating 'modest'."
+ },
+ {
+  "key": "kedzierska2025",
+  "status": "verified",
+  "bibtex": "@article{kedzierska2025,\n  title={Zero-shot evaluation reveals limitations of single-cell foundation models},\n  author={Kedzierska, Kasia Z. and Crawford, Lorin and Amini, Ava P. and Lu, Alex X.},\n  journal={Genome Biology},\n  year={2025},\n  volume={26},\n  pages={101},\n  doi={10.1186/s13059-025-03574-x}\n}",
+  "evidence_urls": [
+   "https://link.springer.com/article/10.1186/s13059-025-03574-x",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12007350/",
+   "https://ora.ox.ac.uk/objects/uuid:014a1035-7f2a-4c31-a680-6809eeb575a3"
+  ],
+  "notes": "Re-confirmed the full author names (Kasia Z. Kedzierska, Lorin Crawford, Ava P. Amini, Alex X. Lu), Genome Biology, published 18 Apr 2025, doi 10.1186/s13059-025-03574-x. Vol 26, article 101 is carried over from the earlier check and not re-seen in this pass. Finding: zero-shot Geneformer and scGPT can be outperformed by HVG, scVI and Harmony baselines, which supports the 'foundation models vs simple baselines' use. Preprint: 10.1101/2023.10.16.561085."
+ },
+ {
+  "key": "benjamini1995",
+  "status": "verified",
+  "bibtex": "@article{benjamini1995,\n  title={Controlling the false discovery rate: a practical and powerful approach to multiple testing},\n  author={Benjamini, Yoav and Hochberg, Yosef},\n  journal={Journal of the Royal Statistical Society: Series B (Methodological)},\n  year={1995},\n  volume={57},\n  number={1},\n  pages={289--300},\n  doi={10.1111/j.2517-6161.1995.tb02031.x}\n}",
+  "evidence_urls": [
+   "https://cris.tau.ac.il/en/publications/controlling-the-false-discovery-rate-a-practical-and-powerful-app-2/",
+   "https://www.bco-dmo.org/publication/860775",
+   "https://en.wikipedia.org/wiki/False_discovery_rate"
+  ],
+  "notes": "Re-confirmed vol 57(1):289-300 and DOI. This is the standard FDR reference."
+ },
+ {
+  "key": "luecken2022scib",
+  "status": "verified",
+  "bibtex": "@article{luecken2022scib,\n  title={Benchmarking atlas-level data integration in single-cell genomics},\n  author={Luecken, Malte D. and others},\n  journal={Nature Methods},\n  year={2022},\n  volume={19},\n  number={1},\n  pages={41--50},\n  doi={10.1038/s41592-021-01336-8}\n}",
+  "evidence_urls": [
+   "https://link.springer.com/article/10.1038/s41592-021-01336-8",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8748196",
+   "https://cris.fau.de/publications/290547167"
+  ],
+  "notes": "Re-confirmed: Nature Methods 19(1):41-50, online 23 Dec 2021, doi 10.1038/s41592-021-01336-8. The paper scores methods on removing batch effects versus conserving biological variation, showing a trade-off. That supports the 'integration can remove biological variation' use, though it is a benchmark rather than a paper devoted to that claim."
+ },
+ {
+  "key": "alipour2026",
+  "status": "not_found",
+  "bibtex": "@misc{alipour2026,\n  title={Disjointed aging-associated transcriptomic changes and local cell-type fraction shifts across mammals and invertebrates},\n  author={Alipour, Abolfazl},\n  year={2026},\n  eprint={2612.19563},\n  archivePrefix={arXiv}\n}",
+  "evidence_urls": [],
+  "notes": "DOWNGRADED from verified. Four independent searches (exact title phrase, author + topic, arXiv ID 2612.19563, PMC13872732) returned no record of this paper, this author on this topic, or this arXiv ID. arxiv.org, PubMed and NCBI could not be fetched directly in this session (the hosts are not on the allowed network list), so it could not be confirmed. The earlier claim that it is indexed in PMC (PMC13872732) is doubtful: PMC does not normally index arXiv preprints, and a search for that ID returned unrelated items. I removed that claim and the redundant howpublished field. The bibtex fields are kept as supplied but are UNVERIFIED. Check by hand at arxiv.org/abs/2612.19563 before citing. The 'low overlap' use cannot be assessed."
+ },
+ {
+  "key": "lopez2018scvi",
+  "status": "verified",
+  "bibtex": "@article{lopez2018scvi,\n  title={Deep generative modeling for single-cell transcriptomics},\n  author={Lopez, Romain and Regier, Jeffrey and Cole, Michael B. and Jordan, Michael I. and Yosef, Nir},\n  journal={Nature Methods},\n  year={2018},\n  volume={15},\n  number={12},\n  pages={1053--1058},\n  doi={10.1038/s41592-018-0229-2}\n}",
+  "evidence_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6289068",
+   "https://www.nature.com/articles/s41592-018-0229-2.pdf",
+   "https://arxiv.org/abs/1709.02082"
+  ],
+  "notes": "Re-search confirms the title, the five authors (full first names now filled in: Romain, Jeffrey, Michael B., Michael I., Nir), Nature Methods 15:1053-1058 (2018), the DOI, and the publication date of 30 Nov 2018. Issue 12 matches a Nov/Dec 2018 issue but was not shown in this search. This is the paper that introduces scVI, so it supports the stated use."
+ },
+ {
+  "key": "kock2025aida",
+  "status": "verified",
+  "bibtex": "@article{kock2025aida,\n  title={Asian diversity in human immune cells},\n  author={Kock, Kian Hong and others},\n  journal={Cell},\n  year={2025},\n  volume={188},\n  number={8},\n  pages={2288--2306.e24},\n  doi={10.1016/j.cell.2025.02.017}\n}",
+  "evidence_urls": [
+   "https://pure.kaist.ac.kr/en/publications/asian-diversity-in-human-immune-cells/",
+   "https://researchportal.hkust.edu.hk/en/publications/asian-diversity-in-human-immune-cells/",
+   "https://research.a-star.edu.sg/articles/highlights/single-cell-maps-unveil-asias-immune-diversity/"
+  ],
+  "notes": "Re-search confirms Kock et al., Cell 188(8):2288-2306, Apr 2025, DOI 10.1016/j.cell.2025.02.017. The '.e24' page suffix was not seen in this search; it is kept from the earlier entry. The paper describes the AIDA cohort (1,265,624 cells from 619 donors, with age and sex effects), so it supports the stated use."
+ },
+ {
+  "key": "sikkema2023hlca",
+  "status": "verified",
+  "bibtex": "@article{sikkema2023hlca,\n  title={An integrated cell atlas of the lung in health and disease},\n  author={Sikkema, Lisa and others},\n  journal={Nature Medicine},\n  year={2023},\n  volume={29},\n  number={6},\n  pages={1563--1577},\n  doi={10.1038/s41591-023-02327-2}\n}",
+  "evidence_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10258468",
+   "https://www.nature.com/articles/s41591-023-02327-2.pdf"
+  ],
+  "notes": "Re-search confirms Nat Med 29(6):1563-1577, June 2023, DOI 10.1038/s41591-023-02327-2, PMID 37291214. Added issue number 6, which was missing from the earlier entry. The paper describes the integrated HLCA (about 2.4M cells from 486 individuals), so it supports the stated use."
+ },
+ {
+  "key": "buckley2023",
+  "status": "verified",
+  "bibtex": "@article{buckley2023,\n  title={Cell-type-specific aging clocks to quantify aging and rejuvenation in neurogenic regions of the brain},\n  author={Buckley, Matthew T. and Sun, Eric D. and George, Benson M. and Liu, Ling and Schaum, Nicholas and Xu, Lucy and Reyes, Jaime M. and Goodell, Margaret A. and Weissman, Irving L. and Wyss-Coray, Tony and Rando, Thomas A. and Brunet, Anne},\n  journal={Nature Aging},\n  year={2023},\n  volume={3},\n  number={1},\n  pages={121--137},\n  doi={10.1038/s43587-022-00335-4}\n}",
+  "evidence_urls": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10154228/",
+   "https://link.springer.com/article/10.1038/s43587-022-00335-4"
+  ],
+  "notes": "Re-search confirms Nature Aging 3:121-137 (Jan 2023 issue; online Dec 2022), DOI 10.1038/s43587-022-00335-4. The search listed 12 authors, which now replace 'and others'. The bioRxiv preprint had a different title ('...regenerative regions...'). The paper builds single-cell transcriptomic aging clocks in the mouse SVZ, so it supports the 'prior single-cell clocks (mouse)' use."
+ },
+ {
+  "key": "xie2026scageclock",
+  "status": "verified",
+  "bibtex": "@article{xie2026scageclock,\n  title={scAgeClock: a single-cell transcriptome-based human aging clock model using gated multi-head attention neural networks},\n  author={Xie, Gangcai},\n  journal={npj Aging},\n  year={2026},\n  volume={12},\n  pages={75},\n  doi={10.1038/s41514-026-00379-5}\n}",
+  "evidence_urls": [
+   "https://www.nature.com/articles/s41514-026-00379-5",
+   "https://www.biorxiv.org/content/10.1101/2025.08.29.673183.full.pdf",
+   "https://pypi.org/project/scageclock"
+  ],
+  "notes": "CORRECTED: the journal version is now found. A search restricted to nature.com returned 'scAgeClock: a single-cell transcriptome-based human aging clock model using gated multi-head attention neural networks' by Gangcai Xie, npj Aging volume 12, article 75 (2026), at nature.com/articles/s41514-026-00379-5. The entry therefore changes from @misc (bioRxiv) to @article. The journal title has a hyphen ('transcriptome-based'); the preprint title has none. The DOI 10.1038/s41514-026-00379-5 is inferred from the nature.com article URL, the standard Nature DOI pattern. The page itself, nature.com and Crossref could not be fetched from this session (the network settings do not allow those hosts), so the volume and article number come from the search snippet only. The search names a single author, Gangcai Xie. Preprint: bioRxiv DOI 10.1101/2025.08.29.673183 (Aug 2025). The model is trained on more than 16M CZ CELLxGENE Discover cells, the data that Census serves, so it supports the 'prior Census-trained clock' use."
+ },
+ {
+  "key": "boiarsky2024",
+  "status": "verified",
+  "bibtex": "@article{boiarsky2024,\n  title={Deeper evaluation of a single-cell foundation model},\n  author={Boiarsky, Rebecca and Singh, N. and Buendia, A. and Getz, G. and Sontag, D.},\n  journal={Nature Machine Intelligence},\n  year={2024},\n  volume={6},\n  number={12},\n  pages={1443--1446},\n  doi={10.1038/s42256-024-00949-w}\n}",
+  "evidence_urls": [
+   "https://www.microsoft.com/en-us/research/?p=1131261",
+   "https://ouci.dntb.gov.ua/works/4VjYRzW4",
+   "https://scholars.cityu.edu.hk/en/publications/reply-to-deeper-evaluation-of-a-single-cell-foundation-model/"
+  ],
+  "notes": "Re-search confirms Nat Mach Intell 6(12):1443-1446 (2024), DOI 10.1038/s42256-024-00949-w, first author Rebecca Boiarsky. Co-author initials are from the hint; their full names were not re-confirmed. This is a Matters Arising piece that re-evaluates scBERT with added baselines and ablations; the related preprint compares the model with logistic regression. It supports the 'foundation models vs simple baselines' use, but only for scBERT, one model, not foundation models in general."
+ },
+ {
+  "key": "delange2020",
+  "status": "verified",
+  "bibtex": "@article{delange2020,\n  title={Commentary: Correction procedures in brain-age prediction},\n  author={de Lange, Ann-Marie G. and Cole, James H.},\n  journal={NeuroImage: Clinical},\n  year={2020},\n  volume={26},\n  pages={102229},\n  doi={10.1016/j.nicl.2020.102229}\n}",
+  "evidence_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7049655",
+   "https://discovery-pp.ucl.ac.uk/id/eprint/10093549",
+   "https://biobank.ndph.ox.ac.uk/crystal/pub.cgi?id=7506"
+  ],
+  "notes": "Re-search confirms NeuroImage: Clinical 26:102229 (2020), online 24 Feb 2020, DOI 10.1016/j.nicl.2020.102229, PMID 32120292. The paper compares age-bias correction procedures for brain-age delta (methods M1-M3 on UK Biobank data), so it supports the age-gap bias-correction use. It deals with the regression-to-the-mean bias in brain-age, not single-cell clocks."
+ },
+ {
+  "key": "horvath2013",
+  "status": "verified",
+  "bibtex": "@article{horvath2013,\n  title={DNA methylation age of human tissues and cell types},\n  author={Horvath, Steve},\n  journal={Genome Biology},\n  year={2013},\n  volume={14},\n  number={10},\n  pages={R115},\n  doi={10.1186/gb-2013-14-10-r115}\n}",
+  "evidence_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4015143/",
+   "https://doi.org/10.1186/gb-2013-14-10-r115"
+  ],
+  "notes": "Re-search confirms that Steve Horvath is the sole author, Genome Biology 14:R115, published 21 Oct 2013, PMC4015143, and the DOI. Issue 10 comes from the DOI string. This is the foundational multi-tissue epigenetic clock paper, so it supports the aging-clocks background use."
+ },
+ {
+  "key": "pearce2025transcriptformer",
+  "status": "verified",
+  "bibtex": "@article{pearce2025transcriptformer,\n  title = {A Cross-Species Generative Cell Atlas Across 1.5 Billion Years of Evolution: The {TranscriptFormer} Single-cell Model},\n  author = {Pearce, James D. and others},\n  journal = {bioRxiv},\n  year = {2025},\n  doi = {10.1101/2025.04.25.650731}\n}",
+  "evidence_urls": [
+   "https://www.biorxiv.org/content/10.1101/2025.04.25.650731.full.pdf",
+   "https://pypi.org/project/transcriptformer/",
+   "https://cs.sciencecast.org/casts/cn4d7lzxbefu",
+   "https://sciety.org/articles/activity/10.1126/science.aec8514"
+  ],
+  "notes": "I searched again and confirmed the title, the bioRxiv DOI and the 2025 date. PyPI and ScienceCast confirm James D. Pearce as first author, with Simmonds, Karaletsos and Quake also on the paper. One AI summary named Karaletsos and Quake as 'lead authors'; they are the senior authors and Pearce is first. A peer-reviewed Science version exists: 'TranscriptFormer: A generative cell atlas across 1.5 billion years of evolution', DOI 10.1126/science.aec8514. A secondary source dates it to 7 May 2026. I did not confirm its volume or pages, so the entry still cites the preprint; consider switching to the Science version once those are confirmed. Citing this paper for TranscriptFormer embeddings is appropriate: it is trained as both a generative and an embedding model. Crossref, sciety.org and link.springer.com are blocked in this session, so I could not check further."
+ },
+ {
+  "key": "perez2022lupus",
+  "status": "verified",
+  "bibtex": "@article{perez2022lupus,\n  title = {Single-cell {RNA}-seq reveals cell type--specific molecular and genetic associations to lupus},\n  author = {Perez, Richard K. and others},\n  journal = {Science},\n  year = {2022},\n  volume = {376},\n  number = {6589},\n  pages = {eabf1970},\n  doi = {10.1126/science.abf1970}\n}",
+  "evidence_urls": [
+   "https://authors.library.caltech.edu/114200",
+   "https://dspace.mit.edu/handle/1721.1/147068",
+   "https://stacks.cdc.gov/view/cdc/119561",
+   "https://compmed.ucla.edu/news/136"
+  ],
+  "notes": "Every field matches: Science, 8 April 2022, volume 376, issue 6589, article eabf1970, PMID 35389781, PMC9297655. The study profiled more than 1.2 million PBMCs from 162 SLE cases and 99 controls (GEO GSE137029), so citing it for the lupus cohort controls fits. Note that the cohort is mostly SLE cases."
+ },
+ {
+  "key": "gabitto2024seaad",
+  "status": "verified",
+  "bibtex": "@article{gabitto2024seaad,\n  title = {Integrated multimodal cell atlas of {Alzheimer's} disease},\n  author = {Gabitto, Mariano I. and Travaglini, Kyle J. and others},\n  journal = {Nature Neuroscience},\n  year = {2024},\n  volume = {27},\n  number = {12},\n  pages = {2366--2383},\n  doi = {10.1038/s41593-024-01774-5}\n}",
+  "evidence_urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/39402379/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11614693",
+   "https://www.nature.com/nature-index/article/10.1038/s41593-024-01774-5"
+  ],
+  "notes": "Every field matches: Nat Neurosci 2024 Dec;27(12):2366-2383, published online October 2024, PMID 39402379. This is the SEA-AD MTG study of 84 donors and 3.4 million nuclei, so it fits the SEA-AD brain cohort citation. Its donors span the range of AD pathology, so they are not all healthy aging controls."
+ },
+ {
+  "key": "muralidharan2025",
+  "status": "verified",
+  "bibtex": "@article{muralidharan2025,\n  title = {Human Brain Cell-Type-Specific Aging Clocks Based on Single-Nuclei Transcriptomics},\n  author = {Muralidharan, Chandramouli and Zakar-Poly{\\'a}k, Enik{\\H{o}} and Adami, Anita and Abbas, Anna A. and Sharma, Yogita and Garza, Raquel and Johansson, Jenny G. and Atacho, Diahann A. M. and Renner, {\\'E}va and Palkovits, Mikl{\\'o}s and Kerepesi, Csaba and Jakobsson, Johan and Pircs, Karolina},\n  journal = {Advanced Science},\n  year = {2025},\n  volume = {12},\n  number = {43},\n  pages = {e06109},\n  doi = {10.1002/advs.202506109}\n}",
+  "evidence_urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/40878446/",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12631854/",
+   "https://semmelweis.hu/hcemm-neurobiology/files/2025/09/Advanced-Science-2025-Muralidharan-Human-Brain-Cell\u2010Type\u2010Specific-Aging-Clocks-Based-on-Single\u2010Nuclei-Transcriptomics.pdf",
+   "https://lup.lub.lu.se/record/fb413215-3659-4316-9c65-732156b92d7c"
+  ],
+  "notes": "The bibliographic fields are confirmed: Adv Sci 2025 Nov;12(43):e06109, published online 29 August 2025. Search confirms the co-authors Zakar-Poly\u00e1k, Kerepesi and Pircs. I could not check the full 13-name author list against PubMed or PMC because those hosts are blocked here. USE MISMATCH: this paper does not support 'poor external replication'. Its abstract says the clocks trained on each major cell type predicted chronological age accurately and 'remained robust in independent single-nucleus RNA-sequencing datasets'. Cite it as a prior brain cell-type clock only. Either drop the claim of poor external replication, or support it with your own re-evaluation or another source. One more limit: it used a single region (prefrontal cortex) from 31 donors."
+ },
+ {
+  "key": "agingscfm2026",
+  "status": "partially_verified",
+  "bibtex": "@article{agingscfm2026,\n  title = {Benchmarking single-cell foundation models for aging biology},\n  journal = {bioRxiv},\n  year = {2026},\n  doi = {10.64898/2026.09.21.753191}\n}",
+  "evidence_urls": [
+   "https://sciety.org/articles/activity/10.64898/2026.09.21.753191"
+  ],
+  "notes": "Two searches confirmed the title, the bioRxiv DOI and the 2026 date. I could not find the author list in any search snippet, and sciety.org, biorxiv.org and Crossref are blocked here, so the author field is missing and must be added. The abstract benchmarks 10 general-purpose scFMs, 3 aging-specific models and conventional baselines on 5 biological questions, using more than 2.5 million cells. SCimilarity did best at identifying rare cell states in out-of-distribution datasets. That makes it a plausible 'closest prior benchmark'. The abstract does not let me confirm the separate claim that it relies on 'cell-level internal validation', and its out-of-distribution evaluation may weaken that characterization. Check the full text before making that claim."
+ },
+ {
+  "key": "dersimonian1986",
+  "status": "verified",
+  "bibtex": "@article{dersimonian1986,\n  title = {Meta-analysis in clinical trials},\n  author = {DerSimonian, Rebecca and Laird, Nan},\n  journal = {Controlled Clinical Trials},\n  year = {1986},\n  volume = {7},\n  number = {3},\n  pages = {177--188},\n  doi = {10.1016/0197-2456(86)90046-2}\n}",
+  "evidence_urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/3802833/",
+   "https://www.biostat.jhsph.edu/~fdominic/teaching/bio656/references/sdarticle.pdf"
+  ],
+  "notes": "Every field matches: Control Clin Trials 1986 Sep;7(3):177-88, PMID 3802833. This is the standard citation for the random-effects meta-analysis method."
+ },
+ {
+  "key": "smith2019",
+  "status": "verified",
+  "bibtex": "@article{smith2019,\n  title = {Estimation of brain age delta from brain imaging},\n  author = {Smith, Stephen M. and Vidaurre, Diego and Alfaro-Almagro, Fidel and Nichols, Thomas E. and Miller, Karla L.},\n  journal = {NeuroImage},\n  year = {2019},\n  volume = {200},\n  pages = {528--539},\n  doi = {10.1016/j.neuroimage.2019.06.017}\n}",
+  "evidence_urls": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6711452/",
+   "https://www.ukbiobank.ac.uk/publications/estimation-of-brain-age-delta-from-brain-imaging/"
+  ],
+  "notes": "Every field matches: NeuroImage 200 (2019) 528-539, PMC6711452. The paper describes the age-dependence bias in the age delta (regression toward the mean, non-Gaussian age distributions) and proposes corrections, so it fits the age-gap bias citation."
+ },
+ {
+  "key": "lungclock2026",
+  "status": "verified",
+  "bibtex": "@article{lungclock2026,\n  title = {Cellular hallmarks and aging clock of the human lung parenchyma},\n  author = {Xu, Ke and Kim, Grace S. and others},\n  journal = {Nature Communications},\n  year = {2026},\n  doi = {10.1038/s41467-026-75427-5}\n}",
+  "evidence_urls": [
+   "https://link.springer.com/10.1038/s41467-026-75427-5",
+   "https://www.citedrive.com/en/discovery/c29-25-cellular-hallmarks-of-lung-aging-revealed-by-single-cell-and-spatial-transcriptomics/"
+  ],
+  "notes": "Two searches confirmed the title, the journal (Nature Communications), the publication date (15 July 2026) and the DOI. Ke Xu and Grace S. Kim are co-first authors, with Atharva Bhagwat also among the authors. I could not confirm the volume or article number because link.springer.com is blocked here, so those fields are missing; add them before submission. The related ATS conference abstract describes an scRNA-seq aging clock built from 184 lung parenchyma samples aged 15 to 80, with spatial data from 70 more, so it fits the 'prior lung single-cell aging clock' citation. Do not confuse it with the separate January 2026 Nature Communications lung-aging paper (DOI 10.1038/s41467-026-68810-9)."
+ },
+ {
+  "key": "theodoris2023geneformer",
+  "status": "verified",
+  "bibtex": "@article{theodoris2023geneformer,\n  title={Transfer learning enables predictions in network biology},\n  author={Theodoris, Christina V. and Xiao, Ling and Chopra, Anant and Chaffin, Mark D. and Al Sayed, Zeina R. and Hill, Matthew C. and Mantineo, Helene and Brydon, Elizabeth M. and Zeng, Zexian and Liu, X. Shirley and Ellinor, Patrick T.},\n  journal={Nature},\n  volume={618},\n  number={7965},\n  pages={616--624},\n  year={2023},\n  doi={10.1038/s41586-023-06139-9}\n}",
+  "evidence_urls": [
+   "https://ideas.repec.org/a/nat/nature/v618y2023i7965d10.1038_s41586-023-06139-9.html",
+   "https://www.nature.com/articles/s41586-023-06139-9.pdf",
+   "https://www.broadinstitute.org/publications/broad1338371"
+  ],
+  "notes": "Re-checked: Nature 618(7965):616-624, published online 31 May 2023, DOI 10.1038/s41586-023-06139-9, PMID 37258680. This is the original Geneformer paper, so it supports the stated use. I did not re-check the full 11-author list name by name; it is kept from the earlier pass."
+ },
+ {
+  "key": "soundlife",
+  "status": "verified",
+  "bibtex": "@article{soundlife,\n  title={Multi-omic profiling reveals age-related immune dynamics in healthy adults},\n  author={Gong, Qiuyu and others},\n  journal={Nature},\n  year={2025},\n  doi={10.1038/s41586-025-09686-5}\n}",
+  "evidence_urls": [
+   "https://www.nature.com/nature-index/article/10.1038/s41586-025-09686-5",
+   "https://olink.com/publication/multi-omic-profiling-reveals-age-related-immune-dynamics-in-healthy-adults",
+   "https://bohrium.dp.tech/paper/arxiv/33271118",
+   "https://alleninstitute.org/news/how-age-affects-vaccine-responses-and-how-to-make-them-better"
+  ],
+  "notes": "Title, Nature, 2025 (online 29 Oct 2025) and DOI are confirmed. The first author's full name, Qiuyu Gong, is confirmed by the preprint's author list (Qiuyu Gong, Mehul Sharma, Emma L. Kuan, Marla C. Glass, ...); Olink lists 'Gong Q.'. Nature Index shows 57 authors. Volume and pages were not found, so they are left out. The cohort is the Allen Institute and Benaroya longitudinal healthy-adult cohort (more than 96 adults aged 25-65 followed for 2 years, over 16 million PBMCs). That fits Sound Life, but the secondary summaries I saw did not use the name 'Sound Life', so check it against the paper if the exact label matters. The 2024 bioRxiv preprint had a different title ('Longitudinal Multi-omic Immune Profiling Reveals Age-Related Immune Cell Dynamics in Healthy Adults')."
+ },
+ {
+  "key": "li2025scimmuaging",
+  "status": "verified",
+  "bibtex": "@article{li2025scimmuaging,\n  title={Single-cell immune aging clocks reveal inter-individual heterogeneity during infection and vaccination},\n  author={Li, Wenchao and Zhang, Zhenhua and Kumar, Saumya and others},\n  journal={Nature Aging},\n  volume={5},\n  number={4},\n  pages={607--621},\n  year={2025},\n  doi={10.1038/s43587-025-00819-z}\n}",
+  "evidence_urls": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12003178/",
+   "https://www.immunosensation.de/publications/single-cell-immune-aging-clocks-reveal-inter-individual-heterogeneity-during-infection-and-vaccination",
+   "https://www.helmholtz-hzi.de/en/media-center/newsroom/news-detail/aging-clock-reveals-aging-processes-in-immune-cells/"
+  ],
+  "notes": "Confirmed: first author Wenchao Li, senior author Yang Li, Nature Aging 5(4):607-621, published 5 March 2025. The sc-ImmuAging single-cell clocks cover monocytes, CD4 T cells, CD8 T cells, NK cells and B cells, so the paper supports the stated use. The 2nd and 3rd authors (Zhang, Kumar) are kept from the earlier pass; I did not re-check them."
+ },
+ {
+  "key": "tomusiak2026tictock",
+  "status": "verified",
+  "bibtex": "@article{tomusiak2026tictock,\n  title={Single-cell transcriptomics reveal intrinsic and systemic T cell aging in COVID-19 and HIV},\n  author={Tomusiak, Alan and Lore, Sierra and Scheibye-Knudsen, Morten and Verdin, Eric},\n  journal={Aging (Albany NY)},\n  volume={18},\n  year={2026},\n  doi={10.18632/aging.206353}\n}",
+  "evidence_urls": [
+   "https://aging-us.com/article/206353",
+   "https://www.aging-us.com/full/206353",
+   "https://www.eurekalert.org/news-releases/1117098"
+  ],
+  "notes": "Confirmed: authors, title, Aging volume 18, published 8 Feb 2026, DOI. The paper introduces Tictock, a T-cell clock across six T-cell subsets, so it supports the stated use. Pages are left out because sources disagree (pp 5-28 vs 5-29). The issue number was not confirmed."
+ },
+ {
+  "key": "kendiukhov2026",
+  "status": "partially_verified",
+  "bibtex": "@article{kendiukhov2026,\n  title={Inflammation-linked aging signals in frozen single-cell foundation models: donor-aware detection and robustness testing},\n  author={Kendiukhov, Ihor},\n  journal={Biogerontology},\n  volume={27},\n  pages={132},\n  year={2026},\n  doi={10.1007/s10522-026-10471-8}\n}",
+  "evidence_urls": [
+   "https://sciety.org/articles/activity/10.21203/rs.3.rs-9289672/v1"
+  ],
+  "notes": "DOWNGRADED from verified. Three standard searches, including an exact-DOI search, found no page for the Biogerontology version (DOI 10.1007/s10522-026-10471-8, vol. 27, art. 132). They found only the Research Square preprint with this title (DOI 10.21203/rs.3.rs-9289672/v1). link.springer.com, pmc.ncbi.nlm.nih.gov and sciety.org cannot be reached from this session, so I could not check the journal, volume, article number, PMID 42509463 or PMC13407579 that the earlier pass gave. Authorship is also weak: one search summary linked Ihor Kendiukhov to the work, but the result snippets did not show an author list. The title and content are confirmed and fit the stated use: frozen scGPT and Geneformer embeddings, donor-aware age-signal detection, and inflammation and NF-kB convergence. Before citing, confirm the journal record at doi.org. If it cannot be confirmed, cite the Research Square preprint instead (10.21203/rs.3.rs-9289672/v1)."
+ },
+ {
+  "key": "fieller1957",
+  "status": "verified",
+  "bibtex": "@article{fieller1957,\n  title={Tests for rank correlation coefficients. {I}},\n  author={Fieller, E. C. and Hartley, H. O. and Pearson, E. S.},\n  journal={Biometrika},\n  volume={44},\n  number={3-4},\n  pages={470--481},\n  year={1957},\n  doi={10.1093/biomet/44.3-4.470}\n}",
+  "evidence_urls": [
+   "https://www.scilit.net/publications/9ad7130e35537136960b1b9f2b973d14",
+   "https://arxiv.org/pdf/1712.06941"
+  ],
+  "notes": "Confirmed: Biometrika 44(3-4):470-481, December 1957. This is the standard source for treating Fisher-z of Spearman rho as approximately normal, with variance about 1.06/(n-3); later work attributes the empirical Fisher-type transform result to it. It plausibly supports the stated use. I did not read the full text."
+ },
+ {
+  "key": "kaufman2012leakage",
+  "status": "verified",
+  "bibtex": "@article{kaufman2012leakage,\n  title={Leakage in data mining: formulation, detection, and avoidance},\n  author={Kaufman, Shachar and Rosset, Saharon and Perlich, Claudia and Stitelman, Ori},\n  journal={ACM Transactions on Knowledge Discovery from Data},\n  volume={6},\n  number={4},\n  pages={15:1--15:21},\n  year={2012},\n  doi={10.1145/2382577.2382579}\n}",
+  "evidence_urls": [
+   "https://www.doi.org/10.1145/2382577.2382579",
+   "https://cris.iucc.ac.il/en/publications/leakage-in-data-mining-formulation-detection-and-avoidance-2/",
+   "https://dblp.uni-trier.de/rec/conf/kdd/KaufmanRP11.html"
+  ],
+  "notes": "Confirmed: TKDD 6(4), December 2012, with four authors. This is the expanded version of the KDD 2011 paper (3 authors, pp. 556-563). The article-number page range (15:1-15:21) is kept from the earlier pass; I did not re-check it. It is a standard reference on data leakage, so it supports the stated use."
+ },
+ {
+  "key": "kriukov2025",
+  "status": "verified",
+  "bibtex": "@article{kriukov2025,\n  title={Do we actually need aging clocks?},\n  author={Kriukov, Dmitrii and Efimov, Evgeniy and Gelfand, Mikhail and Moskalev, Alexey and Khrameeva, Ekaterina},\n  journal={npj Aging},\n  volume={12},\n  number={1},\n  pages={15},\n  year={2025},\n  doi={10.1038/s41514-025-00312-2}\n}",
+  "evidence_urls": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12820280/"
+  ],
+  "notes": "Confirmed: authors, title and npj Aging 12(1):15, published December 2025 (PMC: 2025 Dec 19). Volume 12 is the 2026 volume, so the journal may give the year as 2026; 2025 follows the online date. The DOI is kept from the earlier pass, and the search snippets did not show it. The paper critiques the practical value of aging clocks (vague definitions, inconsistent validation, ignored uncertainty), so it supports the stated use."
+ }
+]
