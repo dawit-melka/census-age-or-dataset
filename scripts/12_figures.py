@@ -177,7 +177,7 @@ def fig6():
     from matplotlib.lines import Line2D
     ax.legend(handles=[Line2D([], [], marker="o", ls="", color=TEXT2, label="OneK1K → AIDA"), Line2D([], [], marker="s", ls="", color=TEXT2, label="AIDA → OneK1K"),
                        Line2D([], [], marker="o", ls="", markerfacecolor="none", markeredgecolor=TEXT2, label="after 10% recalibration"),
-                       Line2D([], [], color=TEXT2, ls=":", lw=0.8, label="null recal. (AIDA)"), Line2D([], [], color=TEXT2, ls="--", lw=0.8, label="null recal. (OneK1K)")], fontsize=6, loc="lower right")
+                       Line2D([], [], color=TEXT2, ls=":", lw=0.8, label="null recal. (AIDA)"), Line2D([], [], color=TEXT2, ls="--", lw=0.8, label="null recal. (OneK1K)")], fontsize=6, loc="upper center", bbox_to_anchor=(0.45, -0.24), ncol=3)
     ax = axes[1]
     for t, ls in [("blood", "-"), ("brain", "--")]:
         p = f"{ek.ROOT}/results/metrics/learning_curve__{t}.csv"
