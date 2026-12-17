@@ -1,0 +1,25 @@
+collection,n,rho,feature,seen,mae
+Asian Immune Diversity Atlas (AIDA),21,0.6257311262452797,geneformer,False,14.561000868949003
+COVID-19 immune features revealed by a large-scale single-cell transcriptome atlas,25,-0.39853625874942183,geneformer,True,22.748408850997137
+Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,0.05548800340931481,geneformer,True,26.633134596614756
+Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,0.45090679454610516,geneformer,True,26.391518597785108
+Single-cell multi-omics analysis of the immune response in COVID-19,11,0.8909090909090911,geneformer,True,10.271200868085277
+Time-resolved Systems Immunology Reveals a Late Juncture Linked to Fatal COVID-19,13,0.21428571428571427,geneformer,True,12.731055890920755
+Asian Immune Diversity Atlas (AIDA),21,0.8167643049743681,tf_sapiens,False,14.067392066589735
+COVID-19 immune features revealed by a large-scale single-cell transcriptome atlas,25,0.20543503473253566,tf_sapiens,True,20.381804478075704
+Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,0.47309715763964244,tf_sapiens,True,25.96220093598587
+Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,0.47855168397860365,tf_sapiens,True,32.41412091502801
+Single-cell multi-omics analysis of the immune response in COVID-19,11,0.9,tf_sapiens,True,12.14051346423895
+Time-resolved Systems Immunology Reveals a Late Juncture Linked to Fatal COVID-19,13,0.41208791208791207,tf_sapiens,True,13.589013843169742
+Asian Immune Diversity Atlas (AIDA),21,0.7771281692516662,scvi,False,14.965647586743769
+COVID-19 immune features revealed by a large-scale single-cell transcriptome atlas,25,0.13220303360836722,scvi,True,22.16395827797688
+Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,0.4721186861509513,scvi,True,26.40620168484048
+Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,0.44705220621727976,scvi,True,23.65509115327866
+Single-cell multi-omics analysis of the immune response in COVID-19,11,0.7545454545454545,scvi,True,11.939532970471591
+Time-resolved Systems Immunology Reveals a Late Juncture Linked to Fatal COVID-19,13,0.40659340659340654,scvi,True,13.158301981468556
+Asian Immune Diversity Atlas (AIDA),21,0.6777129435865282,hvg,False,11.33429560768794
+COVID-19 immune features revealed by a large-scale single-cell transcriptome atlas,25,0.18963233975310984,hvg,True,16.78901031978105
+Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,0.3247844128126691,hvg,True,24.040843160672118
+Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,0.3246518248741762,hvg,True,22.679743311799665
+Single-cell multi-omics analysis of the immune response in COVID-19,11,0.8363636363636365,hvg,True,12.923221392959203
+Time-resolved Systems Immunology Reveals a Late Juncture Linked to Fatal COVID-19,13,0.32417582417582413,hvg,True,14.488808005867579

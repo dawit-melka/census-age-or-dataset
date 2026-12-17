@@ -14,6 +14,7 @@ FAM_COL = {"embedding": "#257de0", "expression": "#f47230", "baseline": "#00b894
 FEATS = [("scvi", "scVI", "embedding"), ("tf_sapiens", "TF-Sapiens", "embedding"), ("tf_exemplar", "TF-Exemplar", "embedding"),
          ("geneformer", "Geneformer", "embedding"), ("hvg", "HVG pseudobulk", "expression"), ("randproj", "Random proj.", "expression"),
          ("composition", "Composition", "baseline"), ("qc", "QC only", "baseline")]
+MARK = {"scvi": "o", "tf_sapiens": "^", "tf_exemplar": "v", "geneformer": "P", "hvg": "s", "randproj": "X", "composition": "D", "qc": "h"}
 FNAME = {f: n for f, n, _ in FEATS}; FFAM = {f: fam for f, _, fam in FEATS}
 TISSUES = ["blood", "brain", "lung"]; TNAME = {"blood": "Blood", "brain": "Brain (cortex)", "lung": "Lung"}
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 8, "axes.edgecolor": TEXT2, "axes.labelcolor": TEXT,
@@ -33,6 +34,11 @@ def metrics(tag="main"):
         p = f"{ek.ROOT}/results/metrics/{tag}__{t}.csv"
         if os.path.exists(p): out.append(pd.read_csv(p))
     return pd.concat(out, ignore_index=True) if out else pd.DataFrame()
+
+def feat_legend(fig, feats, ncol=7, y=-0.01):
+    from matplotlib.lines import Line2D
+    h = [Line2D([], [], color=FAM_COL[FFAM[f]], marker=MARK[f], markersize=4.5, linewidth=1.3, markeredgecolor=SURF, markeredgewidth=0.5, label=FNAME[f]) for f in feats]
+    fig.legend(handles=h, loc="lower center", ncol=ncol, fontsize=7, bbox_to_anchor=(0.5, y), handlelength=2.2)
 
 def fam_legend(ax, fams=("embedding", "expression", "baseline"), loc="lower right"):
     from matplotlib.patches import Patch
@@ -62,8 +68,8 @@ def fig1():
 # ---------------------------------------------------------------- Fig 2: split-regime ladder
 def fig2():
     m = metrics(); cell = pd.concat([pd.read_csv(f"{ek.ROOT}/results/metrics/cell__{t}.csv") for t in TISSUES if os.path.exists(f"{ek.ROOT}/results/metrics/cell__{t}.csv")])
-    regs = ["R0", "R0g", "R1", "R2"]; xl = {"R0": "Random\ncell", "R0g": "Cell,\ndonor-grouped", "R1": "Donor\n5-fold", "R2": "Leave-one-\ncollection-out"}
-    fig, axes = plt.subplots(2, 3, figsize=(7.2, 4.6), sharex=True)
+    regs = ["R0", "R0g", "R1", "R2"]; xl = {"R0": "R0\ncell", "R0g": "R0g\ncell,\ngrouped", "R1": "R1\ndonor\n5-fold", "R2": "R2\nLOCO"}
+    fig, axes = plt.subplots(2, 3, figsize=(7.2, 5.0), sharex=True)
     for j, t in enumerate(TISSUES):
         for i, (met, lab) in enumerate([("r", "Pooled Pearson r"), ("wc_rho_all", "Within-collection ρ (pooled)")]):
             ax = axes[i, j]; ax.axhline(0, color=TEXT2, linewidth=0.6)
@@ -75,14 +81,12 @@ def fig2():
                     ys.append(row[met].iloc[0] if len(row) else np.nan)
                 ys = np.array(ys, float)
                 if np.isfinite(ys).sum() == 0: continue
-                ax.plot(range(4), ys, "-o", color=FAM_COL[fam], linewidth=1.4, markersize=4, alpha=0.9, markeredgecolor=SURF, markeredgewidth=0.6)
-                last = np.where(np.isfinite(ys))[0][-1]
-                if t == "blood" and i == 0: ax.annotate(name, (last, ys[last]), xytext=(4, 0), textcoords="offset points", fontsize=5.5, color=TEXT2, va="center")
+                ax.plot(range(4), ys, "-", marker=MARK[f], color=FAM_COL[fam], linewidth=1.3, markersize=4.5, alpha=0.9, markeredgecolor=SURF, markeredgewidth=0.5)
             ax.set_xticks(range(4)); ax.set_xticklabels([xl[r] for r in regs], fontsize=6)
             if j == 0: ax.set_ylabel(lab)
             if i == 0: ax.set_title(TNAME[t])
             ax.set_ylim(-0.7, 1.0)
-    fam_legend(axes[1, 2], loc="lower left"); fig.tight_layout(); save(fig, "fig2_ladder")
+    feat_legend(fig, ["scvi", "tf_sapiens", "tf_exemplar", "hvg", "randproj", "composition", "qc"]); fig.tight_layout(rect=(0, 0.05, 1, 1)); save(fig, "fig2_ladder")
 
 # ---------------------------------------------------------------- Fig 3: how much is dataset identity
 def fig3():
@@ -164,7 +168,7 @@ def fig6():
         ax.scatter(s.mae_recal, y + off, facecolors="none", edgecolors=[FAM_COL[FFAM[f]] for f in feats], s=22, marker="o" if k == 0 else "s", zorder=3)
         for yi, a, b in zip(y + off, s.mae, s.mae_recal): ax.plot([b, a], [yi, yi], color=GRID, linewidth=1.5, zorder=1)
     ax.set_yticks(y); ax.set_yticklabels([FNAME[f] for f in feats]); ax.set_xlabel("MAE in target cohort (years)")
-    ax.set_title("Cross-cohort transfer (blood, ages 21–77)"); ax.grid(axis="y", visible=False)
+    ax.set_title("a  Cross-cohort transfer (blood, ages 21–77)", loc="left"); ax.grid(axis="y", visible=False)
     from matplotlib.lines import Line2D
     ax.legend(handles=[Line2D([], [], marker="o", ls="", color=TEXT2, label="OneK1K → AIDA"), Line2D([], [], marker="s", ls="", color=TEXT2, label="AIDA → OneK1K"),
                        Line2D([], [], marker="o", ls="", markerfacecolor="none", markeredgecolor=TEXT2, label="after 10% recalibration")], fontsize=6, loc="lower right")
@@ -178,9 +182,13 @@ def fig6():
             full = g[g.n_train.astype(str) == "all"].wc_rho_all.mean(); s = g.dropna(subset=["n"]).groupby("n").wc_rho_all.agg(["mean", "std"])
             s = s[s["std"] > 0]  # drop sizes at or above the smallest training fold (identical to the full fit)
             mk = {"scvi": "o", "tf_sapiens": "^", "tf_exemplar": "v", "hvg": "s", "composition": "D"}.get(f, "o")
-            ax.plot(s.index, s["mean"], ls, color=FAM_COL[FFAM[f]], marker=mk, markersize=3.5, linewidth=1.3, markeredgecolor=SURF, markeredgewidth=0.4, label=f"{FNAME[f]} ({t})")
+            ax.plot(s.index, s["mean"], ls, color=FAM_COL[FFAM[f]], marker=mk, markersize=3.5, linewidth=1.3, markeredgecolor=SURF, markeredgewidth=0.4, label=FNAME[f] if t == "blood" else None)
             ax.fill_between(s.index, s["mean"] - s["std"], s["mean"] + s["std"], color=FAM_COL[FFAM[f]], alpha=0.12, linewidth=0)
-    ax.set_xscale("log"); ax.set_xlabel("Training donors (LOCO)"); ax.set_ylabel("Within-collection ρ"); ax.set_title("Data efficiency"); ax.legend(fontsize=5.5, ncol=2)
+    from matplotlib.ticker import NullFormatter, FixedLocator, FixedFormatter, NullLocator
+    ax.set_xscale("log"); ax.xaxis.set_major_locator(FixedLocator([25, 50, 100, 200, 400, 800])); ax.xaxis.set_major_formatter(FixedFormatter(["25", "50", "100", "200", "400", "800"]))
+    ax.xaxis.set_minor_locator(NullLocator()); ax.xaxis.set_minor_formatter(NullFormatter())
+    ax.set_xlabel("Training donors (LOCO)"); ax.set_ylabel("Within-collection ρ"); ax.set_title("b  Data efficiency", loc="left"); ax.set_ylim(-0.3, 0.7)
+    ax.legend(fontsize=5.5, ncol=2, loc="lower right", title="solid: blood   dashed: brain", title_fontsize=5.5)
     fig.tight_layout(); save(fig, "fig6_transfer_learning")
 
 if __name__ == "__main__":
