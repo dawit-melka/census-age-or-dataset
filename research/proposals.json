@@ -1,0 +1,230 @@
+[
+ {
+  "id": "P1",
+  "title": "Age or dataset? A confound-aware, dataset-held-out benchmark of CELLxGENE Census-hosted embeddings for donor age prediction across blood, brain and lung",
+  "research_question": "When whole datasets are held out, how much donor-age signal do the frozen embeddings hosted in the Census carry, compared with simple expression, composition, QC-only and dataset-prior baselines? The embeddings are scVI, TranscriptFormer TF-Sapiens and TF-Exemplar, with Geneformer as a leakage control. A second question: how much do cell-level and donor-level splits inflate apparent accuracy?",
+  "hypotheses": [
+   "H1: Apparent accuracy falls in a fixed order: random-cell split, then donor-grouped split, then leave-one-collection-out. Under the most leaky split, much of the 'age signal' can be recovered by a dataset-mean-age baseline alone. Dataset explains a large share of donor age: eta^2 = 0.39 in blood, 0.58 in brain and 0.21 in lung (measured).",
+   "H2: Census scVI used donor as a batch key, so it carries less age signal within a held-out dataset than TF-Sapiens or an HVG pseudobulk does.",
+   "H3: Census Geneformer (czi-11) was fine-tuned on development_stage. It should look strong in-distribution and lose that advantage under leave-one-collection-out, which would show supervision leakage.",
+   "H4: Under leave-one-collection-out, HVG pseudobulk with PCA and ridge matches or beats every foundation-model embedding. A null here (FMs no better) is publishable, and so is a TF win."
+  ],
+  "novelty_claim": "Three things are new. (1) No published donor-age evaluation of TranscriptFormer (TF-Sapiens or TF-Exemplar) or of Census-hosted scVI exists. (2) Leave-one-dataset/collection-out evaluation at Census scale across three tissues; Kendiukhov 2026 (Biogerontology) used only PBMC, only scGPT and Geneformer, and donor-aware splits without dataset holdout. (3) It is the first to flag and quantify two leakage routes in the public Census embeddings: Geneformer's supervision on development_stage, and scVI's removal of donor-level variation by design. It also adds 'dataset-prior' and QC-only baselines that report how much of a clock's score is dataset identity. scAgeClock trains a clock on the Census but does not audit splits or embeddings. The bioRxiv aging-scFM benchmark (10.64898/2026.09.21.753191) is unread and must be checked for TranscriptFormer and leave-one-dataset-out overlap before submission.",
+  "closest_prior_work": [
+   "Kendiukhov 2026, Biogerontology, 'Inflammation-linked aging signals in frozen single-cell foundation models: donor-aware detection and robustness testing' (10.1007/s10522-026-10471-8)",
+   "Benchmarking single-cell foundation models for aging biology, bioRxiv 10.64898/2026.09.21.753191; GitHub xiaomin820/Aging-scFM-Benchmark (unread)",
+   "Xie et al. scAgeClock, npj Aging 2026 (bioRxiv 2025.08.29.673183)",
+   "Kedzierska et al. 2025 Genome Biology, zero-shot limitations of scFMs",
+   "Souza & Mehta 2026 arXiv 2602.16696, parameter-free representations outperform scFMs",
+   "Li et al. 2025 Nature Aging sc-ImmuAging (donor 80/20 split)"
+  ],
+  "data": "Census 2025-11-08, opened from S3 with scripts/census_open.py. Human cells with is_primary_data==True and disease=='normal'; donors with an exact 'N-year-old stage' label and age >=20.\n\nVERIFIED counts (donor_id x dataset):\n- Human adult donors with exact ages: 4,410 across 357 datasets.\n- Blood: 2,051 donors, 53 datasets. 16 datasets have >=8 donors and age SD >=8 y, holding 2,004 donors. The largest are OneK1K-style sc-eQTL (976 donors, 'Australian', ages 20-97) and AIDA Phase 1 v2 (623 donors, 10x 5' v2, 21-77). Then 1.2M-PBMC multiplexed (99), cHSPC Illumina (90), cHSPC Ultima (48), COVID and immune-aging cohorts (8-29), and Tabula Sapiens (9).\n- Brain: 547 donors, 148 datasets. 15 datasets qualify (491 donors): PsychAD MSSM (213), HBCC (88), PD multi-region (24), SEA-AD MTG (23) and DLPFC (21), and others. The HNOCA neural-organoid 'brain' set (27 'donors', ages 22-65) must be excluded because those are organoid source-donor ages.\n- Lung: 245 donors, 23 datasets. 7 qualify (186 donors); HLCA has 86.\n\nDuplicate traps (verified):\n- 'Time-resolved Systems Immunology' appears twice with 13 identical donors.\n- cHSPC Illumina and Ultima are probably the same donors.\n- AIDA v1 (21 donors) probably overlaps v2.\n- So group the holdout by collection_name, not dataset_id.\n\nEmbeddings (contrib S3 bucket):\n- czi-15 scVI human, 50 dimensions: rows exist for 3,000 of 3,000 sampled blood cells (verified).\n- czi-17 TF-Sapiens and czi-18 TF-Exemplar, 2048 dimensions: coverage unverified, because a random-access read of 3,000 scattered rows did not finish within 9 minutes.\n- czi-11 Geneformer, from release 2025-01-30: map cells between releases via observation_joinid, which exists in obs (verified). Do not use soma_joinid for this.\n\nObs QC columns (raw_sum, nnz, raw_mean_nnz, n_measured_vars) exist (verified).",
+  "methods": "1) Sampling. For each tissue, list qualifying (collection, donor, cell_type) groups from obs and sample up to 30-50 cells per donor x cell type, capped at about 300 cells per donor. To avoid slow scattered reads, fetch embeddings in sorted, contiguous joinid blocks per dataset and subsample in memory.\n2) Features for each donor:\n   a) Mean embedding per donor, both overall and per major cell type (concatenated; missing types imputed with the training mean plus a missingness indicator).\n   b) HVG pseudobulk: log-CPM of 2,000 HVGs from summed counts, then PCA-50.\n   c) Composition: CLR-transformed proportions of coarse cell types.\n   d) QC-only: donor medians of raw_sum, nnz and raw_mean_nnz, plus assay and suspension_type.\n   e) Dataset-prior: predict the training mean age of the donor's own dataset; under leave-one-out this becomes the global mean.\n   f) Gaussian random projection of the HVG pseudobulk.\n   g) Permuted-age null.\n3) Models: ridge and elastic net with nested, grouped CV for hyperparameters; LightGBM as a nonlinear check.\n4) Split regimes:\n   - random-cell, where cell-level predictions are averaged per donor\n   - donor-grouped 5-fold\n   - leave-one-collection-out (LOCO)\n   - cross-cohort transfer: OneK1K to AIDA and back; PsychAD MSSM to HBCC and back\n5) Age-signal retention: train a linear probe within each dataset and compare it across embeddings at matched dimensionality via PCA-k.",
+  "experiments": [
+   "E1: A split-inflation table. For each tissue and feature set, report donor-level MAE, Pearson r and Spearman rho under the random-cell, donor-grouped and LOCO splits.",
+   "E2: Dataset-prior and QC-only baselines. What fraction of each model's R^2 under the leaky splits do they already reach?",
+   "E3: A within-held-out-dataset Spearman rho between predicted and true age. This metric is immune to dataset offsets and is the headline metric.",
+   "E4: Geneformer-ft (czi-11) leakage test. Compare its in-distribution and LOCO performance with TF-Sapiens and HVG.",
+   "E5: scVI donor-batch effect. Compare within-dataset age probe accuracy for scVI, TF-Sapiens and HVG-PCA50, matched at k = 50.",
+   "E6: Cross-cohort transfer, OneK1K to AIDA and back (blood) and MSSM to HBCC and back (brain), with calibration slope and intercept.",
+   "E7: Donor-count learning curve. Subsample training donors (25, 50, 100, 200, 400, 800) under LOCO."
+  ],
+  "evaluation": "Unit of analysis is the donor. Report MAE, Pearson r, Spearman rho, R^2 relative to the dataset-prior baseline, within-dataset Spearman, and calibration slope and intercept. Get 95% CIs from 1,000 donor-level bootstraps (stratified by collection). Compare feature sets with paired Wilcoxon signed-rank tests over held-out collections, plus a paired bootstrap on donor-level absolute errors. Get permutation p-values by shuffling ages within collection. Control FDR with Benjamini-Hochberg across tissue x feature x split. Fix and publish all code, seeds and joinid lists for reproducibility.",
+  "compute_estimate": "Obs scans take about 10 s per tissue (blood has 13.8M rows; measured). scVI: about 56 s per 3,000 scattered rows (measured), much faster with contiguous blocks. The data_scout timing is 20k cells in about 11 s for scVI and about 40 s for TF; this needs block reads. Target 300k cells per tissue across 3 tissues: scVI about 10 min, TF-Sapiens and TF-Exemplar about 20-40 min each, Geneformer about 15 min. HVG pseudobulk needs X for the same cells restricted to about 5k genes, roughly 30-90 min per tissue (unverified). Models: ridge and LightGBM on 2,000 donors x <=2,048 features is minutes. Total wall time is about 1-1.5 days of compute and 4-5 days including coding. RAM stays under 8 GB if done in float32 chunks.",
+  "risks": [
+   "Novelty overlap with the unpublished aging-scFM benchmark (bioRxiv 2026.09.21.753191). Mitigation: emphasize TranscriptFormer, the Census-native leakage audit, and LOCO with the dataset-prior baseline; cite it prominently.",
+   "Scattered-read latency on the 2048-dimension TF arrays (a 3,000-row random read exceeded 9 min). Mitigation: read contiguous joinid ranges per dataset and subsample after the fetch.",
+   "Blood LOCO is dominated by two cohorts (OneK1K and AIDA), so fold sizes are very unbalanced. Report the per-fold results and a balanced 'small-collection' summary.",
+   "The Geneformer czi-11 embedding belongs to a different release. The observation_joinid mapping may be incomplete.",
+   "Annotation granularity differs between datasets. Use a coarse harmonized cell-type map, or re-annotate uniformly with kNN on scVI."
+  ],
+  "expected_figures": [
+   "Fig 1: Study schematic and Census data audit: donors per tissue, age distribution per collection, and dataset eta^2 for age.",
+   "Fig 2: Split-inflation plot. MAE and r for each feature set under the random-cell, donor and LOCO splits, per tissue.",
+   "Fig 3: Fraction of performance explained by the dataset-prior and QC-only baselines.",
+   "Fig 4: Within-held-out-dataset Spearman rho by embedding, with the scVI donor-batch effect and Geneformer leakage highlighted.",
+   "Fig 5: Cross-cohort transfer calibration plots (OneK1K to AIDA, MSSM to HBCC).",
+   "Fig 6: Donor-count learning curves under LOCO."
+  ]
+ },
+ {
+  "id": "P2",
+  "title": "How much of human aging is composition? Composition-only vs within-cell-type donor-age models across 15 organs in the CELLxGENE Census",
+  "research_question": "Per organ, how much donor-age signal comes from changes in cell-type proportions (composition) and how much from within-cell-type state (intrinsic)? Which of the two generalizes better to held-out datasets?",
+  "hypotheses": [
+   "H1: In blood, composition carries most of the age signal: falling naive CD8 T cells and rising effector-memory and NK cells. In solid tissues (lung, kidney, heart, skin), intrinsic within-type state contributes more.",
+   "H2: Composition-only models generalize across datasets less well than intrinsic models, because dataset-specific annotation and dissociation protocols distort proportions. The competing hypothesis, suggested by Comms Biol 2024 for PBMC, is that composition clocks generalize better. Either outcome is informative.",
+   "H3: Composition and intrinsic signals are only partly redundant. The combined model beats each alone under LOCO in at most a minority of organs."
+  ],
+  "novelty_claim": "Tictock (Tomusiak et al. 2026) separates compositional from intrinsic aging only for T cells in blood. Alipour (arXiv 2612.19563) tests cell-fraction shifts one at a time (39 of 577 significant) and does not decompose predictive age signal or evaluate generalization. This would be the first multi-organ (about 15 tissues), dataset-held-out, variance-partitioned decomposition of donor age into composition and within-type components. Composition is computed from obs metadata for all 4,410 human adult donors in the Census, and annotations are made uniform by re-labelling cells on the scVI embedding, which controls for annotation-scheme artefacts.",
+  "closest_prior_work": [
+   "Tomusiak et al. 2026 Aging (Albany NY), Tictock: intrinsic vs systemic T cell aging",
+   "Alipour 2026 arXiv 2612.19563, disjointed aging changes and local cell-type fraction shifts",
+   "Zakar-Polyak et al. 2024 Communications Biology, transcriptomic age of single cells (cell-proportion clock generalized better)",
+   "Kendiukhov 2026 Biogerontology (composition matching shrank the FM age effect about 3x)",
+   "Ibanez-Sole et al. 2022 eLife (composition changes are the most consistent aging signal)",
+   "Ma et al. 2020 Cell, rat CR atlas (composition shifts in every tissue)"
+  ],
+  "data": "Census 2025-11-08, human, primary, normal, exact age >=20. VERIFIED donor counts per tissue (adult donors / datasets / qualifying datasets with >=8 donors and age SD >=8):\n- blood 2,051 / 53 / 16\n- brain 547 / 148 / 15\n- lung 245 / 23 / 7\n- eye 226 / 29 / 9\n- skin 187 / 7 / 3\n- heart 155 / 15 / 5\n- breast 144 / 6 / 3\n- kidney 125 / 14 / 7\n- colon 119 / 15 / 8\n- small intestine 95 / 13 / 6\n- bone marrow 77 / 10 / 3\n- lymph node 76 / 10 / 2\n- liver 51 / 8 / 2\n- muscle 60 / 7 / 2\n- adipose 60 / 7 / 3\n\nComposition: obs columns only (cell_type and cell_type_ontology_term_id) for every cell; no expression needed. Intrinsic: scVI czi-15 (50 dimensions) and TF-Sapiens czi-17 donor x cell-type mean embeddings for the top 3-6 cell types per tissue, about 50 cells per donor x type. Median cells per donor ranges from 237 (skin) to 8,685 (eye) (verified).",
+  "methods": "1) Coarse cell-type harmonization: roll up Cell Ontology terms to about 10-25 classes per tissue (e.g. via the CL is_a graph from the cellxgene-ontology-guide package, or a curated map). As a sensitivity check, re-annotate all cells uniformly with a kNN classifier on scVI embeddings trained on a reference dataset per tissue.\n2) Composition features: CLR-transformed proportions with a pseudocount, restricted to donors with >=200 cells.\n3) Intrinsic features: donor x type mean embeddings, then PCA. Also a 'composition-free' intrinsic model that uses only types present in more than 80% of donors.\n4) Models per tissue: ridge/elastic net on composition only (C), intrinsic only (I), and C+I, evaluated with donor-grouped CV and LOCO.\n5) Variance partitioning: Shapley decomposition of out-of-sample R^2 into unique C, unique I and shared parts. Also a mixed model: age ~ predicted_C + predicted_I + (1|collection).\n6) Per cell type, a separate intrinsic clock to rank which types 'age' most detectably.",
+  "experiments": [
+   "E1: C, I and C+I performance per tissue (donor-grouped and LOCO).",
+   "E2: Shapley R^2 partition per tissue; rank organs by composition dependence.",
+   "E3: Generalization gap (donor CV minus LOCO) for C vs I. This tests H2.",
+   "E4: Annotation sensitivity: original author labels vs uniform kNN re-annotation vs coarse vs fine roll-up.",
+   "E5: Per-cell-type intrinsic clocks (Spearman within held-out collection) in blood, brain, lung, kidney and heart.",
+   "E6: Directional consistency of the top age-associated proportion shifts across collections (sign test), compared with Alipour's fraction-shift results."
+  ],
+  "evaluation": "Donor-level MAE, Spearman, and R^2 relative to the dataset-prior baseline. Within-held-out-collection Spearman. Bootstrap CIs over donors. Paired Wilcoxon of C vs I across held-out collections, per tissue. BH-FDR across tissues and cell types. Tissues with fewer than 3 qualifying collections get donor-CV only, labelled exploratory.",
+  "compute_estimate": "Composition: one obs scan per tissue, seconds to under 1 min each, about 15 min for all tissues. Intrinsic: scVI for about 50 cells x 5 types x ~2,500 donors (about 600k cells), roughly 15-30 min with block reads. TF-Sapiens for a subset (blood, brain, lung, kidney, heart), about 1 h. kNN re-annotation on 50-dimension scVI: minutes. Modelling: minutes. About 4 days of coding and about 0.5 day of compute.",
+  "risks": [
+   "Composition is confounded with tissue sampling (biopsy site, sorting, enrichment protocols) and with each dataset's annotation scheme. Mitigation: uniform re-annotation and LOCO; exclude sorted or enriched datasets (check dataset titles).",
+   "Few qualifying collections in many solid tissues (2-3). Results there are underpowered and should be presented as exploratory.",
+   "Rolling up the Cell Ontology may need the ontology package or file from PyPI or GitHub; registries are probably reachable. Fallback: a manual map.",
+   "Partial overlap with Alipour (arXiv 2612.19563) on fraction shifts. Frame this work as predictive decomposition with generalization testing."
+  ],
+  "expected_figures": [
+   "Fig 1: Organ x donor-count overview and the composition-vs-intrinsic schematic.",
+   "Fig 2: Per-organ bar chart of LOCO R^2 for C, I and C+I.",
+   "Fig 3: Shapley partition: a stacked bar per organ ranking composition dependence.",
+   "Fig 4: Generalization gap for C vs I (donor-CV minus LOCO).",
+   "Fig 5: Top age-associated cell-type proportion shifts with cross-collection consistency.",
+   "Fig 6: Per-cell-type intrinsic clock accuracy heatmap (tissue x type)."
+  ]
+ },
+ {
+  "id": "P3",
+  "title": "Mind the age gap in single-cell clocks: label granularity, residual bias, and whether reported disease 'age acceleration' survives within-dataset controls",
+  "research_question": "Do disease-associated 'transcriptomic age acceleration' effects from single-cell clocks survive a set of corrections? The candidates are COVID-19, SLE and CMV in blood, and Alzheimer's, Parkinson's and schizophrenia in brain. The corrections are: (a) bias correction from the brain-age literature, (b) restricting comparisons to healthy controls from the same dataset, and (c) principled use of coarse, interval and censored age labels.",
+  "hypotheses": [
+   "H1: A naive residual age gap correlates with chronological age even when the labels are permuted, reproducing Smith et al. 2019 on single-cell data.",
+   "H2: Some published-style disease accelerations shrink substantially or reverse sign when cases are compared with healthy controls from the same dataset, once residual bias is corrected. This applies for example to monocyte acceleration in COVID-19 and to brain-disorder accelerations. The effects are partly dataset or batch offsets. Confirming robust effects is equally publishable.",
+   "H3: Interval-censored training brings back decade-labelled and '80 and over' donors. That lowers error at old ages compared with dropping them or imputing the midpoint."
+  ],
+  "novelty_claim": "Brain-age bias corrections (Smith 2019; de Lange & Cole 2020) and within-dataset case-control designs have not been applied systematically to single-cell transcriptomic clocks. This would be the first to quantify, with Census data, how much reported disease 'acceleration' (as in sc-ImmuAging COVID-19 and Muralidharan brain disorders) depends on residual bias and on dataset confounding. It is also the first to treat CELLxGENE's heterogeneous development_stage labels (decade, range, '80 and over' censoring) as interval-censored targets instead of discarding them.",
+  "closest_prior_work": [
+   "Li et al. 2025 Nature Aging, sc-ImmuAging (COVID-19 monocyte acceleration, BCG rejuvenation)",
+   "Muralidharan et al. 2025 Advanced Science, human brain cell-type clocks applied to schizophrenia and other disorders",
+   "Zakar-Polyak et al. 2024 Communications Biology (COVID-19 shifts predicted age)",
+   "Smith et al. 2019 NeuroImage; de Lange & Cole 2020 NeuroImage: Clinical (brain-age bias correction)",
+   "Probabilistic inference of epigenetic age acceleration (bioRxiv 2023.03.01.530570)",
+   "Biolearn, Nature Aging 2025; Kriukov et al. 2025 npj Aging 'Do we actually need aging clocks?'"
+  ],
+  "data": "Census 2025-11-08 human primary.\n\nVERIFIED label granularity (all ages, donor x dataset rows):\n- 5,056 exact 'N-year-old'\n- 518 decade labels (e.g. 'sixth decade' 127, 'seventh decade' 120)\n- 127 censored ('80 year-old and over' 116)\n- 16 ranges\n- about 1,967 'adult stage' and 238 'prime adult' with no numeric age, plus 432 'unknown'\n\nVERIFIED disease donors with numeric age >=20:\n- Blood (898): COVID-19 504, SLE 162, CMV infection 44, myelodysplastic syndrome 44, clonal hematopoiesis 17, influenza 17.\n- Brain (1,318): 'dementia || Alzheimer disease' 240, Alzheimer disease 71, Parkinson disease 122, schizophrenia 60 (+63 dementia || schizophrenia), Lewy body dementia 36 (+54), bipolar I 32. Glioblastoma (136) excluded.\n\nHealthy training set: P1's normal donors (blood 2,051; brain 547).\n\nWhich disease datasets also contain normal donors (needed for within-dataset controls) is UNVERIFIED but likely: PsychAD MSSM and HBCC, SEA-AD, COVID cohorts such as COMBAT.\n\nFeatures: composition plus scVI/TF-Sapiens donor pseudobulk (P1 pipeline).",
+  "methods": "1) Train clocks on healthy donors only with ridge on composition plus embedding pseudobulk. Keep diseased datasets' healthy controls out of training by holding out each case-control collection.\n2) Compute four age-gap estimators: naive residual; Beheshti/Cole linear bias correction (fit on held-out healthy donors); age as a covariate in the second-stage model; and a mixed model gap ~ disease + age + sex + (1|collection).\n3) Within-dataset design: compare cases only with same-dataset controls, matched on age and sex by propensity or exact matching.\n4) Label handling: interval-censored regression (Tobit-style Gaussian likelihood with interval bounds, implemented in scipy/numpy) vs midpoint imputation vs dropping the donor.\n5) Simulation: coarsen exact ages to decades to measure the MAE floor caused by label granularity.\n6) Permutation: shuffle ages within collection and retrain, to show the artefactual gap-age correlation and that bias correction removes it.",
+  "experiments": [
+   "E1: Show the Smith artefact on real single-cell data: corr(gap, age) with permuted labels, before and after correction.",
+   "E2: Disease acceleration table (disease x cell type x estimator) with effect sizes and CIs; pooled vs within-dataset controls.",
+   "E3: Replicate the COVID-19 monocyte acceleration and the CMV CD8 acceleration under all estimators.",
+   "E4: Brain: AD, PD and schizophrenia acceleration within PsychAD and SEA-AD, against matched same-cohort controls.",
+   "E5: Interval-censored training vs dropping or midpoint imputation: MAE by age decade, especially over 70.",
+   "E6: Label-coarsening simulation: achievable MAE vs label granularity."
+  ],
+  "evaluation": "Effect sizes (Cohen's d or regression beta for disease on the gap) with donor-bootstrap 95% CIs. Mixed models with collection random effects. Report sign flips and shrinkage ratios between naive and corrected estimates. BH-FDR across disease x cell type x estimator. Pre-register the estimator list in the repository before running the disease contrasts, to avoid forking paths. Clock accuracy is reported under LOCO.",
+  "compute_estimate": "Reuses P1-style features. Extra cells: about 2,200 disease donors x 300 cells, about 660k cells of scVI (about 15-30 min) and TF-Sapiens for a subset (about 1 h). Models, bootstraps and simulations: under 1 h on 4 CPUs. About 4-5 days including coding. Can be built on the P1 pipeline if both are pursued.",
+  "risks": [
+   "Many disease datasets may lack same-dataset healthy controls, which limits the within-dataset design. Verify counts first; fall back to the subset that has them.",
+   "Disease labels in obs are heterogeneous (combined strings such as 'dementia || Alzheimer disease'). Needs careful grouping.",
+   "COVID-19 and other acute disease shift composition strongly. Separate composition from intrinsic effects (link to P2).",
+   "A purely 'negative' result needs careful framing as a methodological caution, not as overturning prior findings."
+  ],
+  "expected_figures": [
+   "Fig 1: Census age-label granularity audit (counts by label type and tissue).",
+   "Fig 2: Residual-bias artefact: gap vs age for real and permuted labels, before and after correction.",
+   "Fig 3: Forest plot of disease acceleration across estimators (pooled vs within-dataset).",
+   "Fig 4: COVID-19 and CMV case study by cell type.",
+   "Fig 5: Interval-censored vs dropping or midpoint: MAE by age decade.",
+   "Fig 6: Simulated MAE floor vs label granularity."
+  ]
+ },
+ {
+  "id": "P4",
+  "title": "What does a single-cell aging clock actually read? A technical-confound and gene-module ablation audit of donor-age models",
+  "research_question": "How much of the donor-age signal recoverable from human scRNA-seq is explained by technical axes, and how much survives when those are removed or controlled? The technical axes are library size, detected genes, assay, suspension type, and ribosomal, mitochondrial and dissociation-stress genes.",
+  "hypotheses": [
+   "H1: Donor-level QC metrics alone (raw_sum, nnz and raw_mean_nnz from obs) predict age above chance within datasets, because sample age and handling covary.",
+   "H2: Removing ribosomal and translation genes from expression clocks lowers accuracy by more than removing random gene sets matched on expression. That would mean clocks partly read translation or technical programmes, as foundation-model attributions suggest. The alternative is that accuracy is robust, meaning the signal is redundant and distributed (consistent with Feng's 'sufficient but not necessary').",
+   "H3: AP-1 (FOS/JUN) and heat-shock 'inflammaging' features lose most of their age association after a dissociation-stress score is regressed out."
+  ],
+  "novelty_claim": "Ablation studies so far concern foundation-model readouts: Feng (SSRN) on frozen-FM age readouts, and Al Amin et al. bioRxiv 2026 on ribosomal masking in fine-tuned FMs with cell-level splits. No study audits ordinary pseudobulk expression clocks under donor-aware and dataset-held-out evaluation against technical covariates and gene-module ablations with matched random-gene nulls, using the obs QC metrics hosted in the Census. It also tests directly whether 'inflammaging' AP-1 signals are dissociation artefacts.",
+  "closest_prior_work": [
+   "Feng, SSRN 7242778, 'Sufficient but Not Necessary: the age readout of a frozen single-cell FM'",
+   "Al Amin, Le & Qin 2026 bioRxiv 10.64898/2026.07.24.740647 (ribosomal masking costs 22-28 points)",
+   "Systematic technical noise and aging representations in pretrained single-cell models, ScienceOpen preprint 2026",
+   "Aging Cell 2023, Jun/Fos AP-1 as a conserved immune aging signature",
+   "van den Brink et al. 2017 Nature Methods (dissociation-induced gene signature)",
+   "Ibanez-Sole et al. 2022 eLife (technical confounds in noise and aging)"
+  ],
+  "data": "Census 2025-11-08, human primary normal, exact ages >=20.\n- Primary tissue: blood, from the 16 qualifying datasets (2,004 donors). OneK1K-style 10x 3' v2 (976) and AIDA v2 10x 5' v2 (625) give a natural assay contrast.\n- Secondary tissue: brain, PsychAD MSSM (213) and HBCC (88) (single-nucleus, so dissociation genes behave differently, which is an informative contrast).\n- Obs QC columns raw_sum, nnz, raw_mean_nnz, raw_variance_nnz, n_measured_vars and suspension_type: verified to exist.\n- Expression: X raw counts for about 200 cells per donor, restricted to about 8k genes (HVGs plus all RPL/RPS, MT-, dissociation and heat-shock genes, and the X/Y-linked genes). Fetch time is unverified.\n- Assays among adult donors (verified): 10x 3' v3 1,683; 10x 3' v2 1,571; 10x 5' v2 736; 10x 5' v1 158.",
+  "methods": "1) Build donor x major-cell-type pseudobulks (summed counts, then log-CPM).\n2) Baseline clocks: elastic net on pseudobulk, evaluated with donor-grouped CV and LOCO.\n3) QC-only clock: donor/type medians of the obs QC metrics plus assay one-hot.\n4) Ablations: remove (a) about 80 RPL/RPS genes, (b) MT- genes, (c) a dissociation and heat-shock list, (d) sex-chromosome genes, (e) the top-k clock genes iteratively. Each ablation is compared with 100 random gene sets matched on mean expression and detection rate.\n5) Residualize pseudobulk on log library size and detected genes; downsample cells to a common UMI depth before pseudobulking.\n6) Measure the cosine between each clock's coefficient vector and the technical axes (the library-size loading and a dissociation-score loading).\n7) Inflammaging module scores (NF-kB, IFN-g, AP-1) vs age, with and without the dissociation-score covariate, in mixed models with collection random effects.",
+  "experiments": [
+   "E1: QC-only vs expression clocks (donor-grouped and LOCO) in blood and brain.",
+   "E2: Module-ablation curves vs matched random-gene nulls.",
+   "E3: Iterative top-gene removal: how many genes must go before the clock falls to the null (redundancy).",
+   "E4: Depth downsampling and library-size residualization: change in MAE and within-dataset rho.",
+   "E5: AP-1, heat-shock and inflammation age associations before and after the dissociation-score correction; single-cell vs single-nucleus contrast.",
+   "E6: Assay-shift test: train on 10x 3' v2 (OneK1K), test on 10x 5' v2 (AIDA) and back, with and without the ablations."
+  ],
+  "evaluation": "Donor-level MAE and within-dataset Spearman under LOCO. Ablation effects as a z-score against the matched-random null distribution (empirical p-values). Paired bootstrap CIs. Mixed-effects models for module-age associations with collection random effects. BH-FDR across modules and cell types.",
+  "compute_estimate": "Expression fetch is the bottleneck: about 400k blood cells plus about 60k brain cells x about 8k genes, sparse, roughly 1-3 GB in memory if processed by dataset chunk. Estimated 1-3 h with block reads (unverified). Pseudobulk and models: minutes. 100 random-null refits x 10 ablations x 2 tissues of elastic net on about 2k donors: about 1-2 h on 4 CPUs. About 5 days including coding.",
+  "risks": [
+   "X fetch speed over S3 for scattered cells is unverified and may be slow. Mitigation: read whole contiguous dataset blocks for the smaller datasets and restrict genes via var_coords.",
+   "Ablation results can be ambiguous (redundancy makes everything 'robust'). Pre-specify the interpretation thresholds.",
+   "Overlap in spirit with Feng (SSRN) and Al Amin (bioRxiv). Differentiate with expression clocks, dataset holdout and technical covariates.",
+   "Dissociation gene lists are tissue-dependent; use published lists and report sensitivity."
+  ],
+  "expected_figures": [
+   "Fig 1: QC-metric distributions by age and collection; QC-only clock accuracy.",
+   "Fig 2: Ablation effects vs matched random-gene null distributions (violin plus observed points).",
+   "Fig 3: Iterative top-gene removal curves.",
+   "Fig 4: Effect of depth matching and residualization on clock metrics.",
+   "Fig 5: Inflammaging module-age slopes with and without dissociation correction; cells vs nuclei.",
+   "Fig 6: Assay-shift transfer matrix with and without ablations."
+  ]
+ },
+ {
+  "id": "P5",
+  "title": "Are single-cell immune aging clocks portable across populations? A within-protocol, within-site cross-ancestry evaluation in AIDA and OneK1K",
+  "research_question": "Do donor-age models trained on PBMCs from one population transfer to others without systematic bias? Can ancestry-associated 'age acceleration' be separated from confounding by site, protocol and age range, using AIDA's single-protocol, multi-population design?",
+  "hypotheses": [
+   "H1: Cross-cohort transfer (OneK1K, Australian/European, 10x 3' v2, to AIDA, Asian, 10x 5' v2, and back) shows large systematic bias. Most of it disappears after recalibration, so it reflects protocol and site rather than population.",
+   "H2: Within AIDA (same 10x 5' v2 protocol), leave-one-population-out models show smaller but non-zero group-specific mean signed errors. The cleanest test is within the Singapore site (Chinese, Indian and Malay), where site is held fixed. A null finding means clocks are portable within protocol, which is publishable either way.",
+   "H3: Composition features (e.g. CMV-linked effector-memory CD8 expansion) drive more of the between-population differences than intrinsic features do."
+  ],
+  "novelty_claim": "Fairness and portability across ancestry and sex are flagged as unaddressed in single-cell clocks (MDPI Cells 2026 review; landscape survey). sc-ImmuAging was trained on Europeans only, and Kendiukhov used AIDA only as one cohort. This would be the first evaluation of single-cell aging clocks that exploits AIDA's single-protocol, multi-population, multi-site structure to separate population effects from site and protocol effects, with a within-site (Singapore) contrast and age-range matching. It also reports sex-stratified error. It fits MBZUAI faculty interest in ancestry disparity (Medvedeva).",
+  "closest_prior_work": [
+   "Kock et al. / AIDA consortium, Asian Immune Diversity Atlas (Cell 2025 / CELLxGENE AIDA Phase 1)",
+   "Yazar et al. 2022 Science, OneK1K single-cell eQTL",
+   "Li et al. 2025 Nature Aging sc-ImmuAging (European-only training, 1,081 donors)",
+   "Kendiukhov 2026 Biogerontology (AIDA phase 1 v2 donor-aware probe; PCA 0.384 balanced accuracy)",
+   "Aarhus BiRC MSc 2026: OneK1K-trained LASSO tested on Sound Life; CMV-CD8 acceleration",
+   "MDPI Cells 2026 review of immune aging clocks (bias across platforms and populations)"
+  ],
+  "data": "Census 2025-11-08, blood, primary, normal.\n\nVERIFIED:\n- AIDA Phase 1 v2: 625 donors, 1,265,624 cells, all 10x 5' v2. self_reported_ethnicity: Korean 165, Japanese 149, Singaporean Chinese 85, Singaporean Indian 70, Singaporean Malay 61, Thai 59, Indian 30 (young; max age 34), unknown 6. Ages 21-77.\n- OneK1K-style sc-eQTL dataset: 976 donors labelled 'Australian', ages 20-97.\n- Blood adult donors by ethnicity: Australian 976, unknown 363, Korean 164, Japanese 149, European American 95, Singaporean Chinese 94.\n- Adult donor sex across the Census: female 2,386, male 2,101.\n\nExternal blood test collections with >=8 donors and age SD >=8 (verified list): 1.2M-PBMC multiplexed (99), cHSPC (90/48), immune-aging project (19), COMBAT (10), Tabula Sapiens (9).\n\nFeatures: composition (obs cell_type, all cells; cheap) plus scVI czi-15 and TF-Sapiens czi-17 donor x cell-type mean embeddings (about 50 cells per donor x 8 major PBMC types, about 640k cells). Optionally HVG pseudobulk.",
+  "methods": "1) Harmonize to about 10 PBMC types (CD4 naive/memory, CD8 naive/memory, NK, B, classical and non-classical monocytes, DC, MAIT/gdT), with uniform kNN re-annotation on scVI as a robustness check.\n2) Clocks: ridge/elastic net on composition, intrinsic and combined features.\n3) Designs:\n   (a) OneK1K <-> AIDA cross-transfer, restricted to the overlapping age range 21-77, with and without affine recalibration fitted on 10% of the target;\n   (b) within AIDA, leave-one-population-out;\n   (c) within the Singapore site, leave-one-population-out among Chinese, Indian and Malay (216 donors);\n   (d) pooled training with population-stratified evaluation.\n4) Equalize training sample sizes by subsampling (e.g. n = 59 per group, repeated 200 times) so group-size effects do not masquerade as bias.\n5) Bias metrics: mean signed error per group after age-distribution matching (importance weights or exact age-bin matching), plus Brain-age-style bias correction.\n6) Sex-stratified MAE and signed error.",
+  "experiments": [
+   "E1: OneK1K -> AIDA and AIDA -> OneK1K transfer: MAE, signed bias, and calibration slope, before and after recalibration.",
+   "E2: Within-AIDA leave-one-population-out: per-population signed error with CIs.",
+   "E3: Within-Singapore (fixed site) Chinese/Indian/Malay contrast: the cleanest population test.",
+   "E4: Composition vs intrinsic contribution to the population offsets (Shapley on the signed error).",
+   "E5: Sex-stratified error, and sex x population interaction.",
+   "E6: Sample-size-matched learning curves per population."
+  ],
+  "evaluation": "Donor-level MAE, mean signed error, and within-group Spearman. Bootstrap CIs (2,000 donor resamples). Population differences in signed error tested with linear models: error ~ population + age + sex (+ site), with permutation tests that shuffle population labels within site. Equivalence testing (TOST, e.g. a \u00b13-year margin) to support 'portable' claims if differences are null. BH-FDR across contrasts.",
+  "compute_estimate": "Obs for blood takes about 10 s (measured). Composition for 1,600 donors: seconds. scVI for about 640k cells: about 15-30 min with contiguous block reads (AIDA and OneK1K are single large datasets, so block reads suit them well). TF-Sapiens: about 1 h. Repeated-subsampling modelling (200 reps x designs): under 1 h. About 4 days including coding.",
+  "risks": [
+   "Self-reported ethnicity is not genetic ancestry, and population is partly confounded with recruitment site (Japan, Korea, Thailand, India and Singapore sites). Mitigation: the within-Singapore contrast, and wording that avoids genetic claims.",
+   "Small groups (59-85 donors) and narrower age ranges (some groups max 65-68; 'Indian' max 34, excluded from age models) give wide CIs. Use equivalence tests and subsample-matched comparisons.",
+   "OneK1K vs AIDA differ in protocol (3' vs 5'), site and population at once, so E1 is descriptive only.",
+   "Ethical framing must be careful; include a responsible-use statement."
+  ],
+  "expected_figures": [
+   "Fig 1: Cohort structure: AIDA population x site x age distributions vs OneK1K.",
+   "Fig 2: Cross-cohort transfer calibration plots before and after recalibration.",
+   "Fig 3: Per-population signed error (within AIDA and within Singapore) with equivalence bounds.",
+   "Fig 4: Composition vs intrinsic decomposition of population offsets.",
+   "Fig 5: Sex-stratified error and sex x population interaction.",
+   "Fig 6: Sample-size-matched learning curves per population."
+  ]
+ }
+]

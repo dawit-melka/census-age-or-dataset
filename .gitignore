@@ -1,0 +1,6 @@
+.venv/
+data/
+features/
+__pycache__/
+*.pyc
+research/papers/*.html

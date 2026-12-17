@@ -1,0 +1,99 @@
+cell_type,cells,donors
+neuron,2716679,54
+oligodendrocyte,1747991,493
+L2/3-6 intratelencephalic projecting glutamatergic neuron,904594,343
+astrocyte,500165,466
+oligodendrocyte precursor cell,301498,470
+glutamatergic neuron,221900,87
+L2/3 intratelencephalic projecting glutamatergic neuron,192289,330
+VIP GABAergic cortical interneuron,179191,364
+sst GABAergic cortical interneuron,178150,359
+pvalb GABAergic cortical interneuron,176700,365
+microglial cell,137356,453
+central nervous system macrophage,111284,33
+lamp5 GABAergic cortical interneuron,95315,354
+GABAergic neuron,93545,380
+astrocyte of the cerebral cortex,58621,24
+corticothalamic-projecting glutamatergic cortical neuron,43572,24
+endothelial cell,36437,396
+hippocampal granule cell,34220,9
+L6b glutamatergic cortical neuron,29545,40
+hippocampal astrocyte,27092,9
+near-projecting glutamatergic cortical neuron,27002,37
+L6 intratelencephalic projecting glutamatergic neuron,22462,311
+sncg GABAergic cortical interneuron,21311,28
+neural cell,20372,13
+inhibitory interneuron,18694,28
+pericyte,18403,344
+L6 corticothalamic-projecting glutamatergic cortical neuron,17744,314
+mature microglial cell,17492,12
+dopaminergic neuron,17098,8
+cerebellar granule cell,17024,14
+chandelier pvalb GABAergic cortical interneuron,14592,27
+hippocampal pyramidal neuron,12345,9
+vascular leptomeningeal cell,11852,350
+fibroblast,10778,19
+hippocampal interneuron,9976,9
+caudal ganglionic eminence derived cortical interneuron,9646,32
+L6b glutamatergic neuron of the primary motor cortex,9114,292
+ependymal cell,9072,38
+L5 extratelencephalic projecting glutamatergic cortical neuron,8966,184
+Bergmann glial cell,8510,5
+L5/6 near-projecting glutamatergic neuron,8337,290
+direct pathway medium spiny neuron,7989,14
+choroid plexus epithelial cell,7688,4
+indirect pathway medium spiny neuron,7320,14
+L4/5 intratelencephalic projecting glutamatergic neuron,7153,11
+mural cell,7117,60
+unknown,5916,26
+macrophage,5735,18
+smooth muscle cell,5221,263
+leukocyte,4175,39
+central nervous system neuron,3968,22
+cortical interneuron,3889,4
+GABAergic interneuron,3823,8
+perivascular macrophage,3287,289
+L6 intratelencephalic projecting glutamatergic neuron of the primary motor cortex,2981,3
+mature astrocyte,2847,3
+T cell,2766,244
+capillary endothelial cell,2250,21
+cerebral cortex endothelial cell,1828,24
+vascular associated smooth muscle cell,1569,28
+endothelial cell of artery,1408,21
+perivascular cell,1171,4
+vein endothelial cell,933,5
+L3 intratelencephalic projecting glutamatergic neuron,912,11
+L5/6 near-projecting glutamatergic neuron of the primary motor cortex,895,3
+natural killer cell,891,216
+brain vascular cell,751,6
+TAC3-positive striatal interneuron,728,2
+medial ganglionic eminence derived interneuron,685,2
+smooth muscle cell of the brain vasculature,677,9
+committed oligodendrocyte precursor,487,16
+endothelial cell of vascular tree,452,3
+macroglial cell,367,2
+interneuron,356,2
+progenitor cell,273,5
+medium spiny neuron,214,6
+chandelier cell,180,4
+monocyte,173,2
+erythroid lineage cell,171,4
+B cell,164,59
+neutrophil,136,2
+plasma cell,90,8
+myeloid cell,66,3
+immature microglial cell,63,4
+forebrain neuroblast,57,4
+blood vessel endothelial cell,40,8
+professional antigen presenting cell,34,2
+sst chodl GABAergic cortical interneuron,28,4
+dendritic cell,21,2
+meningeal macrophage,15,2
+stromal cell,9,2
+neural progenitor cell,5,3
+endocrine cell,4,1
+epithelial cell,2,2
+immature astrocyte,1,1
+goblet cell,1,1
+enterocyte,1,1
+mesenchymal stem cell,1,1

@@ -1,0 +1,1854 @@
+donor_id,dataset_id,development_stage,tissue_general,sex,assay,n_cells
+041218 M3,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 22,brain,male,10x 3' v3,6783
+060218 F1,72eb2332-b308-4014-8d25-95233a9aff1e,7-day-old stage,brain,female,10x 3' v2,2792
+060218 M2,72eb2332-b308-4014-8d25-95233a9aff1e,7-day-old stage,brain,male,10x 3' v2,3827
+061217 F3,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 27,brain,female,10x 3' v2,4887
+061217 M2,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 27,brain,male,10x 3' v2,4607
+080618 F4,72eb2332-b308-4014-8d25-95233a9aff1e,4-day-old stage,brain,female,10x 3' v2,1629
+080618 M2,72eb2332-b308-4014-8d25-95233a9aff1e,4-day-old stage,brain,male,10x 3' v2,4304
+080618 M3,72eb2332-b308-4014-8d25-95233a9aff1e,4-day-old stage,brain,male,10x 3' v2,1682
+1-M-62,48b37086-25f7-4ecd-be66-f5bb378e3aea,4-week-old stage,bone marrow,male,10x 3' v2,1484
+1-M-62,48b37086-25f7-4ecd-be66-f5bb378e3aea,4-week-old stage,kidney,male,10x 3' v2,1325
+1-M-62,48b37086-25f7-4ecd-be66-f5bb378e3aea,4-week-old stage,liver,male,10x 3' v2,471
+1-M-62,48b37086-25f7-4ecd-be66-f5bb378e3aea,4-week-old stage,lung,male,10x 3' v2,1078
+1-M-62,48b37086-25f7-4ecd-be66-f5bb378e3aea,4-week-old stage,musculature,male,10x 3' v2,2995
+1-M-62,48b37086-25f7-4ecd-be66-f5bb378e3aea,4-week-old stage,tongue,male,10x 3' v2,2456
+1-M-63,48b37086-25f7-4ecd-be66-f5bb378e3aea,4-week-old stage,bone marrow,male,10x 3' v2,1543
+1-M-63,48b37086-25f7-4ecd-be66-f5bb378e3aea,4-week-old stage,heart,male,10x 3' v2,946
+1-M-63,48b37086-25f7-4ecd-be66-f5bb378e3aea,4-week-old stage,kidney,male,10x 3' v2,1163
+1-M-63,48b37086-25f7-4ecd-be66-f5bb378e3aea,4-week-old stage,liver,male,10x 3' v2,2320
+1-M-63,48b37086-25f7-4ecd-be66-f5bb378e3aea,4-week-old stage,lung,male,10x 3' v2,1430
+1-M-63,48b37086-25f7-4ecd-be66-f5bb378e3aea,4-week-old stage,musculature,male,10x 3' v2,2762
+1-M-63,48b37086-25f7-4ecd-be66-f5bb378e3aea,4-week-old stage,spleen,male,10x 3' v2,2986
+1-M-63,48b37086-25f7-4ecd-be66-f5bb378e3aea,4-week-old stage,tongue,male,10x 3' v2,2051
+1-M-63,48b37086-25f7-4ecd-be66-f5bb378e3aea,4-week-old stage,urinary bladder,male,10x 3' v2,970
+10,1229ecc2-b067-4664-91da-0251aec31574,prime adult stage,brain,male,10x 3' v3,25666
+10X_MsBrainAgingSpatialDonor_5,3bbb6cf9-72b9-41be-b568-656de6eb18b5,4-week-old stage,brain,female,10x 3' v3,21728
+10X_MsBrainAgingSpatialDonor_6,3bbb6cf9-72b9-41be-b568-656de6eb18b5,4-week-old stage,brain,female,10x 3' v3,19244
+10X_MsBrainAgingSpatialDonor_7,3bbb6cf9-72b9-41be-b568-656de6eb18b5,20-month-old stage and over,brain,female,10x 3' v3,20152
+10X_MsBrainAgingSpatialDonor_8,3bbb6cf9-72b9-41be-b568-656de6eb18b5,20-month-old stage and over,brain,female,10x 3' v3,18543
+10_e15_mid,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 23,forelimb,unknown,10x 3' v2,9457
+110219 F1,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 25,brain,female,10x 3' v2,4189
+110219 M6,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 25,brain,male,10x 3' v3,3671
+114609,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,3
+117053,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,8
+118134,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,8
+11_e15_dist,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 23,forelimb,unknown,10x 3' v2,9496
+125447,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,7
+126148,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,24
+126149,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,32
+126344,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,15
+126448,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,3
+126846,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,23
+127125,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,24
+127126,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,23
+128264,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,24
+129670,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,14
+129955,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,48
+12_e13,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 21,forelimb,unknown,10x 3' v2,9539
+13,12990215-ad1a-4106-8536-7388327a616f,prime adult stage,brain,male,10x 3' v3,8006
+130618 F4,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 22,brain,female,10x 3' v2,1536
+130618 M5,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 22,brain,male,10x 3' v2,4437
+130880,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,23
+130899,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,23
+130917 F3,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 22,brain,female,10x 3' v2,3368
+130917 F4,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 22,brain,female,10x 3' v2,5226
+130917 F9,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 22,brain,female,10x 3' v2,5529
+131079,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,13
+132360,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,8
+132856,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,30
+133084,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,2
+133632,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,72
+133937,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,12
+134888,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,8
+135234,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,39
+137693,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,31
+13_e14,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 22,forelimb,unknown,10x 3' v2,7176
+14,12990215-ad1a-4106-8536-7388327a616f,prime adult stage,brain,male,10x 3' v3,15472
+14.5dG_1,6c6b4c47-096d-4084-97e7-714ee10c556c,3-month-old stage,exocrine gland,female,10x 3' v3,6873
+14.5dG_2,6c6b4c47-096d-4084-97e7-714ee10c556c,3-month-old stage,exocrine gland,female,10x 3' v3,5580
+14.5dG_3,6c6b4c47-096d-4084-97e7-714ee10c556c,3-month-old stage,exocrine gland,female,10x 3' v3,6242
+140142,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,101
+142851,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,44
+144087,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,24
+144099,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,16
+144660,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,52
+145354,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,37
+147297,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,26
+147870,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,47
+147871,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,48
+148307,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,43
+15,12990215-ad1a-4106-8536-7388327a616f,prime adult stage,brain,male,10x 3' v3,10993
+150119 F1,72eb2332-b308-4014-8d25-95233a9aff1e,2-month-old stage,brain,female,10x 3' v2,3362
+150581,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,27
+150706,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,77
+150727,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,20
+150755,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,26
+151560,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,27
+155030,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,6
+156682,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,4
+156913,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,12
+156918,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,16
+158218,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,8
+158220,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,42
+158692,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,21
+158825,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,4
+159377,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,21
+159594,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,14
+16 months WT Whole Brain,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,16-month-old stage,brain,male,10x 3' v2,2250
+160499,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,35
+161059,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,23
+161531,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,31
+162106,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,13
+162459,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,8
+162546,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,3
+162675,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,10
+162796,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,37
+162797,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,7
+163068,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,7
+163069,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,8
+163330,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,47
+163834,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,23
+165670,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,20
+166174,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,3
+166175,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,10
+167236,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,5
+167241,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,17
+167411,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,8
+169192,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,64
+17,12990215-ad1a-4106-8536-7388327a616f,prime adult stage,brain,male,10x 3' v3,15188
+170313_O,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 24,ovary,female,10x 3' v2,196
+170313_T,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 24,testis,male,10x 3' v2,83
+170712_O,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 24,ovary,female,10x 3' v2,959
+170712_T,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 24,testis,male,10x 3' v2,199
+170724_O,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 20,ovary,female,10x 3' v2,461
+170724_T,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 20,testis,male,10x 3' v2,107
+170726_AGM,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 21,embryo,female,10x 3' v2,25
+170726_T,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 21,testis,male,10x 3' v2,535
+170802_AGM,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 21,embryo,female,10x 3' v2,29
+170802_T,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 21,testis,male,10x 3' v2,185
+170807_AGM,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 24,embryo,female,10x 3' v2,2
+170814_AGPF,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 19,reproductive system,female,10x 3' v2,82
+170814_AGPM,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 19,reproductive system,male,10x 3' v2,96
+170816_AGM,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 20,embryo,female,10x 3' v2,24
+170816_O,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 20,ovary,female,10x 3' v2,289
+170816_T,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 20,testis,male,10x 3' v2,217
+170823_AGPF,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 19,reproductive system,female,10x 3' v2,33
+170823_AGPM,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 19,reproductive system,male,10x 3' v2,147
+170828_AGPF,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 17,reproductive system,female,10x 3' v2,1
+170828_AGPM,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 17,reproductive system,male,10x 3' v2,31
+170830_AGPF,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 17,reproductive system,female,10x 3' v2,5
+170830_AGPM,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 17,reproductive system,male,10x 3' v2,4
+175613,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,10
+176094,3a15ab1c-c36c-4842-9a3e-47e6ffd0ba6f,prime adult stage,brain,male,Smart-seq,10
+18,12990215-ad1a-4106-8536-7388327a616f,prime adult stage,brain,male,10x 3' v3,8578
+18-F-50,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,adipose tissue,female,10x 3' v2,1459
+18-F-50,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,bone marrow,female,10x 3' v2,1368
+18-F-50,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,endocrine gland,female,10x 3' v2,1178
+18-F-50,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,exocrine gland,female,10x 3' v2,1598
+18-F-50,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,heart,female,10x 3' v2,621
+18-F-50,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,kidney,female,10x 3' v2,825
+18-F-50,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,lung,female,10x 3' v2,331
+18-F-50,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,musculature,female,10x 3' v2,804
+18-F-50,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,pancreas,female,10x 3' v2,935
+18-F-50,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,spleen,female,10x 3' v2,2943
+18-F-51,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,bone marrow,female,10x 3' v2,1633
+18-F-51,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,exocrine gland,female,10x 3' v2,1395
+18-F-51,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,kidney,female,10x 3' v2,1197
+18-F-51,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,liver,female,10x 3' v2,698
+18-F-51,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,lung,female,10x 3' v2,1159
+18-F-51,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,musculature,female,10x 3' v2,521
+18-F-51,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,spleen,female,10x 3' v2,3176
+18-M-52,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,adipose tissue,male,10x 3' v2,2066
+18-M-52,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,bone marrow,male,10x 3' v2,2650
+18-M-52,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,endocrine gland,male,10x 3' v2,862
+18-M-52,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,heart,male,10x 3' v2,263
+18-M-52,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,kidney,male,10x 3' v2,1116
+18-M-52,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,lung,male,10x 3' v2,1603
+18-M-52,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,musculature,male,10x 3' v2,2343
+18-M-52,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,pancreas,male,10x 3' v2,1136
+18-M-52,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,skin of body,male,10x 3' v2,102
+18-M-52,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,tongue,male,10x 3' v2,3669
+18-M-52,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,urinary bladder,male,10x 3' v2,2047
+18-M-53,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,adipose tissue,male,10x 3' v2,443
+18-M-53,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,bone marrow,male,10x 3' v2,1061
+18-M-53,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,heart,male,10x 3' v2,259
+18-M-53,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,lung,male,10x 3' v2,1283
+18-M-53,48b37086-25f7-4ecd-be66-f5bb378e3aea,18-month-old stage,musculature,male,10x 3' v2,1901
+180222_O,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 21,ovary,female,10x 3' v2,610
+180227_AGM,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 26,embryo,female,10x 3' v2,1
+180305_AGM,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 24,embryo,female,10x 3' v2,2
+180410_O,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 21,ovary,female,10x 3' v2,544
+180425_AGM,5695d556-974e-4d92-9e99-5f61b8695313,Theiler stage 20,embryo,female,10x 3' v2,56
+184750,812fa7bd-db15-4357-b2c9-efc8e1eb0450,9-week-old stage,brain,female,Smart-seq v4,40
+184752,812fa7bd-db15-4357-b2c9-efc8e1eb0450,9-week-old stage,brain,female,Smart-seq v4,24
+184756,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,16
+185199,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,40
+185200,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,23
+18_45_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,adipose tissue,male,Smart-seq2,941
+18_45_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,bone marrow,male,Smart-seq2,1012
+18_45_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,brain,male,Smart-seq2,1842
+18_45_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,endocrine gland,male,Smart-seq2,388
+18_45_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,kidney,male,Smart-seq2,79
+18_45_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,large intestine,male,Smart-seq2,625
+18_45_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,liver,male,Smart-seq2,275
+18_45_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,lung,male,Smart-seq2,606
+18_45_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,musculature,male,Smart-seq2,449
+18_45_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,pancreas,male,Smart-seq2,404
+18_45_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,respiratory system,male,Smart-seq2,217
+18_45_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,skin of body,male,Smart-seq2,238
+18_45_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,spleen,male,Smart-seq2,325
+18_45_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,tongue,male,Smart-seq2,104
+18_45_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,urinary bladder,male,Smart-seq2,217
+18_45_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,vasculature,male,Smart-seq2,128
+18_46_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,adipose tissue,female,Smart-seq2,978
+18_46_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,bone marrow,female,Smart-seq2,1281
+18_46_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,brain,female,Smart-seq2,2317
+18_46_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,endocrine gland,female,Smart-seq2,421
+18_46_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,exocrine gland,female,Smart-seq2,319
+18_46_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,heart,female,Smart-seq2,758
+18_46_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,kidney,female,Smart-seq2,200
+18_46_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,large intestine,female,Smart-seq2,591
+18_46_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,liver,female,Smart-seq2,533
+18_46_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,lung,female,Smart-seq2,554
+18_46_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,musculature,female,Smart-seq2,601
+18_46_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,respiratory system,female,Smart-seq2,228
+18_46_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,skin of body,female,Smart-seq2,394
+18_46_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,tongue,female,Smart-seq2,341
+18_46_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,vasculature,female,Smart-seq2,85
+18_47_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,adipose tissue,female,Smart-seq2,1018
+18_47_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,bone marrow,female,Smart-seq2,1270
+18_47_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,brain,female,Smart-seq2,2118
+18_47_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,endocrine gland,female,Smart-seq2,302
+18_47_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,exocrine gland,female,Smart-seq2,323
+18_47_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,heart,female,Smart-seq2,594
+18_47_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,kidney,female,Smart-seq2,264
+18_47_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,large intestine,female,Smart-seq2,589
+18_47_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,lung,female,Smart-seq2,428
+18_47_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,musculature,female,Smart-seq2,495
+18_47_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,pancreas,female,Smart-seq2,429
+18_47_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,respiratory system,female,Smart-seq2,247
+18_47_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,skin of body,female,Smart-seq2,546
+18_47_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,spleen,female,Smart-seq2,348
+18_47_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,tongue,female,Smart-seq2,293
+18_47_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,urinary bladder,female,Smart-seq2,224
+18_47_F,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,vasculature,female,Smart-seq2,74
+18_53_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,adipose tissue,male,Smart-seq2,686
+18_53_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,bone marrow,male,Smart-seq2,1221
+18_53_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,brain,male,Smart-seq2,1235
+18_53_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,endocrine gland,male,Smart-seq2,335
+18_53_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,heart,male,Smart-seq2,699
+18_53_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,kidney,male,Smart-seq2,125
+18_53_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,large intestine,male,Smart-seq2,564
+18_53_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,liver,male,Smart-seq2,372
+18_53_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,lung,male,Smart-seq2,372
+18_53_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,musculature,male,Smart-seq2,226
+18_53_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,respiratory system,male,Smart-seq2,115
+18_53_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,skin of body,male,Smart-seq2,214
+18_53_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,spleen,male,Smart-seq2,349
+18_53_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,tongue,male,Smart-seq2,221
+18_53_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,urinary bladder,male,Smart-seq2,251
+18_53_M,98e5ea9f-16d6-47ec-a529-686e76515e39,18-month-old stage,vasculature,male,Smart-seq2,29
+1_e13_5,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 22,forelimb,unknown,10x 3' v2,5189
+20,12990215-ad1a-4106-8536-7388327a616f,prime adult stage,brain,male,10x 3' v3,15860
+200515 F5,72eb2332-b308-4014-8d25-95233a9aff1e,2-week-old stage,brain,female,10x 3' v2,2852
+200515 M6,72eb2332-b308-4014-8d25-95233a9aff1e,2-week-old stage,brain,male,10x 3' v2,2971
+20201201-NMK3M,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,21-day-old stage,kidney,male,10x multiome,8650
+20201213-NMK52F,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,12-month-old stage,kidney,female,10x multiome,8382
+20201213-NMK52M,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,12-month-old stage,kidney,male,10x multiome,7679
+20210125-NMK0F,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,Theiler stage 27,kidney,female,10x multiome,7801
+20210125-NMK0M,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,Theiler stage 27,kidney,male,10x multiome,8887
+20210129-AKICT3F,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,3-6 month-old mature stage,kidney,female,10x multiome,6256
+20210129-AKICT3M,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,3-6 month-old mature stage,kidney,male,10x multiome,7344
+20210218-NMKE16_5M,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,Theiler stage 24,kidney,male,10x multiome,7011
+20210228-NMK3F,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,21-day-old stage,kidney,female,10x multiome,4419
+20210319-NMKE16_5F,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,Theiler stage 24,kidney,female,10x multiome,5610
+20210419-NMK3F,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,21-day-old stage,kidney,female,10x multiome,8679
+20210419-NMK3M,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,21-day-old stage,kidney,male,10x multiome,6127
+20210422-NMK52F2,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,12-month-old stage,kidney,female,10x multiome,7929
+20210422-NMK52M2,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,12-month-old stage,kidney,male,10x multiome,6748
+20210423-NMK12F1,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,3-6 month-old mature stage,kidney,female,10x multiome,5064
+20210423-NMK12M1,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,3-6 month-old mature stage,kidney,male,10x multiome,4488
+20210907-NMK92M1,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,21-month-old stage,kidney,male,10x multiome,3388
+20210907-NMK92M2,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,21-month-old stage,kidney,male,10x multiome,6463
+20210908-NMK92F1,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,21-month-old stage,kidney,female,10x multiome,6269
+20210908-NMK92F2,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,21-month-old stage,kidney,female,10x multiome,5742
+20220129-NMK0F,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,Theiler stage 27,kidney,female,10x multiome,8278
+20220129-NMK0M,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,Theiler stage 27,kidney,male,10x multiome,6918
+20220130-E16_5F,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,Theiler stage 24,kidney,female,10x multiome,6945
+20220130-E16_5M,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,Theiler stage 24,kidney,male,10x multiome,6071
+21,12990215-ad1a-4106-8536-7388327a616f,prime adult stage,brain,male,10x 3' v3,18809
+21-F-54,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,adipose tissue,female,10x 3' v2,416
+21-F-54,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,bone marrow,female,10x 3' v2,2641
+21-F-54,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,endocrine gland,female,10x 3' v2,1480
+21-F-54,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,exocrine gland,female,10x 3' v2,2529
+21-F-54,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,heart,female,10x 3' v2,407
+21-F-54,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,kidney,female,10x 3' v2,1167
+21-F-54,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,liver,female,10x 3' v2,367
+21-F-54,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,lung,female,10x 3' v2,1367
+21-F-54,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,musculature,female,10x 3' v2,1677
+21-F-54,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,pancreas,female,10x 3' v2,135
+21-F-54,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,skin of body,female,10x 3' v2,1703
+21-F-54,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,spleen,female,10x 3' v2,2955
+21-F-55,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,adipose tissue,female,10x 3' v2,378
+21-F-55,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,bone marrow,female,10x 3' v2,2575
+21-F-55,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,endocrine gland,female,10x 3' v2,1312
+21-F-55,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,exocrine gland,female,10x 3' v2,2292
+21-F-55,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,heart,female,10x 3' v2,511
+21-F-55,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,kidney,female,10x 3' v2,1090
+21-F-55,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,lung,female,10x 3' v2,1584
+21-F-55,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,musculature,female,10x 3' v2,1851
+21-F-55,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,pancreas,female,10x 3' v2,1302
+21-F-55,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,skin of body,female,10x 3' v2,2649
+21-F-55,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,spleen,female,10x 3' v2,3440
+21_48_F,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,exocrine gland,female,Smart-seq2,222
+21_54_F,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,exocrine gland,female,Smart-seq2,267
+21_55_F,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,exocrine gland,female,Smart-seq2,239
+22,12990215-ad1a-4106-8536-7388327a616f,prime adult stage,brain,male,10x 3' v3,14836
+222454,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,78
+223184,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,141
+225675,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,111
+225974,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,205
+226022,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,163
+226054,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,174
+226056,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,69
+226423,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,219
+226961,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,150
+227236,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,252
+227800,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,235
+227802,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,220
+227804,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,235
+228567,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,40
+228568,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,117
+228844,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,39
+228852,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,1
+228855,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,2
+228861,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,86
+228862,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,102
+229243,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,30
+229643,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,33
+229645,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,85
+229734,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,48
+230635,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,32
+230645,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,40
+230817 F1,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 21,brain,female,10x 3' v2,4777
+230817 M7,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 21,brain,male,10x 3' v3,5660
+231322,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,21
+231501,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,17
+232036,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,23
+232190,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,73
+232344,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,46
+232345,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,55
+233175,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,84
+233280,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,158
+233508,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,39
+233509,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,31
+233911,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,54
+234648,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,230
+235087,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,16
+235237,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,7
+235238,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,22
+236153,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,236
+236444,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,24
+236445,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,23
+236509,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,75
+237247,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,29
+237248,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,14
+237300,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,231
+237303,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,237
+237569,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,105
+237583,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,161
+237584,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,129
+237585,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,262
+238377,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,12
+238378,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,9
+238721,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,25
+238748,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,16
+238757,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,32
+239334,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,3
+239950,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,135
+239954,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,176
+24-M-58,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,bone marrow,male,10x 3' v2,2308
+24-M-58,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,heart,male,10x 3' v2,384
+24-M-58,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,kidney,male,10x 3' v2,2890
+24-M-58,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,liver,male,10x 3' v2,76
+24-M-58,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,musculature,male,10x 3' v2,1792
+24-M-58,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,spleen,male,10x 3' v2,1633
+24-M-58,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,tongue,male,10x 3' v2,1676
+24-M-58,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,urinary bladder,male,10x 3' v2,1407
+24-M-59,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,bone marrow,male,10x 3' v2,1529
+24-M-59,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,heart,male,10x 3' v2,384
+24-M-59,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,kidney,male,10x 3' v2,2831
+24-M-59,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,liver,male,10x 3' v2,43
+24-M-59,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,musculature,male,10x 3' v2,1908
+24-M-59,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,spleen,male,10x 3' v2,2502
+24-M-59,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,tongue,male,10x 3' v2,1854
+24-M-59,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,urinary bladder,male,10x 3' v2,1056
+24-M-60,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,bone marrow,male,10x 3' v2,2480
+24-M-60,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,endocrine gland,male,10x 3' v2,3013
+24-M-60,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,musculature,male,10x 3' v2,1709
+24-M-60,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,pancreas,male,10x 3' v2,51
+24-M-60,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,tongue,male,10x 3' v2,1436
+24-M-60,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,urinary bladder,male,10x 3' v2,967
+24-M-61,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,bone marrow,male,10x 3' v2,1962
+24-M-61,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,musculature,male,10x 3' v2,1769
+240557,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,78
+240558,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,194
+241108,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,260
+241109,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,145
+241111,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,190
+242140,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,55
+242303,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,188
+242308,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,185
+242313,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,158
+242314,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,175
+242962,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,78
+242963,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,238
+242964,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,117
+243214,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,5
+243795,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,80
+244400,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,32
+244402,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,21
+245824,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,334
+245825,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,224
+245826,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,222
+246117,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,213
+246121,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,188
+246135,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,151
+246257,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,90
+247662,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,172
+247666,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,174
+248192,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,217
+248193,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,148
+248194,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,117
+249103,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,167
+249104,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,91
+249705,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,94
+249709,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,27
+249710,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,8
+24_58_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,adipose tissue,male,Smart-seq2,969
+24_58_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,bone marrow,male,Smart-seq2,1099
+24_58_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,brain,male,Smart-seq2,1314
+24_58_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,endocrine gland,male,Smart-seq2,303
+24_58_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,heart,male,Smart-seq2,882
+24_58_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,kidney,male,Smart-seq2,133
+24_58_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,large intestine,male,Smart-seq2,561
+24_58_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,liver,male,Smart-seq2,508
+24_58_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,lung,male,Smart-seq2,427
+24_58_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,musculature,male,Smart-seq2,504
+24_58_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,respiratory system,male,Smart-seq2,263
+24_58_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,skin of body,male,Smart-seq2,155
+24_58_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,spleen,male,Smart-seq2,346
+24_58_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,tongue,male,Smart-seq2,333
+24_58_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,urinary bladder,male,Smart-seq2,209
+24_58_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,vasculature,male,Smart-seq2,25
+24_59_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,adipose tissue,male,Smart-seq2,977
+24_59_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,bone marrow,male,Smart-seq2,1200
+24_59_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,brain,male,Smart-seq2,1126
+24_59_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,endocrine gland,male,Smart-seq2,278
+24_59_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,heart,male,Smart-seq2,744
+24_59_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,kidney,male,Smart-seq2,186
+24_59_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,large intestine,male,Smart-seq2,558
+24_59_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,liver,male,Smart-seq2,440
+24_59_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,lung,male,Smart-seq2,438
+24_59_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,musculature,male,Smart-seq2,518
+24_59_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,respiratory system,male,Smart-seq2,242
+24_59_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,skin of body,male,Smart-seq2,448
+24_59_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,spleen,male,Smart-seq2,205
+24_59_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,tongue,male,Smart-seq2,334
+24_59_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,urinary bladder,male,Smart-seq2,171
+24_59_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,vasculature,male,Smart-seq2,32
+24_60_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,adipose tissue,male,Smart-seq2,940
+24_60_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,bone marrow,male,Smart-seq2,1163
+24_60_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,brain,male,Smart-seq2,1814
+24_60_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,endocrine gland,male,Smart-seq2,288
+24_60_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,heart,male,Smart-seq2,736
+24_60_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,kidney,male,Smart-seq2,147
+24_60_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,large intestine,male,Smart-seq2,338
+24_60_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,lung,male,Smart-seq2,473
+24_60_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,musculature,male,Smart-seq2,579
+24_60_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,pancreas,male,Smart-seq2,525
+24_60_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,respiratory system,male,Smart-seq2,282
+24_60_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,skin of body,male,Smart-seq2,283
+24_60_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,spleen,male,Smart-seq2,349
+24_60_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,tongue,male,Smart-seq2,345
+24_60_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,urinary bladder,male,Smart-seq2,6
+24_60_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,vasculature,male,Smart-seq2,85
+24_61_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,adipose tissue,male,Smart-seq2,804
+24_61_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,bone marrow,male,Smart-seq2,1202
+24_61_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,brain,male,Smart-seq2,926
+24_61_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,endocrine gland,male,Smart-seq2,373
+24_61_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,heart,male,Smart-seq2,823
+24_61_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,kidney,male,Smart-seq2,197
+24_61_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,large intestine,male,Smart-seq2,498
+24_61_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,lung,male,Smart-seq2,539
+24_61_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,musculature,male,Smart-seq2,336
+24_61_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,pancreas,male,Smart-seq2,438
+24_61_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,respiratory system,male,Smart-seq2,212
+24_61_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,skin of body,male,Smart-seq2,236
+24_61_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,spleen,male,Smart-seq2,210
+24_61_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,tongue,male,Smart-seq2,346
+24_61_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,urinary bladder,male,Smart-seq2,48
+24_61_M,98e5ea9f-16d6-47ec-a529-686e76515e39,20-month-old stage and over,vasculature,male,Smart-seq2,82
+250386,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,16
+250388,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,24
+250737,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,202
+250849,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,67
+250951,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,87
+250953,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,83
+251596,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,30
+251597,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,8
+251819,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,26
+251977,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,30
+252097,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,291
+252193,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,170
+252595,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,3
+252598,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,78
+252599,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,92
+252926,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,234
+253107,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,35
+253374,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,52
+253425,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,158
+253427,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,94
+253428,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,124
+253429,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,53
+254187,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,91
+254188,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,31
+254569,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,368
+254570,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,285
+255103,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,7
+255105,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,29
+255319,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,224
+256129,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,2
+256134,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,16
+256553,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,48
+256724,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,6
+256725,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,8
+256753,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,10
+256755,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,13
+256758,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,53
+258160,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,36
+258163,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,8
+258450,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,95
+258622,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,40
+259036,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,6
+259102,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,13
+259259,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,8
+259268,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,110
+260225,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,70
+260319 M2,72eb2332-b308-4014-8d25-95233a9aff1e,2-month-old stage,brain,male,10x 3' v3,5684
+260371,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,45
+260371,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,166
+260509,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,52
+260510,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,41
+260674,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,148
+260674,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,167
+260981,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,18
+261268,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,22
+261309,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,32
+261310,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,74
+261744,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,6
+262258,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,127
+262258,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,147
+262259,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,101
+262259,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,100
+262844,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,27
+262846,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,23
+262848,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,10
+263283,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,144
+263283,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,158
+263870,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,243
+263874,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,6
+264196,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,72
+264921,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,131
+265062,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,46
+265200,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,38
+265256,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,55
+265257,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,32
+265460,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,182
+265460,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,190
+265462,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,207
+265462,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,214
+265999,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,47
+266796,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,28
+266797,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,29
+266799,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,6
+266800,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,1
+266801,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,53
+267086,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,20
+267874,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,133
+267875,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,19
+267876,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,55
+267877,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,96
+267878,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,63
+269212,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,4
+269214,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,16
+269458,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,12
+269459,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,29
+270079,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,1
+270080,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,79
+270083,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,6
+270881,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,17
+271363,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,8
+271523,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,6
+271526,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,42
+272040,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,25
+272046,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,80
+272050,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,5
+272051,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,65
+272052,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,24
+272053,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,61
+272729,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,22
+273282,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,167
+273284,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,111
+273951,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,27
+273954,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,72
+274152,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,127
+274153,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,132
+274891,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,47
+274988,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,21
+275284,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,18
+275830,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,107
+276608,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,20
+276828,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,60
+276830,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,60
+276868,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,7
+277143,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,118
+277470,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,203
+277629,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,1
+277630,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,1
+277631,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,4
+277994,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,29
+278160,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,62
+278251,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,99
+278624,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,53
+278729,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,7
+278730,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,21
+278760,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,3
+280325,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,140
+280708,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,1
+280709,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,9
+280710,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,6
+280711,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,2
+280712,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,5
+280713,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,43
+280714,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,15
+280718,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,2
+281348,28c696bb-9549-434b-9340-dc745a846f9a,8-week-old stage,brain,male,Smart-seq v4,1
+281386,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,12
+281387,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,2
+281759,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,44
+282067,28c696bb-9549-434b-9340-dc745a846f9a,8-week-old stage,brain,female,Smart-seq v4,44
+282173,28c696bb-9549-434b-9340-dc745a846f9a,8-week-old stage,brain,female,Smart-seq v4,25
+282174,28c696bb-9549-434b-9340-dc745a846f9a,8-week-old stage,brain,female,Smart-seq v4,21
+282509,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,10
+284143,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,141
+284144,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,65
+284706,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,181
+284708,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,28
+285675,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,97
+286575,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,1
+286662,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,5
+287328,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,2
+287947,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,3
+287950,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,9
+288347,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,4
+290474,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,21
+290917,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,9
+291016,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,95
+291740,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,20
+291746,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,14
+291777,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,7
+292251,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,116
+292253,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,16
+292651,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,201
+292651,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,213
+293072,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,34
+293794,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,2
+293796,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,14
+293797,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,46
+294008,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,10
+294010,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,16
+294813,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,134
+295255,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,3
+295257,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,49
+295259,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,64
+295260,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,33
+295489,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,61
+295491,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,15
+295493,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,182
+295500,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,41
+295501,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,35
+296439,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,7
+296440,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,4
+296791,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,96
+297025,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,37
+297662,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,23
+298215,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,178
+298215,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,213
+298354,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,178
+298354,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,126
+298355,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,159
+298355,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,92
+299388,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,75
+3-F-56,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,bone marrow,female,10x 3' v2,1645
+3-F-56,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,endocrine gland,female,10x 3' v2,1430
+3-F-56,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,exocrine gland,female,10x 3' v2,1938
+3-F-56,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,heart,female,10x 3' v2,534
+3-F-56,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,liver,female,10x 3' v2,387
+3-F-56,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,lung,female,10x 3' v2,362
+3-F-56,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,musculature,female,10x 3' v2,1761
+3-F-56,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,spleen,female,10x 3' v2,4644
+3-F-56,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,tongue,female,10x 3' v2,1949
+3-F-56,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,urinary bladder,female,10x 3' v2,568
+3-F-57,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,bone marrow,female,10x 3' v2,1845
+3-F-57,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,exocrine gland,female,10x 3' v2,2543
+3-F-57,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,kidney,female,10x 3' v2,1118
+3-F-57,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,liver,female,10x 3' v2,179
+3-F-57,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,lung,female,10x 3' v2,1001
+3-F-57,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,musculature,female,10x 3' v2,1789
+3-M-5/6,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,lung,male,10x 3' v2,587
+3-M-5/6,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,respiratory system,male,10x 3' v2,4342
+3-M-7/8,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,lung,male,10x 3' v2,1662
+3-M-7/8,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,respiratory system,male,10x 3' v2,3634
+3-M-8,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,kidney,male,10x 3' v2,524
+3-M-8,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,spleen,male,10x 3' v2,2493
+3-M-8,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,tongue,male,10x 3' v2,3101
+3-M-8,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,urinary bladder,male,10x 3' v2,147
+3-M-8/9,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,liver,male,10x 3' v2,460
+3-M-9,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,kidney,male,10x 3' v2,688
+3-M-9,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,tongue,male,10x 3' v2,2488
+3-M-9,48b37086-25f7-4ecd-be66-f5bb378e3aea,3-month-old stage,urinary bladder,male,10x 3' v2,1783
+30-M-2,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,bone marrow,male,10x 3' v2,7324
+30-M-2,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,heart,male,10x 3' v2,4124
+30-M-2,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,kidney,male,10x 3' v2,1841
+30-M-2,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,large intestine,male,10x 3' v2,537
+30-M-2,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,lung,male,10x 3' v2,8014
+30-M-2,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,pancreas,male,10x 3' v2,2133
+30-M-2,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,spleen,male,10x 3' v2,1432
+30-M-3,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,bone marrow,male,10x 3' v2,3166
+30-M-3,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,heart,male,10x 3' v2,180
+30-M-3,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,kidney,male,10x 3' v2,1462
+30-M-3,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,liver,male,10x 3' v2,1885
+30-M-3,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,lung,male,10x 3' v2,1638
+30-M-3,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,spleen,male,10x 3' v2,1426
+30-M-4,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,kidney,male,10x 3' v2,1396
+30-M-4,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,large intestine,male,10x 3' v2,399
+30-M-4,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,liver,male,10x 3' v2,46
+30-M-4,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,lung,male,10x 3' v2,936
+30-M-4,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,musculature,male,10x 3' v2,1630
+30-M-4,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,pancreas,male,10x 3' v2,64
+30-M-4,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,spleen,male,10x 3' v2,3392
+30-M-5,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,adipose tissue,male,10x 3' v2,2015
+30-M-5,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,bone marrow,male,10x 3' v2,3006
+30-M-5,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,kidney,male,10x 3' v2,1014
+30-M-5,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,large intestine,male,10x 3' v2,951
+30-M-5,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,liver,male,10x 3' v2,362
+30-M-5,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,lung,male,10x 3' v2,505
+30-M-5,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,musculature,male,10x 3' v2,1655
+30-M-5,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,pancreas,male,10x 3' v2,445
+30-M-5,48b37086-25f7-4ecd-be66-f5bb378e3aea,20-month-old stage and over,spleen,male,10x 3' v2,2696
+301139,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,80
+302627,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,2
+302629,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,1
+302630,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,21
+304188,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,46
+304659,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,205
+304659,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,212
+304661,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,180
+304661,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,192
+304663,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,210
+304665,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,159
+306906,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,212
+306906,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,215
+306909,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,141
+306909,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,189
+306910,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,121
+306910,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,195
+306957,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,10
+307570,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,28
+307621,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,5
+308236,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,139
+308687,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,28
+308789,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,33
+308789,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,84
+308790,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,91
+308790,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,45
+309019,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,32
+309020,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,9
+309021,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,73
+309437,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,18
+309583,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,27
+310517 F2,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 23,brain,female,10x 3' v2,4218
+310517 M3,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 23,brain,male,10x 3' v2,3879
+311658,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,39
+311661,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,40
+312510,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,103
+313296,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,1
+314183,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,14
+315373,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,417
+315377,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,175
+315377,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,80
+315872,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,302
+315872,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,64
+316321,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,1
+316780,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,10
+317499,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,62
+317979,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,102
+318543,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,63
+318544,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,64
+319137,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,173
+319137,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,204
+319138,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,69
+319138,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,348
+319139,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,138
+319139,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,288
+320532,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,87
+320535,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,64
+323342,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,108
+323343,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,30
+323353,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,24
+323354,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,32
+324789,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,3
+324792,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,6
+325133,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,142
+325133,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,281
+325134,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,303
+325714,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,142
+325714,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,142
+328802,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,124
+328802,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,60
+328804,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,148
+328804,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,158
+328806,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,167
+329689,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,199
+330286,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,2
+331242,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,78
+331243,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,76
+332660,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,22
+332662,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,127
+332663,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,53
+332663,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,105
+334440,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,152
+335069,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,365
+337056,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,415
+337058,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,394
+337059,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,388
+337325,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,152
+338389,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,134
+340649,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,180
+341898,28c696bb-9549-434b-9340-dc745a846f9a,8-week-old stage,brain,female,Smart-seq v4,1
+341906,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,426
+341956,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,63
+341959,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,48
+342304,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,25
+342679,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,54
+342679,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,53
+342680,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,40
+342680,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,10
+344295,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,33
+344733,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,104
+344739,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,3
+345741,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,19
+346302,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,20
+346304,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,17
+347164,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,393
+348733,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,191
+349106,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,47
+349305,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,24
+349305,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,69
+350650,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,39
+350651,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,128
+351985,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,482
+351986,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,713
+351994,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,421
+352353,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,10x 3' v2,43216
+352353,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,male,10x 3' v2,43604
+352356,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,10x 3' v2,35912
+352356,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,male,10x 3' v2,36294
+352357,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,10x 3' v2,43513
+352357,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,male,10x 3' v2,43829
+353187,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,122
+353191,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,118
+353426,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,7
+353517,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,41
+353518,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,774
+353650,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,21
+353652,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,13
+353938,28c696bb-9549-434b-9340-dc745a846f9a,8-week-old stage,brain,male,Smart-seq v4,1
+353980,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,706
+353982,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,403
+354930,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,6
+354955,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,664
+354956,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,784
+355297,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,666
+355867,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,620
+355868,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,506
+355878,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,male,10x 3' v2,36229
+356460,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,29
+356461,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,17
+356471,28c696bb-9549-434b-9340-dc745a846f9a,8-week-old stage,brain,male,Smart-seq v4,2
+357175,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,6
+357576,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,482
+357949,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,280
+357950,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,87
+357950,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,91
+358041,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,761
+358043,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,590
+358332,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,178
+358333,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,138
+358891,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,54
+359225,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,62
+359681,812fa7bd-db15-4357-b2c9-efc8e1eb0450,13-week-old stage,brain,female,Smart-seq v4,90
+359684,812fa7bd-db15-4357-b2c9-efc8e1eb0450,14-week-old stage,brain,female,Smart-seq v4,91
+359706,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,57
+359707,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,10
+359790,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,29
+359839,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,516
+359840,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,510
+360533,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,32
+361252,812fa7bd-db15-4357-b2c9-efc8e1eb0450,14-week-old stage,brain,female,Smart-seq v4,94
+361531,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,732
+361532,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,723
+361997,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,127
+362146,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,734
+362559,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,31
+362562,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,9
+363499,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,15
+364368,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,33
+364568,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,642
+364990,812fa7bd-db15-4357-b2c9-efc8e1eb0450,11-week-old stage,brain,male,Smart-seq v4,83
+364992,812fa7bd-db15-4357-b2c9-efc8e1eb0450,11-week-old stage,brain,female,Smart-seq v4,25
+365616,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,male,10x 3' v2,5537
+365617,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,male,10x 3' v2,25011
+365619,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,female,10x 3' v2,44658
+365746,812fa7bd-db15-4357-b2c9-efc8e1eb0450,10-week-old stage,brain,male,Smart-seq v4,149
+365756,812fa7bd-db15-4357-b2c9-efc8e1eb0450,11-week-old stage,brain,female,Smart-seq v4,128
+365876,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,511
+366282,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,639
+366283,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,568
+366286,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,378
+366287,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,513
+366289,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,303
+366292,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,male,10x 3' v2,36143
+366355,812fa7bd-db15-4357-b2c9-efc8e1eb0450,9-week-old stage,brain,female,Smart-seq v4,62
+366676,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,male,10x 3' v2,67083
+366678,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,male,10x 3' v2,66612
+366890,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,413
+366891,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,23
+367203,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,31
+369553,812fa7bd-db15-4357-b2c9-efc8e1eb0450,12-week-old stage,brain,male,Smart-seq v4,1
+370144,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,420
+370145,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,555
+370797,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,95
+371230,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,male,10x 3' v2,17742
+371232,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,female,10x 3' v2,24032
+371346,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,64
+371348,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,106
+372113,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,569
+372114,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,467
+372312,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,male,10x 3' v2,33180
+372314,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,male,10x 3' v2,14722
+372317,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,female,10x 3' v2,17832
+372785,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,409
+372786,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,411
+372787,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,448
+373084,812fa7bd-db15-4357-b2c9-efc8e1eb0450,10-week-old stage,brain,female,Smart-seq v4,92
+373314,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,male,10x 3' v2,6886
+373584,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,6
+373585,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,95
+373822,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,male,10x 3' v2,28511
+374158,d7291f04-fbbb-4d65-990a-f01fa44e915b,unknown,brain,male,10x 3' v2,17943
+374159,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,male,10x 3' v2,14356
+374160,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,male,10x 3' v2,15244
+374165,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,female,10x 3' v2,19820
+374166,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,female,10x 3' v2,4970
+374806,812fa7bd-db15-4357-b2c9-efc8e1eb0450,10-week-old stage,brain,female,Smart-seq v4,53
+375022,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,564
+375026,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,562
+375027,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,573
+375859,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,474
+375860,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,400
+375861,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,507
+376997,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,543
+377001,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,551
+377004,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,569
+378648,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,93
+378797,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,552
+379132,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,3
+379133,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,44
+379820,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,72
+379822,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,48
+379840,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,123
+380340,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,male,10x 3' v2,28706
+380345,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,female,10x 3' v2,33510
+380739,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,534
+380740,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,537
+380838,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,3
+381293,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,male,10x 3' v2,27313
+381295,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,female,10x 3' v2,24160
+381296,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,female,10x 3' v2,16445
+381917,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,male,10x 3' v2,56415
+382509,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,540
+383929,812fa7bd-db15-4357-b2c9-efc8e1eb0450,9-week-old stage,brain,male,Smart-seq v4,15
+385670,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,male,10x 3' v2,5751
+385995,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,58
+386803,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,45
+387397,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,310
+387399,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,302
+387400,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,317
+387465,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,46
+388065,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,Smart-seq v4,117
+388066,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,117
+388068,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,Smart-seq v4,106
+389957,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,6
+389960,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,7
+390090,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,18
+390185,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,5
+390349,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,49
+392473,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,female,10x 3' v2,4220
+392744,812fa7bd-db15-4357-b2c9-efc8e1eb0450,14-week-old stage,brain,male,Smart-seq v4,83
+393491,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,59
+395342,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,male,10x 3' v2,8594
+395345,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,male,10x 3' v2,10928
+396975,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,male,10x 3' v2,7178
+396976,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,male,10x 3' v2,6900
+398211,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,13
+398216,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,2
+398348,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,female,10x 3' v2,4442
+398674,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,103
+399277,812fa7bd-db15-4357-b2c9-efc8e1eb0450,9-week-old stage,brain,male,Smart-seq v4,620
+399278,812fa7bd-db15-4357-b2c9-efc8e1eb0450,9-week-old stage,brain,male,Smart-seq v4,494
+399279,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,626
+399280,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,752
+399281,812fa7bd-db15-4357-b2c9-efc8e1eb0450,9-week-old stage,brain,female,Smart-seq v4,489
+399282,812fa7bd-db15-4357-b2c9-efc8e1eb0450,9-week-old stage,brain,female,Smart-seq v4,504
+399284,812fa7bd-db15-4357-b2c9-efc8e1eb0450,9-week-old stage,brain,male,Smart-seq v4,499
+399699,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,557
+399938,812fa7bd-db15-4357-b2c9-efc8e1eb0450,15-week-old stage,brain,female,Smart-seq v4,62
+3_10_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,adipose tissue,male,Smart-seq2,489
+3_10_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,bone marrow,male,Smart-seq2,1250
+3_10_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,brain,male,Smart-seq2,2016
+3_10_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,heart,male,Smart-seq2,319
+3_10_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,kidney,male,Smart-seq2,63
+3_10_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,large intestine,male,Smart-seq2,590
+3_10_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,lung,male,Smart-seq2,117
+3_10_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,musculature,male,Smart-seq2,238
+3_10_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,pancreas,male,Smart-seq2,405
+3_10_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,respiratory system,male,Smart-seq2,267
+3_10_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,skin of body,male,Smart-seq2,504
+3_10_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,spleen,male,Smart-seq2,229
+3_10_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,tongue,male,Smart-seq2,333
+3_10_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,urinary bladder,male,Smart-seq2,327
+3_10_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,vasculature,male,Smart-seq2,97
+3_10_M/3_11_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,heart,male,Smart-seq2,63
+3_11_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,adipose tissue,male,Smart-seq2,852
+3_11_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,brain,male,Smart-seq2,252
+3_11_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,endocrine gland,male,Smart-seq2,196
+3_11_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,heart,male,Smart-seq2,397
+3_11_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,kidney,male,Smart-seq2,137
+3_11_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,large intestine,male,Smart-seq2,329
+3_11_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,liver,male,Smart-seq2,420
+3_11_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,lung,male,Smart-seq2,122
+3_11_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,musculature,male,Smart-seq2,393
+3_11_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,skin of body,male,Smart-seq2,342
+3_11_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,spleen,male,Smart-seq2,325
+3_11_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,vasculature,male,Smart-seq2,52
+3_38_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,adipose tissue,female,Smart-seq2,754
+3_38_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,bone marrow,female,Smart-seq2,879
+3_38_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,brain,female,Smart-seq2,1470
+3_38_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,endocrine gland,female,Smart-seq2,318
+3_38_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,exocrine gland,female,Smart-seq2,658
+3_38_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,heart,female,Smart-seq2,658
+3_38_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,kidney,female,Smart-seq2,116
+3_38_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,large intestine,female,Smart-seq2,535
+3_38_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,lung,female,Smart-seq2,380
+3_38_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,musculature,female,Smart-seq2,484
+3_38_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,pancreas,female,Smart-seq2,380
+3_38_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,respiratory system,female,Smart-seq2,305
+3_38_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,skin of body,female,Smart-seq2,348
+3_38_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,spleen,female,Smart-seq2,309
+3_38_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,tongue,female,Smart-seq2,136
+3_38_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,urinary bladder,female,Smart-seq2,65
+3_38_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,vasculature,female,Smart-seq2,19
+3_38_F/3_39_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,heart,female,Smart-seq2,75
+3_39_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,adipose tissue,female,Smart-seq2,657
+3_39_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,bone marrow,female,Smart-seq2,770
+3_39_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,brain,female,Smart-seq2,1090
+3_39_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,endocrine gland,female,Smart-seq2,350
+3_39_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,exocrine gland,female,Smart-seq2,577
+3_39_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,heart,female,Smart-seq2,1093
+3_39_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,kidney,female,Smart-seq2,73
+3_39_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,large intestine,female,Smart-seq2,849
+3_39_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,lung,female,Smart-seq2,336
+3_39_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,musculature,female,Smart-seq2,475
+3_39_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,pancreas,female,Smart-seq2,353
+3_39_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,respiratory system,female,Smart-seq2,280
+3_39_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,skin of body,female,Smart-seq2,348
+3_39_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,spleen,female,Smart-seq2,315
+3_39_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,tongue,female,Smart-seq2,267
+3_39_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,urinary bladder,female,Smart-seq2,84
+3_39_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,vasculature,female,Smart-seq2,68
+3_56_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,adipose tissue,female,Smart-seq2,756
+3_56_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,brain,female,Smart-seq2,400
+3_56_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,exocrine gland,female,Smart-seq2,356
+3_56_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,heart,female,Smart-seq2,673
+3_56_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,large intestine,female,Smart-seq2,595
+3_56_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,liver,female,Smart-seq2,82
+3_56_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,urinary bladder,female,Smart-seq2,179
+3_57_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,exocrine gland,female,Smart-seq2,321
+3_57_F,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,liver,female,Smart-seq2,79
+3_8_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,adipose tissue,male,Smart-seq2,665
+3_8_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,bone marrow,male,Smart-seq2,1164
+3_8_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,brain,male,Smart-seq2,1188
+3_8_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,endocrine gland,male,Smart-seq2,158
+3_8_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,heart,male,Smart-seq2,598
+3_8_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,kidney,male,Smart-seq2,70
+3_8_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,large intestine,male,Smart-seq2,563
+3_8_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,lung,male,Smart-seq2,224
+3_8_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,musculature,male,Smart-seq2,322
+3_8_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,pancreas,male,Smart-seq2,450
+3_8_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,respiratory system,male,Smart-seq2,223
+3_8_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,skin of body,male,Smart-seq2,390
+3_8_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,spleen,male,Smart-seq2,322
+3_8_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,tongue,male,Smart-seq2,344
+3_8_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,urinary bladder,male,Smart-seq2,311
+3_8_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,vasculature,male,Smart-seq2,79
+3_9_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,adipose tissue,male,Smart-seq2,912
+3_9_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,bone marrow,male,Smart-seq2,1006
+3_9_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,brain,male,Smart-seq2,1558
+3_9_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,endocrine gland,male,Smart-seq2,337
+3_9_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,heart,male,Smart-seq2,557
+3_9_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,kidney,male,Smart-seq2,43
+3_9_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,large intestine,male,Smart-seq2,526
+3_9_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,liver,male,Smart-seq2,150
+3_9_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,lung,male,Smart-seq2,202
+3_9_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,musculature,male,Smart-seq2,93
+3_9_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,respiratory system,male,Smart-seq2,279
+3_9_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,skin of body,male,Smart-seq2,414
+3_9_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,spleen,male,Smart-seq2,202
+3_9_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,tongue,male,Smart-seq2,338
+3_9_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,urinary bladder,male,Smart-seq2,340
+3_9_M,98e5ea9f-16d6-47ec-a529-686e76515e39,3-month-old stage,vasculature,male,Smart-seq2,51
+3_e11,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 19,forelimb,unknown,10x 3' v2,14312
+4.5dG_1,6c6b4c47-096d-4084-97e7-714ee10c556c,3-month-old stage,exocrine gland,female,10x 3' v3,2247
+4.5dG_2,6c6b4c47-096d-4084-97e7-714ee10c556c,3-month-old stage,exocrine gland,female,10x 3' v3,9337
+4.5dG_3,6c6b4c47-096d-4084-97e7-714ee10c556c,3-month-old stage,exocrine gland,female,10x 3' v3,8794
+403151,812fa7bd-db15-4357-b2c9-efc8e1eb0450,9-week-old stage,brain,female,Smart-seq v4,16
+403154,812fa7bd-db15-4357-b2c9-efc8e1eb0450,10-week-old stage,brain,female,Smart-seq v4,59
+403315,812fa7bd-db15-4357-b2c9-efc8e1eb0450,13-week-old stage,brain,male,Smart-seq v4,48
+403316,812fa7bd-db15-4357-b2c9-efc8e1eb0450,14-week-old stage,brain,male,Smart-seq v4,97
+403321,812fa7bd-db15-4357-b2c9-efc8e1eb0450,14-week-old stage,brain,female,Smart-seq v4,50
+404379,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,486
+407552,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,502
+407906,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,female,10x 3' v2,20581
+408121,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,498
+408129,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,497
+408425,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,493
+408426,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,482
+410107,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,female,10x 3' v2,22980
+410108,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,female,10x 3' v2,21316
+410109,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,female,10x 3' v2,13394
+410110,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,female,10x 3' v2,4288
+412204,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,female,10x 3' v2,10465
+412866,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,male,10x 3' v2,25244
+414271,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,26
+414899,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,male,10x 3' v2,6632
+414901,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,male,10x 3' v2,5948
+414902,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,male,10x 3' v2,17828
+414905,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,female,10x 3' v2,19257
+414906,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,female,10x 3' v2,21850
+416345,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,489
+417982,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,21
+418110,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,45
+418112,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,42
+418116,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,46
+423085,812fa7bd-db15-4357-b2c9-efc8e1eb0450,13-week-old stage,brain,male,Smart-seq v4,567
+423086,812fa7bd-db15-4357-b2c9-efc8e1eb0450,13-week-old stage,brain,male,Smart-seq v4,566
+423087,812fa7bd-db15-4357-b2c9-efc8e1eb0450,13-week-old stage,brain,male,Smart-seq v4,553
+424707,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,5
+425671,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,male,10x 3' v2,12014
+426003,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,10x 3' v3,19192
+426004,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,female,10x 3' v2,22317
+427082,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,32
+427083,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,48
+427311,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,10x 3' v3,40166
+427378,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,10x 3' v3,25277
+429516,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,567
+429518,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,567
+429519,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,566
+431130,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,1
+442432,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,3
+442433,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,46
+442604,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,male,Smart-seq v4,1
+446701,d7291f04-fbbb-4d65-990a-f01fa44e915b,7-week-old stage,brain,male,10x 3' v2,36754
+446714,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,female,10x 3' v2,19256
+446716,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,female,10x 3' v2,23115
+448673,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,48
+448674,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,29
+457909,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,10x 3' v3,14381
+457911,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,10x 3' v3,12333
+466973,812fa7bd-db15-4357-b2c9-efc8e1eb0450,10-week-old stage,brain,female,Smart-seq v4,38
+471658,812fa7bd-db15-4357-b2c9-efc8e1eb0450,7-week-old stage,brain,female,Smart-seq v4,36
+492014,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,male,Smart-seq v4,1
+492017,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,63
+492018,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,89
+4_e12,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 20,forelimb,unknown,10x 3' v2,5923
+5023,89840cec-5734-455d-b68e-34d27650e148,3-month-old stage,lung,female,10x 3' v3,5303
+525798,d7291f04-fbbb-4d65-990a-f01fa44e915b,9-week-old stage,brain,female,10x 3' v2,4874
+529270,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,male,10x 3' v2,3194
+529272,d7291f04-fbbb-4d65-990a-f01fa44e915b,8-week-old stage,brain,female,10x 3' v2,3106
+5572,89840cec-5734-455d-b68e-34d27650e148,6-week-old stage,lung,female,10x 3' v3,5931
+5_e13,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 21,forelimb,unknown,10x 3' v2,7225
+6_e15,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 23,forelimb,unknown,10x 3' v2,8071
+7,1229ecc2-b067-4664-91da-0251aec31574,prime adult stage,brain,male,10x 3' v3,27925
+7_e10_5,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 18,forelimb,unknown,10x 3' v2,6200
+8,1229ecc2-b067-4664-91da-0251aec31574,prime adult stage,brain,male,10x 3' v3,26129
+8_e15_whole,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 23,forelimb,unknown,10x 3' v2,7210
+9,1229ecc2-b067-4664-91da-0251aec31574,prime adult stage,brain,male,10x 3' v3,24206
+9.5dG_1,6c6b4c47-096d-4084-97e7-714ee10c556c,3-month-old stage,exocrine gland,female,10x 3' v3,10040
+9.5dG_2,6c6b4c47-096d-4084-97e7-714ee10c556c,3-month-old stage,exocrine gland,female,10x 3' v3,9629
+9.5dG_3,6c6b4c47-096d-4084-97e7-714ee10c556c,3-month-old stage,exocrine gland,female,10x 3' v3,10347
+9_e15_prox,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 23,forelimb,unknown,10x 3' v2,11099
+A,1229ecc2-b067-4664-91da-0251aec31574,prime adult stage,brain,male,10x 3' v3,10261
+AND_r1,c14c54f8-85d8-45db-9de7-6ab572cc748a,24-day-old stage,endocrine gland,female,10x 3' v3,2542
+AND_r2,c14c54f8-85d8-45db-9de7-6ab572cc748a,10-week-old stage,endocrine gland,female,10x 3' v3,1901
+ANM375888,812fa7bd-db15-4357-b2c9-efc8e1eb0450,8-week-old stage,brain,female,Smart-seq v4,23
+ANM375889,812fa7bd-db15-4357-b2c9-efc8e1eb0450,9-week-old stage,brain,female,Smart-seq v4,32
+ANM382288,812fa7bd-db15-4357-b2c9-efc8e1eb0450,10-week-old stage,brain,female,Smart-seq v4,92
+ANM384860,812fa7bd-db15-4357-b2c9-efc8e1eb0450,11-week-old stage,brain,female,Smart-seq v4,92
+ANM386332,812fa7bd-db15-4357-b2c9-efc8e1eb0450,9-week-old stage,brain,female,Smart-seq v4,91
+Abb-20-Ctrl,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,unknown,skin of body,unknown,10x 3' v2,1718
+Avraham_Naive_0,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,female,10x 3' v2,4779
+B,1229ecc2-b067-4664-91da-0251aec31574,prime adult stage,brain,male,10x 3' v3,14758
+B2M_r1,c14c54f8-85d8-45db-9de7-6ab572cc748a,6-week-old stage,endocrine gland,female,10x 3' v3,3356
+B2M_r2,c14c54f8-85d8-45db-9de7-6ab572cc748a,6-week-old stage,endocrine gland,female,10x 3' v3,3405
+B6_r1,c14c54f8-85d8-45db-9de7-6ab572cc748a,4-week-old stage,endocrine gland,female,10x 3' v3,2818
+B6_r2,c14c54f8-85d8-45db-9de7-6ab572cc748a,7-week-old stage,endocrine gland,female,10x 3' v3,4460
+B6_r3,c14c54f8-85d8-45db-9de7-6ab572cc748a,24-day-old stage,endocrine gland,female,10x 3' v3,2399
+B6_r4,c14c54f8-85d8-45db-9de7-6ab572cc748a,4-week-old stage,endocrine gland,female,10x 3' v3,12102
+B6_r5,c14c54f8-85d8-45db-9de7-6ab572cc748a,4-week-old stage,endocrine gland,female,10x 3' v3,9062
+Boo-21-PBS,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,21-day-old stage,skin of body,male,10x 3' v2,9280
+"Brain, Old",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,brain,male,10x 3' v2,1078
+"Brain, Young",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,brain,male,10x 3' v2,1230
+"Brain, old, CD13+",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,brain,male,10x 3' v3,703
+"Brain, old, CD31+",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,brain,male,10x 3' v3,1296
+"Brain, young, CD13+",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,brain,male,10x 3' v3,586
+"Brain, young, CD31+",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,brain,male,10x 3' v3,1330
+Bue-21-0,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,prime adult stage,skin of body,female,10x 3' v3,6621
+C,1229ecc2-b067-4664-91da-0251aec31574,prime adult stage,brain,male,10x 3' v3,17151
+CBLA13,6c6b4c47-096d-4084-97e7-714ee10c556c,18-month-old stage,exocrine gland,female,10x 3' v2,6435
+CBLT,6c6b4c47-096d-4084-97e7-714ee10c556c,13-month-old stage,exocrine gland,female,10x 3' v2,7458
+CTRL_1,6c6b4c47-096d-4084-97e7-714ee10c556c,3-month-old stage,exocrine gland,female,10x 3' v3,10264
+CTRL_2,6c6b4c47-096d-4084-97e7-714ee10c556c,3-month-old stage,exocrine gland,female,10x 3' v3,9594
+CTRL_3,6c6b4c47-096d-4084-97e7-714ee10c556c,3-month-old stage,exocrine gland,female,10x 3' v3,4736
+"Control Whole Brain + dura, Ctrl_PBS_12h_K72",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,9-week-old stage,brain,female,10x 3' v3,4140
+D,1229ecc2-b067-4664-91da-0251aec31574,prime adult stage,brain,male,10x 3' v3,20745
+Donor1,bedee313-cbf4-44a5-a0cd-2ca5bb2068dc,3-month-old stage,musculature,male,10x 3' v2,10822
+Donor2,bedee313-cbf4-44a5-a0cd-2ca5bb2068dc,3-month-old stage,musculature,male,10x 3' v2,8406
+Donor3,bedee313-cbf4-44a5-a0cd-2ca5bb2068dc,3-month-old stage,musculature,male,10x 3' v2,16139
+Donor4,bedee313-cbf4-44a5-a0cd-2ca5bb2068dc,19-month-old stage,musculature,male,10x 3' v2,16968
+Donor5,bedee313-cbf4-44a5-a0cd-2ca5bb2068dc,3-month-old stage,musculature,male,10x 3' v2,9653
+Donor6,bedee313-cbf4-44a5-a0cd-2ca5bb2068dc,19-month-old stage,musculature,male,10x 3' v2,9812
+Donor7,bedee313-cbf4-44a5-a0cd-2ca5bb2068dc,3-month-old stage,musculature,male,10x 3' v2,11509
+Donor8,bedee313-cbf4-44a5-a0cd-2ca5bb2068dc,19-month-old stage,musculature,male,10x 3' v2,13220
+E15.5,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,Theiler stage 23,skeletal system,unknown,10x 3' v2,7354
+E17.5,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,Theiler stage 25,skeletal system,unknown,10x 3' v2,7773
+F001,e0ed3c55-aff6-4bb7-b6ff-98a2d90b890c,8-week-old stage,brain,female,10x 3' v3,61767
+F002,e0ed3c55-aff6-4bb7-b6ff-98a2d90b890c,8-week-old stage,brain,female,10x 3' v3,118046
+F003,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,10x 3' v3,11710
+F004,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,10x 3' v3,8312
+F005,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,10x 3' v3,19308
+F006,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,10x 3' v3,15867
+F007,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,10x 3' v3,12039
+F008,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,female,10x 3' v3,21226
+F5_r1,c14c54f8-85d8-45db-9de7-6ab572cc748a,4-week-old stage,endocrine gland,female,10x 3' v3,2450
+F5_r2,c14c54f8-85d8-45db-9de7-6ab572cc748a,7-week-old stage,endocrine gland,female,10x 3' v3,4362
+G1,12445b6d-4657-47d7-af4f-06f5a6bc6887,2-month-old stage,exocrine gland,female,10x 3' v2,2821
+G2,12445b6d-4657-47d7-af4f-06f5a6bc6887,2-month-old stage,exocrine gland,female,10x 3' v2,3005
+GPAD-20210419-NMK3F2,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,21-day-old stage,kidney,female,10x multiome,6210
+GPAD-20210419-NMK3M2,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,21-day-old stage,kidney,male,10x multiome,5683
+GPAD-20210422-NMK52F1,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,12-month-old stage,kidney,female,10x multiome,5124
+GPAD-20210422-NMK52M1,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,12-month-old stage,kidney,male,10x multiome,3324
+GPAD-20210423-NMK12F2,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,3-6 month-old mature stage,kidney,female,10x multiome,3015
+GPAD-20210423-NMK12M2,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,3-6 month-old mature stage,kidney,male,10x multiome,6962
+GPAD-20220124-NMK92F2,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,21-month-old stage,kidney,female,10x multiome,4782
+GPAD-20220124-NMK92M1,25818bf7-e2a7-41ec-8ff2-bc369c0ff4f5,21-month-old stage,kidney,male,10x multiome,6891
+GSM3376171,42bb7f78-cef8-4b0d-9bba-50037d64d8c1,8-week-old stage,kidney,male,Drop-seq,3408
+GSM3376172,42bb7f78-cef8-4b0d-9bba-50037d64d8c1,8-week-old stage,kidney,male,Drop-seq,3010
+GSM3376173,42bb7f78-cef8-4b0d-9bba-50037d64d8c1,8-week-old stage,kidney,male,DroNc-seq,2768
+GSM3376174,42bb7f78-cef8-4b0d-9bba-50037d64d8c1,8-week-old stage,kidney,male,10x 3' v2,2035
+GSM4227224,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 20,hindlimb,unknown,10x 3' v2,2859
+GSM4227225,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 22,hindlimb,unknown,10x 3' v2,3090
+GSM4227226,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 23,hindlimb,unknown,10x 3' v2,2823
+GSM4227227,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 26,hindlimb,unknown,10x 3' v2,2082
+GSM4498677,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 16,forelimb,unknown,10x 3' v2,9913
+GSM4498678,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 18,forelimb,unknown,10x 3' v2,18492
+GSM4643732,12967895-3d58-4e93-be2c-4e1bcf4388d5,Theiler stage 20,reproductive system,female,10x 3' v2,5388
+GSM4643733,12967895-3d58-4e93-be2c-4e1bcf4388d5,Theiler stage 21,reproductive system,female,10x 3' v2,4029
+GSM4643734,12967895-3d58-4e93-be2c-4e1bcf4388d5,Theiler stage 22,reproductive system,female,10x 3' v2,9314
+GSM4643735,12967895-3d58-4e93-be2c-4e1bcf4388d5,Theiler stage 24,reproductive system,female,10x 3' v3,7511
+GSM4643736,12967895-3d58-4e93-be2c-4e1bcf4388d5,Theiler stage 26,reproductive system,female,10x 3' v2,3057
+GSM4643737,12967895-3d58-4e93-be2c-4e1bcf4388d5,Theiler stage 27,reproductive system,female,10x 3' v2,4012
+GSM4643738,12967895-3d58-4e93-be2c-4e1bcf4388d5,5-day-old stage,reproductive system,female,10x 3' v2,5041
+HCA_Mou_1,12967895-3d58-4e93-be2c-4e1bcf4388d5,Theiler stage 19,kidney,female,10x 5' v1,4507
+HCA_Mou_1,12967895-3d58-4e93-be2c-4e1bcf4388d5,Theiler stage 19,reproductive system,female,10x 5' v1,4337
+HCA_Mou_2,a13bda79-9134-46c9-9ed1-a2858be9aafe,Theiler stage 19,reproductive system,male,10x 5' v1,11041
+HCA_Mou_3,12967895-3d58-4e93-be2c-4e1bcf4388d5,Theiler stage 20,kidney,female,10x 5' v1,7428
+HCA_Mou_3,12967895-3d58-4e93-be2c-4e1bcf4388d5,Theiler stage 20,reproductive system,female,10x 5' v1,6603
+HCA_Mou_4,a13bda79-9134-46c9-9ed1-a2858be9aafe,Theiler stage 20,reproductive system,male,10x 5' v1,10895
+HCA_Mou_5,12967895-3d58-4e93-be2c-4e1bcf4388d5,Theiler stage 21,kidney,female,10x 5' v1,2868
+HCA_Mou_5,12967895-3d58-4e93-be2c-4e1bcf4388d5,Theiler stage 21,reproductive system,female,10x 5' v1,5614
+HCA_Mou_6,a13bda79-9134-46c9-9ed1-a2858be9aafe,Theiler stage 21,reproductive system,male,10x 5' v1,10953
+HFD01,a2da8d7b-54a8-47d1-a0d3-aafcd0535f00,19-week-old stage,adipose tissue,male,10x 3' v3,24309
+HFD02,a2da8d7b-54a8-47d1-a0d3-aafcd0535f00,19-week-old stage,adipose tissue,male,10x 3' v3,15895
+HFD03,a2da8d7b-54a8-47d1-a0d3-aafcd0535f00,19-week-old stage,adipose tissue,male,10x 3' v3,16787
+HFD04,a2da8d7b-54a8-47d1-a0d3-aafcd0535f00,19-week-old stage,adipose tissue,male,10x 3' v3,15955
+HFD05,a2da8d7b-54a8-47d1-a0d3-aafcd0535f00,19-week-old stage,adipose tissue,male,10x 3' v3,6473
+HFD06.F,a2da8d7b-54a8-47d1-a0d3-aafcd0535f00,19-week-old stage,adipose tissue,female,10x 3' v3,12865
+HFD07.F,a2da8d7b-54a8-47d1-a0d3-aafcd0535f00,19-week-old stage,adipose tissue,female,10x 3' v3,17138
+Hae-21-Un1,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,7-week-old stage,skin of body,female,10x 3' v2,356
+Hae-21-Un2,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,7-week-old stage,skin of body,female,10x 3' v2,1723
+HeartMat_E14.5_r1,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 22,heart,male,Drop-seq,2176
+HeartMat_E14.5_r2,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 22,heart,male,Drop-seq,2561
+HeartMat_E14.5_r3,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 22,heart,female,Drop-seq,1868
+HeartMat_E14.5_r4,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 22,heart,male,Drop-seq,334
+HeartMat_E14.5_r5,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 22,heart,female,Drop-seq,990
+HeartMat_E14.5_r6,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 22,heart,female,Drop-seq,960
+HeartMat_E16.5_r1,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 24,heart,male,Drop-seq,1388
+HeartMat_E16.5_r2,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 24,heart,female,Drop-seq,768
+HeartMat_E16.5_r3,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 24,heart,female,Drop-seq,1448
+HeartMat_E16.5_r4,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 24,heart,male,Drop-seq,1991
+HeartMat_E16.5_r5,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 24,heart,female,Drop-seq,1250
+HeartMat_E16.5_r6,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 24,heart,female,Drop-seq,1551
+HeartMat_E18.5_r1,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 26,heart,male,Drop-seq,954
+HeartMat_E18.5_r2,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 26,heart,male,Drop-seq,1022
+HeartMat_E18.5_r3,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 26,heart,female,Drop-seq,1333
+HeartMat_E18.5_r4,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 26,heart,male,Drop-seq,711
+HeartMat_E18.5_r5,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 26,heart,female,Drop-seq,897
+HeartMat_E18.5_r6,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 26,heart,male,Drop-seq,1141
+HeartMat_P0_r1,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 27,heart,female,Drop-seq,1779
+HeartMat_P0_r2,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 27,heart,female,Drop-seq,1470
+HeartMat_P0_r3,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 27,heart,male,Drop-seq,772
+HeartMat_P0_r4,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 27,heart,female,Drop-seq,1865
+HeartMat_P0_r5,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 27,heart,male,Drop-seq,1598
+HeartMat_P0_r6,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,Theiler stage 27,heart,female,Drop-seq,1729
+HeartMat_P4_r1,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,4-day-old stage,heart,female,Drop-seq,869
+HeartMat_P4_r2,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,4-day-old stage,heart,male,Drop-seq,1729
+HeartMat_P4_r3,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,4-day-old stage,heart,male,Drop-seq,1439
+HeartMat_P4_r4,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,4-day-old stage,heart,female,Drop-seq,1442
+HeartMat_P4_r5,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,4-day-old stage,heart,male,Drop-seq,1421
+HeartMat_P4_r6,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,4-day-old stage,heart,female,Drop-seq,2022
+HeartMat_P7_r1,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,7-day-old stage,heart,male,Drop-seq,1770
+HeartMat_P7_r2,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,7-day-old stage,heart,female,Drop-seq,1268
+HeartMat_P7_r3,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,7-day-old stage,heart,male,Drop-seq,898
+HeartMat_P7_r4,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,7-day-old stage,heart,female,Drop-seq,1685
+HeartMat_P7_r5,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,7-day-old stage,heart,female,Drop-seq,1116
+HeartMat_P7_r6,731e0ae7-e600-470f-a6dc-8c35c28d6c3d,7-day-old stage,heart,male,Drop-seq,1554
+Jia_Naive_female,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,female,BD Rhapsody Whole Transcriptome Analysis,6142
+Joo-20-5w - replicate 1,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,5-week-old stage,skin of body,female,10x 3' v1,18
+Joo-20-5w - replicate 2,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,5-week-old stage,skin of body,female,10x 3' v1,2
+Joo-20-5w - replicate 3,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,5-week-old stage,skin of body,female,10x 3' v1,1
+Joo-20-9w - replicate 1,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,9-week-old stage,skin of body,female,10x 3' v1,4
+Joo-20-9w - replicate 2,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,9-week-old stage,skin of body,female,10x 3' v1,10
+Joo-20-validation - 5w - replicate 1,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,5-week-old stage,skin of body,female,10x 3' v3,138
+Joo-20-validation - 5w - replicate 2,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,5-week-old stage,skin of body,female,10x 3' v3,108
+Joo-20-validation - 5w - replicate 3,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,5-week-old stage,skin of body,female,10x 3' v3,187
+Joo-20-validation - 9w - replicate 1,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,9-week-old stage,skin of body,female,10x 3' v3,173
+Joo-20-validation - 9w - replicate 2,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,9-week-old stage,skin of body,female,10x 3' v3,136
+Joo-20-validation - 9w - replicate 3,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,9-week-old stage,skin of body,female,10x 3' v3,172
+L1,12445b6d-4657-47d7-af4f-06f5a6bc6887,2-month-old stage,exocrine gland,female,10x 3' v2,5736
+L2,12445b6d-4657-47d7-af4f-06f5a6bc6887,2-month-old stage,exocrine gland,female,10x 3' v2,3583
+LabMultiome_pooled_female_Old_Naive_0,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,15-month-old stage,nervous system,female,10x multiome,924
+LabMultiome_pooled_female_Young_Naive_0,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,female,10x multiome,1024
+LabMultiome_pooled_male_Old_Naive_0,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,15-month-old stage,nervous system,male,10x multiome,120
+LabMultiome_pooled_male_Young_Naive_0,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,male,10x multiome,482
+LabSS3_pooled_female_Naive,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,female,Smart-seq3,78
+LabSS3_pooled_female_Naive_0,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,15-month-old stage,nervous system,female,Smart-seq3,371
+LabSS3_pooled_male_Naive,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,male,Smart-seq3,46
+LabSS3_pooled_male_Naive_0,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,15-month-old stage,nervous system,male,Smart-seq3,254
+Liu_Naive_male,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,male,BD Rhapsody Whole Transcriptome Analysis,2045
+M001,e0ed3c55-aff6-4bb7-b6ff-98a2d90b890c,8-week-old stage,brain,male,10x 3' v3,80060
+M002,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,10x 3' v3,9646
+M002,e0ed3c55-aff6-4bb7-b6ff-98a2d90b890c,8-week-old stage,brain,male,10x 3' v3,141592
+M003,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,10x 3' v3,12821
+M003,e0ed3c55-aff6-4bb7-b6ff-98a2d90b890c,8-week-old stage,brain,male,10x 3' v3,26252
+M004,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,10x 3' v3,10828
+M006,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,10x 3' v3,2912
+M006,e0ed3c55-aff6-4bb7-b6ff-98a2d90b890c,8-week-old stage,brain,male,10x 3' v3,183317
+M007,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,10x 3' v3,13545
+M008,35081d47-99bf-4507-9541-735428df9a9f,prime adult stage,brain,male,10x 3' v3,21524
+MHC2_r1,c14c54f8-85d8-45db-9de7-6ab572cc748a,5-week-old stage,endocrine gland,female,10x 3' v3,3346
+MHC2_r2,c14c54f8-85d8-45db-9de7-6ab572cc748a,5-week-old stage,endocrine gland,female,10x 3' v3,5019
+Meninges Old 1,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,central nervous system,male,10x 3' v3,4919
+Meninges Old 2,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,central nervous system,male,10x 3' v3,6003
+Meninges Young 1,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,central nervous system,male,10x 3' v3,1482
+Meninges Young 2,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,central nervous system,male,10x 3' v3,3971
+"Meninges, Old",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,central nervous system,male,10x 3' v2,212
+"Meninges, Young",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,central nervous system,male,10x 3' v2,548
+"Meninges, old, CD13+",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,central nervous system,male,10x 3' v3,1297
+"Meninges, old, CD31+",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,central nervous system,male,10x 3' v3,739
+"Meninges, young, CD13+",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,central nervous system,male,10x 3' v3,2695
+"Meninges, young, CD31+",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,central nervous system,male,10x 3' v3,786
+"Myeloid cells, A488",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,central nervous system,male,10x 3' v3,213
+"Myeloid cells, A647",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,central nervous system,male,10x 3' v3,413
+"Myeloid cells, DN",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,central nervous system,male,10x 3' v3,1807
+"Myeloid cells, DP",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,central nervous system,male,10x 3' v3,463
+NCD01.F,a2da8d7b-54a8-47d1-a0d3-aafcd0535f00,19-week-old stage,adipose tissue,female,10x 3' v3,13652
+NCD02.F,a2da8d7b-54a8-47d1-a0d3-aafcd0535f00,19-week-old stage,adipose tissue,female,10x 3' v3,21001
+NCD06,a2da8d7b-54a8-47d1-a0d3-aafcd0535f00,19-week-old stage,adipose tissue,male,10x 3' v3,13822
+NCD07,a2da8d7b-54a8-47d1-a0d3-aafcd0535f00,19-week-old stage,adipose tissue,male,10x 3' v3,13811
+NCD08,a2da8d7b-54a8-47d1-a0d3-aafcd0535f00,19-week-old stage,adipose tissue,male,10x 3' v3,3338
+NCD09,a2da8d7b-54a8-47d1-a0d3-aafcd0535f00,19-week-old stage,adipose tissue,male,10x 3' v3,11990
+NCD10,a2da8d7b-54a8-47d1-a0d3-aafcd0535f00,19-week-old stage,adipose tissue,male,10x 3' v3,10685
+NP1,12445b6d-4657-47d7-af4f-06f5a6bc6887,2-month-old stage,exocrine gland,female,10x 3' v2,2166
+NP2,12445b6d-4657-47d7-af4f-06f5a6bc6887,2-month-old stage,exocrine gland,female,10x 3' v2,2057
+Naive_female_rep1,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,female,10x 3' v3,4507
+Naive_female_rep2,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,female,10x 3' v3,6303
+Naive_male_rep1,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,male,inDrop,1818
+Naive_male_rep10,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,male,10x 3' v3,4276
+Naive_male_rep2,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,male,inDrop,1926
+Naive_male_rep3,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,male,inDrop,1768
+Naive_male_rep4,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,male,inDrop,1297
+Naive_male_rep5,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,male,inDrop,801
+Naive_male_rep6,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,male,inDrop,1189
+Naive_male_rep7,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,male,inDrop,518
+Naive_male_rep8,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,male,inDrop,5547
+Naive_male_rep9,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,male,inDrop,1050
+Nguyen_Naive_female,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,female,Drop-seq,4386
+Nguyen_Naive_male,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,male,Drop-seq,122
+OT1_r1,c14c54f8-85d8-45db-9de7-6ab572cc748a,4-week-old stage,endocrine gland,female,10x 3' v3,3281
+OT1_r2,c14c54f8-85d8-45db-9de7-6ab572cc748a,4-week-old stage,endocrine gland,female,10x 3' v3,3253
+OT2_r1,c14c54f8-85d8-45db-9de7-6ab572cc748a,4-week-old stage,endocrine gland,female,10x 3' v3,5507
+OT2_r2,c14c54f8-85d8-45db-9de7-6ab572cc748a,4-week-old stage,endocrine gland,female,10x 3' v3,2779
+P180F-2,0e1c7067-8833-4f54-8847-ad7d33d09c10,6-month-old stage,brain,female,10x 3' v3,441
+P180F-3,0e1c7067-8833-4f54-8847-ad7d33d09c10,6-month-old stage,brain,female,10x 3' v3,475
+P180F-4,0e1c7067-8833-4f54-8847-ad7d33d09c10,6-month-old stage,brain,female,10x 3' v3,1429
+P180M-1,0e1c7067-8833-4f54-8847-ad7d33d09c10,6-month-old stage,brain,male,10x 3' v3,2903
+P30F-13,0e1c7067-8833-4f54-8847-ad7d33d09c10,4-week-old stage,brain,female,10x 3' v3,496
+P30F-2,0e1c7067-8833-4f54-8847-ad7d33d09c10,4-week-old stage,brain,female,10x 3' v3,5603
+P30M-1,0e1c7067-8833-4f54-8847-ad7d33d09c10,4-week-old stage,brain,male,10x 3' v3,2236
+P30M-10,0e1c7067-8833-4f54-8847-ad7d33d09c10,4-week-old stage,brain,male,10x 3' v3,1061
+P30M-17,0e1c7067-8833-4f54-8847-ad7d33d09c10,4-week-old stage,brain,male,10x 3' v3,2476
+P30M-4,0e1c7067-8833-4f54-8847-ad7d33d09c10,4-week-old stage,brain,male,10x 3' v3,4388
+P360F-2,0e1c7067-8833-4f54-8847-ad7d33d09c10,12-month-old stage,brain,female,10x 3' v3,2915
+P360F-5,0e1c7067-8833-4f54-8847-ad7d33d09c10,12-month-old stage,brain,female,10x 3' v3,1196
+P360M-1,0e1c7067-8833-4f54-8847-ad7d33d09c10,12-month-old stage,brain,male,10x 3' v3,1952
+P360M-13,0e1c7067-8833-4f54-8847-ad7d33d09c10,12-month-old stage,brain,male,10x 3' v3,475
+P360M-8,0e1c7067-8833-4f54-8847-ad7d33d09c10,12-month-old stage,brain,male,10x 3' v3,1794
+P720F-2,0e1c7067-8833-4f54-8847-ad7d33d09c10,24-month-old stage,brain,female,10x 3' v3,2605
+P720F-316,0e1c7067-8833-4f54-8847-ad7d33d09c10,24-month-old stage,brain,female,10x 3' v3,2673
+P720F-9,0e1c7067-8833-4f54-8847-ad7d33d09c10,24-month-old stage,brain,female,10x 3' v3,846
+P720M-10,0e1c7067-8833-4f54-8847-ad7d33d09c10,24-month-old stage,brain,male,10x 3' v3,1522
+P720M-68,0e1c7067-8833-4f54-8847-ad7d33d09c10,24-month-old stage,brain,male,10x 3' v3,1321
+PBS_1h_female_rep1,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,female,10x 3' v3,6272
+PBS_1h_male_rep1,5d6d404a-86f9-419e-9928-56276904819c,8-week-old stage,nervous system,male,10x 3' v3,7638
+PI1,12445b6d-4657-47d7-af4f-06f5a6bc6887,2-month-old stage,exocrine gland,female,10x 3' v2,1449
+PI2,12445b6d-4657-47d7-af4f-06f5a6bc6887,2-month-old stage,exocrine gland,female,10x 3' v2,4193
+Parpaite_Naive_0,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,male,Smart-seq2,49
+Pha-.0-P21_Un_1,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,22-day-old stage,skin of body,unknown,10x 3' v2,677
+Pha-.0-P21_Un_2,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,22-day-old stage,skin of body,unknown,10x 3' v2,391
+RUE-009646,a48343a2-7570-49d0-8849-9db6c21dffcb,prime adult stage,musculature,male,10x 3' v3,8868
+RUE-009647,a48343a2-7570-49d0-8849-9db6c21dffcb,prime adult stage,musculature,male,10x 3' v3,7926
+RUE-013551,a48343a2-7570-49d0-8849-9db6c21dffcb,prime adult stage,musculature,male,10x 3' v3,6855
+RUE-013553,a48343a2-7570-49d0-8849-9db6c21dffcb,prime adult stage,musculature,male,10x 3' v3,10517
+RUE-033196,a48343a2-7570-49d0-8849-9db6c21dffcb,prime adult stage,musculature,male,10x 3' v3,6943
+RUE-033943,a48343a2-7570-49d0-8849-9db6c21dffcb,prime adult stage,musculature,male,10x 3' v3,8288
+SRR6854065,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-week-old stage,brain,female,10x 3' v1,1605
+SRR6854066,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-week-old stage,brain,male,10x 3' v1,512
+SRR6854077,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,juvenile stage,brain,male,10x 3' v1,2679
+SRR6854080,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,juvenile stage,brain,male,10x 3' v1,2183
+SRR6854090,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,4-week-old stage,brain,male,10x 3' v1,1179
+SRR6854135,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-week-old stage,brain,female,10x 3' v1,2366
+SRR6854136,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-week-old stage,brain,female,10x 3' v1,2890
+SRR6854141,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-week-old stage,brain,female,10x 3' v1,2430
+SRR6854142,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-week-old stage,brain,female,10x 3' v1,4061
+SRR6854157,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,26-day-old stage,brain,female,10x 3' v1,1342
+SRR6854160,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,26-day-old stage,brain,unknown,10x 3' v1,174
+SRR9000480,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,male,Drop-seq,689
+SRR9000481,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,male,Drop-seq,802
+SRR9000482,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,male,Drop-seq,720
+SRR9000483,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,male,Drop-seq,1094
+SRR9000484,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,male,Drop-seq,811
+SRR9000485,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,male,Drop-seq,933
+SRR9000486,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,male,Drop-seq,1159
+SRR9000487,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,male,Drop-seq,910
+SRR9000488,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,male,Drop-seq,1096
+SRR9000489,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,male,Drop-seq,546
+SRR9000491,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,male,Drop-seq,374
+SRR9000492,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,male,Drop-seq,158
+Sharma_Naive_0,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,female,10x 3' v2,11132
+Shi-20-12mo,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,12-month-old stage,skin of body,unknown,10x 3' v3,2668
+Shi-20-18mo,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,18-month-old stage,skin of body,unknown,10x 3' v2,1216
+Shi-20-2mo1,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,2-month-old stage,skin of body,unknown,10x 3' v2,874
+Shi-20-2mo2,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,2-month-old stage,skin of body,unknown,10x 3' v3,3332
+Sho-20-Ctrl_S4,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,7-week-old stage,skin of body,male,10x 3' v3,3862
+Sho-20-Ctrl_S5,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,7-week-old stage,skin of body,male,10x 3' v3,3866
+"Tcells, Old",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,brain,male,10x 3' v2,1704
+"Tcells, Young",58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,3-month-old stage,brain,male,10x 3' v2,546
+Vor-21-mouse_healthy_1,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,7-week-old stage,skin of body,female,10x 3' v3,2946
+Vor-21-mouse_healthy_2,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,7-week-old stage,skin of body,female,10x 3' v3,1397
+WKBR61.4dMG,6c6b4c47-096d-4084-97e7-714ee10c556c,11-month-old stage,exocrine gland,female,10x 3' v2,4484
+WKBR65.2f,6c6b4c47-096d-4084-97e7-714ee10c556c,10-month-old stage,exocrine gland,female,10x 3' v2,8673
+WKBR65.2g,6c6b4c47-096d-4084-97e7-714ee10c556c,10-month-old stage,exocrine gland,female,10x 3' v2,7337
+WKBR65.3g,6c6b4c47-096d-4084-97e7-714ee10c556c,9-month-old stage,exocrine gland,female,10x 3' v2,5893
+WKBR65.3h,6c6b4c47-096d-4084-97e7-714ee10c556c,9-month-old stage,exocrine gland,female,10x 3' v2,5548
+WKBR65.3i,6c6b4c47-096d-4084-97e7-714ee10c556c,9-month-old stage,exocrine gland,female,10x 3' v2,7705
+WKBR75.4bMG,6c6b4c47-096d-4084-97e7-714ee10c556c,12-month-old stage,exocrine gland,female,10x 3' v2,4497
+WKBR76.4f,6c6b4c47-096d-4084-97e7-714ee10c556c,11-month-old stage,exocrine gland,female,10x 3' v2,5007
+WKBR90.3g,6c6b4c47-096d-4084-97e7-714ee10c556c,8-month-old stage,exocrine gland,female,10x 3' v3,5178
+WKBR90.3i,6c6b4c47-096d-4084-97e7-714ee10c556c,8-month-old stage,exocrine gland,female,10x 3' v3,10207
+WKBR91.1e,6c6b4c47-096d-4084-97e7-714ee10c556c,10-month-old stage,exocrine gland,female,10x 3' v3,3576
+WKBR91.1f,6c6b4c47-096d-4084-97e7-714ee10c556c,10-month-old stage,exocrine gland,female,10x 3' v3,7502
+WKBR91.3j,6c6b4c47-096d-4084-97e7-714ee10c556c,7-month-old stage,exocrine gland,female,10x 3' v3,7974
+WSSS_THYst9807808,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 21,forelimb,unknown,10x 3' v3,6117
+WSSS_THYst9807809,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 21,forelimb,unknown,10x 3' v3,5718
+WSSS_THYst9807810,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 21,forelimb,unknown,10x 3' v3,4801
+WSSS_THYst9807811,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 21,hindlimb,unknown,10x 3' v3,5623
+WSSS_THYst9807812,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 21,hindlimb,unknown,10x 3' v3,6065
+WSSS_THYst9807813,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 21,hindlimb,unknown,10x 3' v3,6904
+WSSS_THYst9807814,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 22,forelimb,unknown,10x 3' v3,5300
+WSSS_THYst9807815,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 22,forelimb,unknown,10x 3' v3,4181
+WSSS_THYst9807816,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 22,forelimb,unknown,10x 3' v3,8972
+WSSS_THYst9807817,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 22,hindlimb,unknown,10x 3' v3,5882
+WSSS_THYst9807818,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 22,hindlimb,unknown,10x 3' v3,5868
+WSSS_THYst9807819,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 22,hindlimb,unknown,10x 3' v3,5382
+WSSS_THYst9807820,4c4cfb38-c2af-4524-8ef8-bbcf1b6e2670,Theiler stage 24,hindlimb,unknown,10x 3' v3,4098
+WT Whole Brain,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,9-week-old stage,brain,male,10x 3' v2,62
+WT choroid plexus,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,9-week-old stage,brain,male,10x 3' v2,94
+WT dura,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,9-week-old stage,central nervous system,male,10x 3' v2,234
+WT enriched subdural meninges,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,9-week-old stage,central nervous system,male,10x 3' v2,82
+WT1,7be2824e-d62a-42ef-9169-084555c6df87,2-week-old stage,skin of body,unknown,10x 3' v3,2820
+WT2,7be2824e-d62a-42ef-9169-084555c6df87,2-week-old stage,skin of body,unknown,10x 3' v3,1797
+Wang_Naive_0,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,male,10x 3' v2,2114
+Wang_Naive_0,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,male,10x 3' v3,3219
+Zhang_female_Sham_168,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,female,10x 3' v3,6634
+Zhang_male_Sham_168,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,male,10x 3' v3,4067
+bm_old_1,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,bone marrow,female,10x 5' v1,6136
+bm_old_2,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,bone marrow,female,10x 5' v1,6082
+bm_old_3,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,bone marrow,female,10x 5' v1,5934
+bm_young_1,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,bone marrow,female,10x 5' v1,4922
+bm_young_2,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,bone marrow,female,10x 5' v1,7136
+bm_young_3,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,bone marrow,female,10x 5' v1,5278
+dura2,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,central nervous system,unknown,10x 3' v3,2768
+dura_old_1,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,central nervous system,female,10x 5' v1,2798
+dura_old_2,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,central nervous system,female,10x 5' v1,1891
+dura_old_3,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,central nervous system,female,10x 5' v1,4149
+dura_old_4,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,central nervous system,female,10x 5' v1,2593
+dura_old_5,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,central nervous system,female,10x 5' v1,4153
+dura_old_6,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,central nervous system,female,10x 5' v1,4261
+dura_old_7,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,20-month-old stage and over,central nervous system,female,10x 5' v1,5470
+dura_young_1,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,central nervous system,female,10x 5' v1,986
+dura_young_2,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,central nervous system,female,10x 5' v1,1236
+dura_young_3,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,central nervous system,female,10x 5' v1,1420
+dura_young_4,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,central nervous system,female,10x 5' v1,994
+dura_young_5,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,central nervous system,female,10x 5' v1,1284
+dura_young_6,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,central nervous system,female,10x 5' v1,2263
+dura_young_7,58b01044-c5e5-4b0f-8a2d-6ebf951e01ff,2-month-old stage,central nervous system,female,10x 5' v1,3144
+e12.5_control_rep1,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 20,brain,female,10x 3' v3,10002
+e12.5_control_rep2,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 20,brain,female,10x 3' v3,10981
+e12.5_control_rep3,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 20,brain,female,10x 3' v3,11092
+e12.5_mutant_rep1,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 20,brain,female,10x 3' v3,11095
+e12.5_mutant_rep2,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 20,brain,female,10x 3' v3,11173
+e12.5_mutant_rep3,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 20,brain,female,10x 3' v3,8803
+e14.5_control_rep1,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 22,brain,male,10x 3' v3,11392
+e14.5_control_rep2,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 22,brain,female,10x 3' v3,11334
+e14.5_control_rep3,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 22,brain,male,10x 3' v3,9514
+e14.5_mutant_rep1,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 22,brain,male,10x 3' v3,10832
+e14.5_mutant_rep2,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 22,brain,female,10x 3' v3,10729
+e14.5_mutant_rep3,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 22,brain,female,10x 3' v3,12073
+e16.5_control_rep1,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 24,brain,female,10x 3' v3,10016
+e16.5_control_rep2,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 24,brain,male,10x 3' v3,9593
+e16.5_control_rep3,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 24,brain,female,10x 3' v3,8371
+e16.5_mutant_rep1,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 24,brain,male,10x 3' v3,9896
+e16.5_mutant_rep2,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 24,brain,male,10x 3' v3,8792
+e16.5_mutant_rep3,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 24,brain,male,10x 3' v3,10861
+e18.5_control_rep1,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 26,brain,female,10x 3' v3,8858
+e18.5_control_rep2,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 26,brain,female,10x 3' v3,10759
+e18.5_control_rep3,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 26,brain,female,10x 3' v3,9966
+e18.5_mutant_rep1,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 26,brain,female,10x 3' v3,11316
+e18.5_mutant_rep2,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 26,brain,male,10x 3' v3,9966
+e18.5_mutant_rep3,79a2344d-eddd-45b1-b376-39eddfab1899,Theiler stage 26,brain,male,10x 3' v3,11657
+embryo_1,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 12,embryo,male,sci-RNA-seq3,9296
+embryo_10,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 12,embryo,male,sci-RNA-seq3,24551
+embryo_11,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 12,embryo,female,sci-RNA-seq3,20150
+embryo_12,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 12,embryo,male,sci-RNA-seq3,20494
+embryo_13,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 13,embryo,female,sci-RNA-seq3,12870
+embryo_14,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 13,embryo,female,sci-RNA-seq3,33383
+embryo_15,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 14,embryo,male,sci-RNA-seq3,26113
+embryo_16,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 14,embryo,male,sci-RNA-seq3,46513
+embryo_17,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 14,embryo,female,sci-RNA-seq3,45423
+embryo_18,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 14,embryo,female,sci-RNA-seq3,61020
+embryo_19,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 14,embryo,female,sci-RNA-seq3,59182
+embryo_2,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 12,embryo,female,sci-RNA-seq3,7329
+embryo_20,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 14,embryo,male,sci-RNA-seq3,84068
+embryo_21,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 14,embryo,female,sci-RNA-seq3,72154
+embryo_22,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 15,embryo,male,sci-RNA-seq3,97548
+embryo_23,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 15,embryo,female,sci-RNA-seq3,88150
+embryo_24,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 15,embryo,male,sci-RNA-seq3,151301
+embryo_25,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 15,embryo,female,sci-RNA-seq3,136743
+embryo_26,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 15,embryo,male,sci-RNA-seq3,74541
+embryo_27,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 15,embryo,female,sci-RNA-seq3,162651
+embryo_28,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 15,embryo,female,sci-RNA-seq3,144246
+embryo_29,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 15,embryo,female,sci-RNA-seq3,115565
+embryo_3,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 12,embryo,female,sci-RNA-seq3,4564
+embryo_30,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 16,embryo,male,sci-RNA-seq3,147919
+embryo_31,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 16,embryo,male,sci-RNA-seq3,175333
+embryo_32,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 16,embryo,male,sci-RNA-seq3,166264
+embryo_33,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 16,embryo,female,sci-RNA-seq3,270204
+embryo_34,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 17,embryo,male,sci-RNA-seq3,271152
+embryo_35,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 17,embryo,female,sci-RNA-seq3,244190
+embryo_36,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 18,embryo,female,sci-RNA-seq3,192305
+embryo_37,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 18,embryo,male,sci-RNA-seq3,222125
+embryo_38,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 19,embryo,male,sci-RNA-seq3,233843
+embryo_39,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 19,embryo,male,sci-RNA-seq3,163114
+embryo_4,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 12,embryo,male,sci-RNA-seq3,8362
+embryo_40,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 20,embryo,female,sci-RNA-seq3,205001
+embryo_41,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 20,embryo,female,sci-RNA-seq3,321031
+embryo_42,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 20,embryo,male,sci-RNA-seq3,178598
+embryo_43,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 20,embryo,female,sci-RNA-seq3,184737
+embryo_44,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 21,embryo,female,sci-RNA-seq3,122988
+embryo_45,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 21,embryo,male,sci-RNA-seq3,146398
+embryo_46,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 21,embryo,male,sci-RNA-seq3,193829
+embryo_47,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 21,embryo,female,sci-RNA-seq3,111849
+embryo_48,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 21,embryo,male,sci-RNA-seq3,43402
+embryo_49,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 21,embryo,male,sci-RNA-seq3,77409
+embryo_5,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 12,embryo,female,sci-RNA-seq3,6872
+embryo_50,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 21,embryo,male,sci-RNA-seq3,33187
+embryo_51,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 21,embryo,female,sci-RNA-seq3,49200
+embryo_52,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 21,embryo,male,sci-RNA-seq3,81853
+embryo_53,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 22,embryo,male,sci-RNA-seq3,326063
+embryo_54,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 22,embryo,female,sci-RNA-seq3,274509
+embryo_55,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 22,embryo,female,sci-RNA-seq3,273184
+embryo_56,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 22,embryo,female,sci-RNA-seq3,142384
+embryo_57,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 23,embryo,male,sci-RNA-seq3,215781
+embryo_58,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 23,embryo,male,sci-RNA-seq3,156648
+embryo_59,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 23,embryo,female,sci-RNA-seq3,215284
+embryo_6,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 12,embryo,male,sci-RNA-seq3,1679
+embryo_60,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 23,embryo,male,sci-RNA-seq3,239821
+embryo_61,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 24,embryo,male,sci-RNA-seq3,205343
+embryo_62,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 24,embryo,male,sci-RNA-seq3,143323
+embryo_63,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 24,embryo,male,sci-RNA-seq3,228892
+embryo_64,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 24,embryo,female,sci-RNA-seq3,222748
+embryo_65,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 25,embryo,male,sci-RNA-seq3,163901
+embryo_66,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 25,embryo,female,sci-RNA-seq3,94470
+embryo_67,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 25,embryo,female,sci-RNA-seq3,118818
+embryo_68,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 25,embryo,male,sci-RNA-seq3,160003
+embryo_69,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 26,embryo,female,sci-RNA-seq3,173401
+embryo_7,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 12,embryo,female,sci-RNA-seq3,17182
+embryo_70,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 26,embryo,female,sci-RNA-seq3,168317
+embryo_71,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 26,embryo,male,sci-RNA-seq3,289835
+embryo_72,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 26,embryo,female,sci-RNA-seq3,135155
+embryo_73,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 27,embryo,male,sci-RNA-seq3,478694
+embryo_74,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 27,embryo,female,sci-RNA-seq3,1613834
+embryo_8,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 12,embryo,male,sci-RNA-seq3,19415
+embryo_9,dcfd4feb-18a3-4b30-81d7-1b0c544a8ab3,Theiler stage 12,embryo,female,sci-RNA-seq3,13703
+female_C57_Naive_0_rep1,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,female,inDrop,1274
+female_C57_Naive_0_rep2,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,female,inDrop,1507
+male_C57_Naive_0_rep1,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,male,inDrop,3262
+male_C57_Naive_0_rep2,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,male,inDrop,267
+male_C57_Naive_0_rep3,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,male,inDrop,869
+male_C57_Naive_0_rep4,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,male,inDrop,1258
+male_C57_Naive_0_rep5,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,male,inDrop,671
+male_Mrgprd-cre_Naive_0_rep1,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,male,inDrop,2067
+male_Mrgprd-cre_Naive_0_rep2,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,male,inDrop,1905
+male_Mrgprd-cre_Naive_0_rep3,b6f472f1-a58d-43a7-a898-2d6822a0b2b2,8-week-old stage,nervous system,male,inDrop,1972
+mm_donors_A.B,7b6bab5a-f9c4-4a56-9ed4-3b9079b14867,2-month-old stage,blood,male,10x 3' v3,16470
+mm_donors_A.B,7b6bab5a-f9c4-4a56-9ed4-3b9079b14867,2-month-old stage,pancreas,male,10x 3' v3,6025
+mm_donors_BB.CC,7b6bab5a-f9c4-4a56-9ed4-3b9079b14867,2-month-old stage,liver,male,10x 3' v3,4164
+mm_donors_E.F,7b6bab5a-f9c4-4a56-9ed4-3b9079b14867,2-month-old stage,blood,male,10x 3' v3,12679
+mm_donors_E.F,7b6bab5a-f9c4-4a56-9ed4-3b9079b14867,2-month-old stage,heart,male,10x 3' v3,5727
+mm_donors_EE.FF,7b6bab5a-f9c4-4a56-9ed4-3b9079b14867,2-month-old stage,liver,male,10x 3' v3,1352
+mm_donors_I.J,7b6bab5a-f9c4-4a56-9ed4-3b9079b14867,2-month-old stage,blood,male,10x 3' v3,18277
+mm_donors_I.J,7b6bab5a-f9c4-4a56-9ed4-3b9079b14867,2-month-old stage,heart,male,10x 3' v3,4059
+mm_donors_II.JJ,7b6bab5a-f9c4-4a56-9ed4-3b9079b14867,2-month-old stage,kidney,male,10x 3' v3,4584
+mm_donors_L.M,7b6bab5a-f9c4-4a56-9ed4-3b9079b14867,2-month-old stage,pancreas,male,10x 3' v3,4106
+mm_donors_MM.NN,7b6bab5a-f9c4-4a56-9ed4-3b9079b14867,2-month-old stage,kidney,male,10x 3' v3,1847
+mm_donors_P.Q,7b6bab5a-f9c4-4a56-9ed4-3b9079b14867,2-month-old stage,pancreas,male,10x 3' v3,5545
+mm_donors_T.U,7b6bab5a-f9c4-4a56-9ed4-3b9079b14867,2-month-old stage,heart,male,10x 3' v3,8145
+mm_donors_Y.Z,7b6bab5a-f9c4-4a56-9ed4-3b9079b14867,2-month-old stage,liver,male,10x 3' v3,2889
+mouse_1,b8342509-75c7-463a-9829-f39eba78f366,3-month-old stage,ovary,female,10x 3' v3,1295
+mouse_2,b8342509-75c7-463a-9829-f39eba78f366,3-month-old stage,ovary,female,10x 3' v3,2086
+mouse_3,b8342509-75c7-463a-9829-f39eba78f366,3-month-old stage,ovary,female,10x 3' v3,2563
+mouse_4,b8342509-75c7-463a-9829-f39eba78f366,3-month-old stage,ovary,female,10x 3' v3,2358
+mouse_5,b8342509-75c7-463a-9829-f39eba78f366,9-month-old stage,ovary,female,10x 3' v3,1319
+mouse_6,b8342509-75c7-463a-9829-f39eba78f366,9-month-old stage,ovary,female,10x 3' v3,1226
+mouse_7,b8342509-75c7-463a-9829-f39eba78f366,9-month-old stage,ovary,female,10x 3' v3,2195
+mouse_8,b8342509-75c7-463a-9829-f39eba78f366,9-month-old stage,ovary,female,10x 3' v3,1307
+mouse_pancreatic_islet_atlas_Hrovatin__Fltp_2y__MUC13974,49e4ffcc-5444-406d-bdee-577127404ba8,20-month-old stage and over,pancreas,female,10x 3' v3,4946
+mouse_pancreatic_islet_atlas_Hrovatin__Fltp_2y__MUC13974,49e4ffcc-5444-406d-bdee-577127404ba8,20-month-old stage and over,pancreas,male,10x 3' v3,2588
+mouse_pancreatic_islet_atlas_Hrovatin__Fltp_2y__MUC13975,49e4ffcc-5444-406d-bdee-577127404ba8,20-month-old stage and over,pancreas,female,10x 3' v3,2384
+mouse_pancreatic_islet_atlas_Hrovatin__Fltp_2y__MUC13975,49e4ffcc-5444-406d-bdee-577127404ba8,20-month-old stage and over,pancreas,male,10x 3' v3,1362
+mouse_pancreatic_islet_atlas_Hrovatin__Fltp_2y__MUC13976,49e4ffcc-5444-406d-bdee-577127404ba8,20-month-old stage and over,pancreas,female,10x 3' v3,3409
+mouse_pancreatic_islet_atlas_Hrovatin__Fltp_2y__MUC13976,49e4ffcc-5444-406d-bdee-577127404ba8,20-month-old stage and over,pancreas,male,10x 3' v3,2672
+mouse_pancreatic_islet_atlas_Hrovatin__Fltp_P16__145_mGFP,49e4ffcc-5444-406d-bdee-577127404ba8,2-week-old stage,pancreas,female,10x 3' v2,6141
+mouse_pancreatic_islet_atlas_Hrovatin__Fltp_P16__145_mGFP,49e4ffcc-5444-406d-bdee-577127404ba8,2-week-old stage,pancreas,male,10x 3' v2,3080
+mouse_pancreatic_islet_atlas_Hrovatin__Fltp_P16__146_mRFP,49e4ffcc-5444-406d-bdee-577127404ba8,2-week-old stage,pancreas,female,10x 3' v2,4503
+mouse_pancreatic_islet_atlas_Hrovatin__Fltp_P16__146_mRFP,49e4ffcc-5444-406d-bdee-577127404ba8,2-week-old stage,pancreas,male,10x 3' v2,2669
+mouse_pancreatic_islet_atlas_Hrovatin__Fltp_P16__147_mTmG,49e4ffcc-5444-406d-bdee-577127404ba8,2-week-old stage,pancreas,female,10x 3' v2,2242
+mouse_pancreatic_islet_atlas_Hrovatin__Fltp_P16__147_mTmG,49e4ffcc-5444-406d-bdee-577127404ba8,2-week-old stage,pancreas,male,10x 3' v2,1246
+mouse_pancreatic_islet_atlas_Hrovatin__Fltp_adult__mouse1,49e4ffcc-5444-406d-bdee-577127404ba8,4-month-old stage,pancreas,male,10x 3' v2,4094
+mouse_pancreatic_islet_atlas_Hrovatin__Fltp_adult__mouse2,49e4ffcc-5444-406d-bdee-577127404ba8,4-month-old stage,pancreas,male,10x 3' v2,4664
+mouse_pancreatic_islet_atlas_Hrovatin__Fltp_adult__mouse3,49e4ffcc-5444-406d-bdee-577127404ba8,4-month-old stage,pancreas,male,10x 3' v2,3236
+mouse_pancreatic_islet_atlas_Hrovatin__Fltp_adult__mouse4,49e4ffcc-5444-406d-bdee-577127404ba8,4-month-old stage,pancreas,male,10x 3' v2,5359
+mouse_pancreatic_islet_atlas_Hrovatin__NOD__SRR10985097,49e4ffcc-5444-406d-bdee-577127404ba8,5-week-old stage,pancreas,female,10x 3' v2,976
+mouse_pancreatic_islet_atlas_Hrovatin__NOD__SRR10985098,49e4ffcc-5444-406d-bdee-577127404ba8,5-week-old stage,pancreas,female,10x 3' v2,622
+mouse_pancreatic_islet_atlas_Hrovatin__NOD__SRR10985099,49e4ffcc-5444-406d-bdee-577127404ba8,5-week-old stage,pancreas,female,10x 3' v2,1092
+mouse_pancreatic_islet_atlas_Hrovatin__NOD_elimination__SRR7610295,49e4ffcc-5444-406d-bdee-577127404ba8,8-week-old stage,pancreas,female,10x 3' v2,4881
+mouse_pancreatic_islet_atlas_Hrovatin__NOD_elimination__SRR7610296,49e4ffcc-5444-406d-bdee-577127404ba8,8-week-old stage,pancreas,female,10x 3' v2,4338
+mouse_pancreatic_islet_atlas_Hrovatin__NOD_elimination__SRR7610297,49e4ffcc-5444-406d-bdee-577127404ba8,8-week-old stage,pancreas,female,10x 3' v2,5178
+mouse_pancreatic_islet_atlas_Hrovatin__STZ__G1,49e4ffcc-5444-406d-bdee-577127404ba8,6-month-old stage,pancreas,male,10x 3' v2,8388
+mouse_pancreatic_islet_atlas_Hrovatin__VSG__MUC13633,49e4ffcc-5444-406d-bdee-577127404ba8,4-month-old stage,pancreas,male,10x 3' v3,5522
+mouse_pancreatic_islet_atlas_Hrovatin__VSG__MUC13634,49e4ffcc-5444-406d-bdee-577127404ba8,4-month-old stage,pancreas,male,10x 3' v3,5633
+mouse_pancreatic_islet_atlas_Hrovatin__embryo__E12_5,49e4ffcc-5444-406d-bdee-577127404ba8,Theiler stage 20,pancreas,female,10x 3' v2,6705
+mouse_pancreatic_islet_atlas_Hrovatin__embryo__E12_5,49e4ffcc-5444-406d-bdee-577127404ba8,Theiler stage 20,pancreas,male,10x 3' v2,4385
+mouse_pancreatic_islet_atlas_Hrovatin__embryo__E13_5,49e4ffcc-5444-406d-bdee-577127404ba8,Theiler stage 21,pancreas,female,10x 3' v2,3251
+mouse_pancreatic_islet_atlas_Hrovatin__embryo__E13_5,49e4ffcc-5444-406d-bdee-577127404ba8,Theiler stage 21,pancreas,male,10x 3' v2,1828
+mouse_pancreatic_islet_atlas_Hrovatin__embryo__E14_5,49e4ffcc-5444-406d-bdee-577127404ba8,Theiler stage 22,pancreas,female,10x 3' v2,7087
+mouse_pancreatic_islet_atlas_Hrovatin__embryo__E14_5,49e4ffcc-5444-406d-bdee-577127404ba8,Theiler stage 22,pancreas,male,10x 3' v2,3002
+mouse_pancreatic_islet_atlas_Hrovatin__embryo__E15_5,49e4ffcc-5444-406d-bdee-577127404ba8,Theiler stage 23,pancreas,female,10x 3' v2,8161
+mouse_pancreatic_islet_atlas_Hrovatin__embryo__E15_5,49e4ffcc-5444-406d-bdee-577127404ba8,Theiler stage 23,pancreas,male,10x 3' v2,3142
+mouse_pancreatic_islet_atlas_Hrovatin__spikein_drug__SRR10751504,49e4ffcc-5444-406d-bdee-577127404ba8,2-month-old stage,pancreas,male,10x 3' v2,3301
+mouse_pancreatic_islet_atlas_Hrovatin__spikein_drug__SRR10751509,49e4ffcc-5444-406d-bdee-577127404ba8,2-month-old stage,pancreas,male,10x 3' v2,1066
+mouse_pancreatic_islet_atlas_Hrovatin__spikein_drug__SRR10751514,49e4ffcc-5444-406d-bdee-577127404ba8,2-month-old stage,pancreas,male,10x 3' v2,1437
+musAd001,2a262b59-7936-4ecd-b656-248247a0559f,2-month-old stage,prostate gland,male,10x 3' v2,4651
+musAd002,2a262b59-7936-4ecd-b656-248247a0559f,2-month-old stage,prostate gland,male,10x 3' v2,20093
+musAd002,2a262b59-7936-4ecd-b656-248247a0559f,2-month-old stage,urethra,male,10x 3' v2,11010
+musAd003,2a262b59-7936-4ecd-b656-248247a0559f,2-month-old stage,prostate gland,male,10x 3' v2,9830
+"musAd004, musAd005",2a262b59-7936-4ecd-b656-248247a0559f,2-month-old stage,urethra,male,10x 3' v3,9820
+musAd007,2a262b59-7936-4ecd-b656-248247a0559f,2-month-old stage,prostate gland,male,10x 3' v3,3141
+musAd015,2a262b59-7936-4ecd-b656-248247a0559f,2-month-old stage,urethra,male,10x 3' v3,3870
+nan-an-P21_Un_3,b2dd6bc9-36ed-4cd4-a2b3-51f6a2386afa,22-day-old stage,skin of body,unknown,10x 3' v2,425
+pilotA,1229ecc2-b067-4664-91da-0251aec31574,prime adult stage,brain,male,10x 3' v3,13409
+pilotB,1229ecc2-b067-4664-91da-0251aec31574,prime adult stage,brain,male,10x 3' v3,25472
+pooled,047d57f2-4d14-45de-aa98-336c6f583750,2-week-old stage,lung,unknown,10x 3' v2,10519
+pooled,047d57f2-4d14-45de-aa98-336c6f583750,7-day-old stage,lung,unknown,10x 3' v2,10197
+pooled,047d57f2-4d14-45de-aa98-336c6f583750,Theiler stage 21,lung,unknown,10x 3' v2,8967
+pooled,047d57f2-4d14-45de-aa98-336c6f583750,Theiler stage 23,lung,unknown,10x 3' v2,8304
+pooled,047d57f2-4d14-45de-aa98-336c6f583750,Theiler stage 25,lung,unknown,10x 3' v2,7203
+pooled,047d57f2-4d14-45de-aa98-336c6f583750,Theiler stage 27,lung,unknown,10x 3' v2,10391
+pooled,047d57f2-4d14-45de-aa98-336c6f583750,prime adult stage,lung,unknown,10x 3' v2,12213
+pooled,26ae14da-9e5f-4d18-abae-18a5a328feef,prime adult stage,lymph node,female,10x 3' v2,2424
+pooled,26ae14da-9e5f-4d18-abae-18a5a328feef,prime adult stage,lymph node,male,10x 3' v2,688
+pooled,26ae14da-9e5f-4d18-abae-18a5a328feef,prime adult stage,lymph node,unknown,10x 3' v2,1140
+pooled,42bb7f78-cef8-4b0d-9bba-50037d64d8c1,12-week-old stage,kidney,male,10x 3' v2,10106
+pooled,42bb7f78-cef8-4b0d-9bba-50037d64d8c1,2-month-old stage,kidney,male,10x 3' v2,34995
+pooled,42bb7f78-cef8-4b0d-9bba-50037d64d8c1,8-week-old stage,kidney,male,10x 3' v2,5852
+pooled,42bb7f78-cef8-4b0d-9bba-50037d64d8c1,mature stage,kidney,male,10x 3' v2,22813
+pooled,42bb7f78-cef8-4b0d-9bba-50037d64d8c1,postnatal stage,kidney,male,10x 3' v2,25828
+pooled,42bb7f78-cef8-4b0d-9bba-50037d64d8c1,prime adult stage,kidney,male,10x 3' transcription profiling,22
+pooled,42bb7f78-cef8-4b0d-9bba-50037d64d8c1,prime adult stage,kidney,male,10x 3' v2,8005
+pooled,42bb7f78-cef8-4b0d-9bba-50037d64d8c1,prime adult stage,kidney,male,10x 3' v3,9890
+pooled,42bb7f78-cef8-4b0d-9bba-50037d64d8c1,prime adult stage,kidney,male,Drop-seq,12669
+pooled,6347cc90-f284-41d8-a131-db4a37bd796f,20-month-old stage and over,brain,male,10x 3' v3,6051
+pooled,653c66ca-527b-4cb2-a023-a63764c1289a,2-month-old stage,lymph node,female,Smart-seq2,893
+pooled,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 18,brain,female,10x 3' v2,4368
+pooled,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 18,brain,male,10x 3' v2,443
+pooled,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 18,brain,unknown,10x 3' v3,5805
+pooled,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 20,brain,female,10x 3' v2,9500
+pooled,72eb2332-b308-4014-8d25-95233a9aff1e,Theiler stage 20,brain,male,10x 3' v2,3296
+pooled,a539c7af-fb65-44b1-8812-000b097eac99,20-month-old stage and over,brain,male,10x 3' v3,15601
+pooled,a5ab6cde-46d4-4667-9b32-cfce54fa7a4e,3-month-old stage,small intestine,female,10x 3' v3,12671
+pooled,a5ab6cde-46d4-4667-9b32-cfce54fa7a4e,3-month-old stage,small intestine,male,10x 3' v3,7176
+pooled,db83a61c-64d9-4266-bfcb-3d1469e42824,prime adult stage,colon,unknown,10x 5' v2,3509
+pooled,db83a61c-64d9-4266-bfcb-3d1469e42824,prime adult stage,lymph node,unknown,10x 5' v2,4371
+pooled,db83a61c-64d9-4266-bfcb-3d1469e42824,prime adult stage,small intestine,unknown,10x 5' v2,2951
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,1-week-old stage,brain,female,10x 3' v2,4322
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,1-week-old stage,brain,unknown,10x 3' v2,26628
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,female,10x 3' v2,26312
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,female,10x 3' v3,46376
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,male,10x 3' v2,66914
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,male,10x 3' v3,61867
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,male,Drop-seq,18393
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,unknown,10x 3' v2,339
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,unknown,10x 3' v3,44897
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,2-month-old stage,brain,unknown,Drop-seq,15092
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,23-day-old stage,brain,unknown,10x 3' v2,2152
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,4-week-old stage,brain,female,10x 3' v2,3988
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,4-week-old stage,brain,male,10x 3' v2,4453
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,4-week-old stage,brain,male,Drop-seq,2773
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,4-week-old stage,brain,unknown,10x 3' v2,7489
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,4-week-old stage,brain,unknown,10x 3' v3,5864
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,6-week-old stage,brain,male,Drop-seq,6835
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,6-week-old stage,brain,unknown,Drop-seq,4
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,8-week-old stage,brain,male,Drop-seq,736
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,8-week-old stage,brain,unknown,Drop-seq,1151
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,9-week-old stage,brain,male,Drop-seq,4
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,9-week-old stage,brain,unknown,Drop-seq,1594
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,juvenile stage,brain,male,Drop-seq,6026
+pooled,dbb4e1ed-d820-4e83-981f-88ef7eb55a35,juvenile stage,brain,unknown,Drop-seq,3
+pooled,e04cb7d9-7487-4bf7-99db-b16f236a351a,4-week-old stage,mucosa,unknown,10x 3' v3,12118
+pooled_10x3_Ms_WT_P14,23f77ae6-10af-4307-b136-76b26654ae7d,2-week-old stage,eye,male,10x 3' v3,5829
+pooled_10x3_Ms_WT_P180,23f77ae6-10af-4307-b136-76b26654ae7d,25-week-old stage,eye,male,10x 3' v3,15850
+pooled_10x3_Ms_WT_P40,23f77ae6-10af-4307-b136-76b26654ae7d,5-week-old stage,eye,male,10x 3' v3,6585
+pooled_10x3_Ms_WT_P90,23f77ae6-10af-4307-b136-76b26654ae7d,12-week-old stage,eye,male,10x 3' v3,4340
+pooled_10x3_Ms_WT_PBS_2L,23f77ae6-10af-4307-b136-76b26654ae7d,2-week-old stage,eye,male,10x 3' v3,5096
+pooled_10x_Retina0313v2,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,male,10x 3' v2,1167
+pooled_10x_Retina0423Cd73N,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,male,10x 3' v3,21108
+pooled_10x_Retina0426Cd73N,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,male,10x 3' v3,21039
+pooled_10x_mouse_CD90,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,male,10x 3' v3,20
+pooled_10x_retina0315CD73NDRv2,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,male,10x 3' v2,31059
+pooled_10x_retina0315CD73Nv2,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,male,10x 3' v2,20980
+pooled_10x_retina0315CD73Nv3,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,male,10x 3' v3,3959
+pooled_10x_retina0401CD73Nv3,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,male,10x 3' v3,36384
+pooled_10x_retina_WT_4M,23f77ae6-10af-4307-b136-76b26654ae7d,4-month-old stage,eye,male,10x 3' v3,3674
+pooled_Bipolar1,23f77ae6-10af-4307-b136-76b26654ae7d,2-week-old stage,eye,unknown,Drop-seq,2522
+pooled_Bipolar2,23f77ae6-10af-4307-b136-76b26654ae7d,2-week-old stage,eye,unknown,Drop-seq,2705
+pooled_Bipolar3,23f77ae6-10af-4307-b136-76b26654ae7d,2-week-old stage,eye,unknown,Drop-seq,2987
+pooled_Bipolar4,23f77ae6-10af-4307-b136-76b26654ae7d,2-week-old stage,eye,unknown,Drop-seq,2918
+pooled_Bipolar5,23f77ae6-10af-4307-b136-76b26654ae7d,2-week-old stage,eye,unknown,Drop-seq,4333
+pooled_Bipolar6,23f77ae6-10af-4307-b136-76b26654ae7d,2-week-old stage,eye,unknown,Drop-seq,4467
+pooled_CTRLC57AllOther1,23f77ae6-10af-4307-b136-76b26654ae7d,prime adult stage,eye,male,10x 3' v2,144
+pooled_CTRLC57AllOther2,23f77ae6-10af-4307-b136-76b26654ae7d,prime adult stage,eye,male,10x 3' v2,136
+pooled_Control_P5,5dec4249-8459-4df0-8998-37193135754c,5-day-old stage,brain,female,10x 3' v3,1206
+pooled_Control_P5,5dec4249-8459-4df0-8998-37193135754c,5-day-old stage,brain,male,10x 3' v3,820
+pooled_Control_P5,5dec4249-8459-4df0-8998-37193135754c,5-day-old stage,brain,unknown,10x 3' v3,929
+pooled_Control_P7,5dec4249-8459-4df0-8998-37193135754c,7-day-old stage,brain,female,10x 3' v3,2831
+pooled_Control_P7,5dec4249-8459-4df0-8998-37193135754c,7-day-old stage,brain,male,10x 3' v3,432
+pooled_Control_P7,5dec4249-8459-4df0-8998-37193135754c,7-day-old stage,brain,unknown,10x 3' v3,831
+pooled_CtC57GLAST,23f77ae6-10af-4307-b136-76b26654ae7d,prime adult stage,eye,male,10x 3' v2,18
+pooled_CtrlC57Cd45Cd140aR1,23f77ae6-10af-4307-b136-76b26654ae7d,prime adult stage,eye,male,10x 3' v2,5011
+pooled_CtrlC57Cd45Cd140aR2,23f77ae6-10af-4307-b136-76b26654ae7d,prime adult stage,eye,male,10x 3' v2,698
+pooled_CtrlC57RPECD45RPE,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,optic cup,male,10x 3' v2,146
+pooled_CtrlGlast,23f77ae6-10af-4307-b136-76b26654ae7d,prime adult stage,eye,male,10x 3' v2,74
+pooled_CtrlRGCimmuneR1,23f77ae6-10af-4307-b136-76b26654ae7d,prime adult stage,eye,male,10x 3' v2,573
+pooled_CtrlRGCimmuneR2,23f77ae6-10af-4307-b136-76b26654ae7d,prime adult stage,eye,unknown,10x 3' v2,173
+pooled_Deprived_P5,5dec4249-8459-4df0-8998-37193135754c,5-day-old stage,brain,female,10x 3' v3,1133
+pooled_Deprived_P5,5dec4249-8459-4df0-8998-37193135754c,5-day-old stage,brain,male,10x 3' v3,588
+pooled_Deprived_P5,5dec4249-8459-4df0-8998-37193135754c,5-day-old stage,brain,unknown,10x 3' v3,834
+pooled_Deprived_P7,5dec4249-8459-4df0-8998-37193135754c,7-day-old stage,brain,female,10x 3' v3,2175
+pooled_Deprived_P7,5dec4249-8459-4df0-8998-37193135754c,7-day-old stage,brain,male,10x 3' v3,128
+pooled_Deprived_P7,5dec4249-8459-4df0-8998-37193135754c,7-day-old stage,brain,unknown,10x 3' v3,423
+pooled_MouseACS1,23f77ae6-10af-4307-b136-76b26654ae7d,2-week-old stage,eye,unknown,10x 3' v2,872
+pooled_MouseACS10,23f77ae6-10af-4307-b136-76b26654ae7d,2-week-old stage,eye,unknown,10x 3' v2,2795
+pooled_MouseACS2,23f77ae6-10af-4307-b136-76b26654ae7d,2-week-old stage,eye,unknown,10x 3' v2,2784
+pooled_MouseACS3,23f77ae6-10af-4307-b136-76b26654ae7d,2-week-old stage,eye,unknown,10x 3' v2,2719
+pooled_MouseACS4,23f77ae6-10af-4307-b136-76b26654ae7d,2-week-old stage,eye,unknown,10x 3' v2,3953
+pooled_MouseACS5,23f77ae6-10af-4307-b136-76b26654ae7d,2-week-old stage,eye,unknown,10x 3' v2,3459
+pooled_MouseACS6,23f77ae6-10af-4307-b136-76b26654ae7d,2-week-old stage,eye,unknown,10x 3' v2,3911
+pooled_MouseACS7,23f77ae6-10af-4307-b136-76b26654ae7d,2-week-old stage,eye,unknown,10x 3' v2,2989
+pooled_MouseACS8,23f77ae6-10af-4307-b136-76b26654ae7d,2-week-old stage,eye,unknown,10x 3' v2,2754
+pooled_MouseACS9,23f77ae6-10af-4307-b136-76b26654ae7d,2-week-old stage,eye,unknown,10x 3' v2,1498
+pooled_Pten_sub_CtCre1,23f77ae6-10af-4307-b136-76b26654ae7d,postnatal stage,eye,unknown,10x 3' v2,3378
+pooled_Pten_sub_CtCre2,23f77ae6-10af-4307-b136-76b26654ae7d,postnatal stage,eye,unknown,10x 3' v2,2643
+pooled_Pten_sub_CtNoCreP1,23f77ae6-10af-4307-b136-76b26654ae7d,postnatal stage,eye,unknown,10x 3' v2,2985
+pooled_Pten_sub_CtNoCrePSC1,23f77ae6-10af-4307-b136-76b26654ae7d,postnatal stage,eye,unknown,10x 3' v2,3802
+pooled_RGC_3_AC,23f77ae6-10af-4307-b136-76b26654ae7d,4-month-old stage,eye,male,10x 3' v2,7562
+pooled_RGC_live_AC,23f77ae6-10af-4307-b136-76b26654ae7d,4-month-old stage,eye,male,10x 3' v2,4540
+pooled_aRGC1,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,unknown,10x 3' v2,3387
+pooled_aRGC10,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,unknown,10x 3' v2,2479
+pooled_aRGC2,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,unknown,10x 3' v2,3116
+pooled_aRGC3,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,unknown,10x 3' v2,4437
+pooled_aRGC4,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,unknown,10x 3' v2,4032
+pooled_aRGC5,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,unknown,10x 3' v2,3777
+pooled_aRGC6,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,unknown,10x 3' v2,2388
+pooled_aRGC7,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,unknown,10x 3' v2,3732
+pooled_aRGC8,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,unknown,10x 3' v2,3050
+pooled_aRGC9,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,unknown,10x 3' v2,2866
+pooled_mice_estrus,0f788857-3015-4fb9-912d-2545f2779c07,2-month-old stage,reproductive system,female,10x 3' v2,5440
+pooled_rgc_T2,23f77ae6-10af-4307-b136-76b26654ae7d,9-week-old stage,eye,unknown,10x 3' v3,9700
+pooled_rgc_T4,23f77ae6-10af-4307-b136-76b26654ae7d,8-week-old stage,eye,unknown,10x 3' v3,2963
+pooled_rgc_T5,23f77ae6-10af-4307-b136-76b26654ae7d,9-week-old stage,eye,unknown,10x 3' v3,13484
+pooled_rgc_T7_MPTK_1,23f77ae6-10af-4307-b136-76b26654ae7d,7-week-old stage,eye,male,10x 3' v3,4619
+pooled_rgc_T8_MPTK_2,23f77ae6-10af-4307-b136-76b26654ae7d,12-week-old stage,eye,male,10x 3' v3,3838
+pooled_rgc_T9_MPTK_3,23f77ae6-10af-4307-b136-76b26654ae7d,11-week-old stage,eye,unknown,10x 3' v3,6423

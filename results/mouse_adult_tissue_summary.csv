@@ -1,0 +1,29 @@
+tissue_general,donors,datasets,cells,age_min,age_max,n_ages
+brain,93,10,429578,2.0,24.0,15
+exocrine gland,50,4,231744,2.0,20.0,11
+kidney,43,5,145245,2.0,21.0,7
+musculature,36,3,125352,3.0,20.0,4
+adipose tissue,35,3,216896,3.0,20.0,4
+bone marrow,34,3,87198,2.0,20.0,4
+pancreas,32,4,85322,2.0,20.0,6
+central nervous system,31,1,65274,2.0,20.0,3
+heart,29,3,35267,2.0,20.0,4
+lung,29,3,32553,3.0,20.0,3
+skin of body,26,3,17899,2.0,20.0,6
+spleen,25,2,36566,3.0,20.0,3
+liver,22,3,15767,2.0,20.0,4
+urinary bladder,20,2,10407,3.0,20.0,3
+tongue,20,2,19908,3.0,20.0,3
+endocrine gland,20,3,15223,2.299605781865966,20.0,4
+large intestine,18,2,10198,3.0,20.0,3
+respiratory system,15,2,11136,3.0,20.0,3
+vasculature,14,1,906,3.0,20.0,3
+eye,9,1,69411,2.0696452036793693,5.7490144546649145,5
+ovary,8,1,14349,3.0,9.0,2
+nervous system,4,1,1669,15.0,15.0,1
+prostate gland,4,1,37715,2.0,2.0,1
+blood,3,1,47426,2.0,2.0,1
+urethra,3,1,24700,2.0,2.0,1
+lymph node,1,1,893,2.0,2.0,1
+reproductive system,1,1,5440,2.0,2.0,1
+small intestine,1,1,19847,3.0,3.0,1
