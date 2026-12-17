@@ -136,8 +136,8 @@ def fig4():
 
 # ---------------------------------------------------------------- Fig 5: within-collection probes at matched k
 def fig5():
-    fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.8), gridspec_kw={"width_ratios": [2.2, 1]})
-    for ax, ts in zip(axes, [["blood"], ["brain"]]):
+    fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.8), gridspec_kw={"width_ratios": [3.2, 1, 1]}, sharey=True)
+    for ax, ts in zip(axes, [["blood"], ["brain"], ["lung"]]):
         d = pd.concat([pd.read_csv(f"{ek.ROOT}/results/metrics/within_collection__{t}.csv") for t in ts]); d["k"] = d.k.fillna(0).astype(int)
         cols = d.groupby("collection").n.first().sort_values(ascending=False).index.tolist()
         feats = [f for f in ["scvi", "tf_sapiens", "tf_exemplar", "hvg", "composition", "qc"] if f in set(d.feature)]
@@ -153,7 +153,8 @@ def fig5():
         n = d.groupby("collection").n.first()
         ax.set_xticks(np.arange(len(cols))); ax.set_xticklabels([f"{short(c, 26)}\n(n={n[c]})" for c in cols], fontsize=5.5)
         ax.tick_params(axis="x", pad=22); ax.set_ylim(-0.05, 0.95); ax.set_ylabel("Within-collection ρ (5-fold CV)")
-        ax.set_title("Blood" if ts == ["blood"] else "Brain (cortex)"); ax.grid(axis="x", visible=False)
+        ax.set_title({"blood": "Blood", "brain": "Brain (cortex)", "lung": "Lung"}[ts[0]]); ax.grid(axis="x", visible=False)
+        if ts != ["blood"]: ax.set_ylabel("")
     fam_legend(axes[0], loc="upper right"); fig.tight_layout(); save(fig, "fig5_within_collection")
 
 # ---------------------------------------------------------------- Fig 6: transfer + learning curve

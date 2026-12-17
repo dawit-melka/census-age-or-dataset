@@ -165,7 +165,7 @@ def tab_cohort():
         d = ek.load_donors(t); sa = pd.read_parquet(f"{R}/data/sample_{t}.parquet", columns=["donor_unit"]); ns = sa.donor_unit.isin(d.donor_unit).sum()
         for c, g in sorted(d.groupby("collection_name"), key=lambda x: -len(x[1])):
             rows.append((t.capitalize(), ek.short_name(c, 34) + ("$^\\dagger$" if "Tissue immune" in ek.short_name(c, 34) else ""), len(g), f"{g.age.mean():.1f}", f"{g.age.std():.1f}", f"{int(g.age.min())}--{int(g.age.max())}", assay_label(g.assay)))
-    L = ["\\begin{table}[t]\\centering\\scriptsize", "\\caption{Primary cohort: collections, donors and age distribution (Census 2025-11-08). Brain is restricted to donors with $\\ge$50\\% cortical cells. $^\\dagger$The same 12 donors contribute to blood and lung. n.s.: chemistry version not specified.}\\label{tab:cohort}",
+    L = ["\\begin{table}[t]\\centering\\scriptsize", "\\caption{Primary cohort: collections, donors and age distribution (Census 2025-11-08). Brain is restricted to donors with $\\ge$50\\% cortical cells. $^\\dagger$The same 12 donors contribute to blood and lung. n.s.: chemistry version not specified. Source publications are listed in \\cref{tab:sources}.}\\label{tab:cohort}",
          "\\setlength{\\tabcolsep}{4pt}\\begin{tabular}{llrrrl>{\\raggedright\\arraybackslash}p{3.6cm}}\\toprule Tissue & Collection & Donors & Mean age & SD & Range & Assay(s)\\\\\\midrule"]
     last = None
     for r in rows:
@@ -189,4 +189,20 @@ def tab_main():
         L.append(f" & \\textit{{Dataset prior B0}} & & & {b0:.2f} & & & 0 & --\\\\")
         if t != TISSUES[-1]: L.append("\\midrule")
     L += ["\\bottomrule\\end{tabular}\\end{table}"]; open(f"{GEN}/table_main.tex", "w").write("\n".join(L))
-tab_cohort(); tab_main(); print("tables written")
+
+def tab_sources():
+    m = pd.read_csv(f"{R}/results/collection_dois.csv").set_index("collection_name").collection_doi
+    rows = []
+    for t in TISSUES:
+        d = ek.load_donors(t)
+        for c, g in sorted(d.groupby("collection_name"), key=lambda x: -len(x[1])):
+            rows.append((t.capitalize(), ek.short_name(c, 40), m.get(c, "")))
+    L = ["\\begin{table}[h]\\centering\\scriptsize", "\\caption{Source publications of the collections in the primary cohort (DOIs from the Census collection metadata).}\\label{tab:sources}",
+         "\\begin{tabular}{lll}\\toprule Tissue & Collection & Publication DOI\\\\\\midrule"]
+    last = None
+    for r in rows:
+        if last and r[0] != last: L.append("\\midrule")
+        doi = r[2]; L.append(f"{r[0] if r[0] != last else ''} & {r[1].replace('&', chr(92) + '&')} & " + (f"\\href{{https://doi.org/{doi}}}{{\\texttt{{{doi}}}}}" if doi else "--") + "\\\\"); last = r[0]
+    L += ["\\bottomrule\\end{tabular}\\end{table}"]; open(f"{GEN}/table_sources.tex", "w").write("\n".join(L))
+
+tab_cohort(); tab_main(); tab_sources(); print("tables written")
