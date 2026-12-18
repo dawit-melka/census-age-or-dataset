@@ -3,8 +3,8 @@ message: "If you use this code or these results, please cite the preprint and th
 title: "Age or dataset? Collection-held-out evaluation of donor-age signal in single-cell atlas embeddings"
 type: software
 license: MIT
-doi: "10.5281/zenodo.25370694"
-version: "v1.0-preprint"
+doi: "10.5281/zenodo.25371668"
+version: "v1.1-preprint"
 authors:
   - family-names: Melka
     given-names: Dawit

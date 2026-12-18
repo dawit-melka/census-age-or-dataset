@@ -9,8 +9,7 @@
 - [x] Three internal review rounds; all confirmed findings fixed.
 
 ## Before submitting
-- [ ] Create a new GitHub release from the latest `main` (e.g. `v1.1-preprint`). Zenodo archives it as a new version with the final PDF, licence and released files.
-- [ ] Put the Zenodo **concept DOI** ("Cite all versions") in the paper and form fields. It always resolves to the newest version, so it never goes stale.
+- [x] Release `v1.1-preprint` created from the final `main`; archived on Zenodo as doi:10.5281/zenodo.25371668, which is cited in the paper.
 - [ ] Download the final `paper/main.pdf` from `main`.
 
 ## Submission form
