@@ -288,3 +288,35 @@ def build_features(tissue, donors, feat, per_type=True, cortex_only=True, k=50, 
     if feat == "qc":
         X, _ = qc_matrix(tissue, donors); return X, np.ones(len(donors), bool), (lambda: Preproc("scale", k=None))
     raise ValueError(feat)
+
+
+# ----------------------------------------------------------------------------- short collection names (figures/tables)
+SHORT = {
+    "Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease": "OneK1K",
+    "Asian Immune Diversity Atlas (AIDA)": "AIDA",
+    "Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus": "Lupus cohort (controls)",
+    "Multi-omic profiling reveals age-related immune dynamics in healthy adults": "Sound Life",
+    "COVID-19 immune features revealed by a large-scale single-cell transcriptome atlas": "COVID-19 atlas (controls)",
+    "Time-resolved Systems Immunology Reveals a Late Juncture Linked to Fatal COVID-19": "COVID-19 time-resolved (controls)",
+    "Multimodal profiling reveals tissue-directed signatures of human immune cells altered with age": "Tissue immune multimodal",
+    "Single-cell multi-omics analysis of the immune response in COVID-19": "COVID-19 multi-omics (controls)",
+    "Single-cell Atlas of common variable immunodeficiency shows germinal center-associated epigenetic dysregulation in B-cell responses": "CVID atlas (controls)",
+    "Tabula Sapiens": "Tabula Sapiens",
+    "Human circulating hematopoietic stem and progenitor cells in aging, cytopenia and MDS": "cHSPC (CD34+)",
+    "Population-scale cross-disorder atlas of the human prefrontal cortex at single-cell resolution": "PsychAD",
+    "SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas": "SEA-AD",
+    "A multi-region single nucleus transcriptomic atlas of Parkinson’s disease": "PD multi-region",
+    "Brain matters: Unveiling the Distinct Contributions of Region, Age, and Sex to Glia diversity and CNS Function": "Brain glia diversity",
+    "Molecular Signatures of Resilience to Alzheimer’s Disease in Neocortical Layer 4 Neurons": "AD resilience L4",
+    "Single-cell analysis of prenatal and postnatal human cortical development": "Cortical development",
+    "Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls": "C9-ALS/FTD (controls)",
+    "Neuron type-specific effects of human aging and sex on DNA methylation and transcription": "Neuron aging & sex",
+    "The integrated Human Lung Cell Atlas": "HLCA",
+    "Single-cell RNA-seq analysis of Interstitial Lung Disease (ILD) subtypes": "ILD subtypes (controls)",
+    "Human CellCards Multi-Study CellRef 1.0 Atlas": "LungMAP CellRef",
+    "SARS-CoV-2 receptor ACE2 and TMPRSS2 are primarily expressed in bronchial transient secretory cells": "Bronchial ACE2 study",
+    "Ischemia Reperfusion Responses in Human Lung Transplants at the Single Cell Resolution": "Lung transplant IRI",
+}
+def short_name(c, n=30):
+    s = SHORT.get(c, c)
+    return s if len(s) <= n else s[:n - 1] + "…"

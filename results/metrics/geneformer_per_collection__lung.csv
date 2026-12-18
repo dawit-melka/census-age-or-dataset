@@ -1,0 +1,17 @@
+collection,n,rho,feature,seen,mae
+Human CellCards Multi-Study CellRef 1.0 Atlas,17,0.2524509803921569,geneformer,False,14.355544025734721
+Ischemia Reperfusion Responses in Human Lung Transplants at the Single Cell Resolution,11,-0.2779050490227052,geneformer,False,12.938881495944749
+SARS-CoV-2 receptor ACE2 and TMPRSS2 are primarily expressed in bronchial transient secretory cells,12,0.13380613488875975,geneformer,True,9.445626070406554
+The integrated Human Lung Cell Atlas,80,-0.08691523855494131,geneformer,True,14.868564041249417
+Human CellCards Multi-Study CellRef 1.0 Atlas,17,0.03921568627450981,tf_sapiens,False,14.357984544812336
+Ischemia Reperfusion Responses in Human Lung Transplants at the Single Cell Resolution,11,-0.36902145853834617,tf_sapiens,False,12.93974269023464
+SARS-CoV-2 receptor ACE2 and TMPRSS2 are primarily expressed in bronchial transient secretory cells,12,0.14789099119283972,tf_sapiens,True,9.449850999725943
+The integrated Human Lung Cell Atlas,80,-0.17564854215387937,tf_sapiens,True,14.970654308275252
+Human CellCards Multi-Study CellRef 1.0 Atlas,17,0.03921568627450981,scvi,False,14.355778093406766
+Ischemia Reperfusion Responses in Human Lung Transplants at the Single Cell Resolution,11,-0.054669845709384636,scvi,False,12.948590485252327
+SARS-CoV-2 receptor ACE2 and TMPRSS2 are primarily expressed in bronchial transient secretory cells,12,0.4436729735785192,scvi,True,9.425040221623794
+The integrated Human Lung Cell Atlas,80,0.09680316650390426,scvi,True,14.586439777577885
+Human CellCards Multi-Study CellRef 1.0 Atlas,17,0.37009803921568635,hvg,False,14.358436068385508
+Ischemia Reperfusion Responses in Human Lung Transplants at the Single Cell Resolution,11,0.06378148666094874,hvg,False,13.08865365712439
+SARS-CoV-2 receptor ACE2 and TMPRSS2 are primarily expressed in bronchial transient secretory cells,12,0.09859399412855982,hvg,True,9.541535357605287
+The integrated Human Lung Cell Atlas,80,0.3129535060572724,hvg,True,14.458909430192573

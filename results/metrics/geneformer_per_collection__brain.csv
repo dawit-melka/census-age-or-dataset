@@ -1,0 +1,25 @@
+collection,n,rho,feature,seen,mae
+A multi-region single nucleus transcriptomic atlas of Parkinson’s disease,23,-0.011388985937156239,geneformer,False,19.99840350676881
+"Brain matters: Unveiling the Distinct Contributions of Region, Age, and Sex to Glia diversity and CNS Function",15,0.18068007443687611,geneformer,True,15.791358238270886
+"Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls",12,-0.09824621881515054,geneformer,True,20.855503366794206
+Molecular Signatures of Resilience to Alzheimer’s Disease in Neocortical Layer 4 Neurons,15,0.11638358896094679,geneformer,False,8.412024013597355
+SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas,24,-0.42614480220168854,geneformer,True,15.880339058313197
+Single-cell analysis of prenatal and postnatal human cortical development,13,-0.17056412284302613,geneformer,True,35.015005207276964
+A multi-region single nucleus transcriptomic atlas of Parkinson’s disease,23,0.14756164388141563,tf_sapiens,False,13.265695661826197
+"Brain matters: Unveiling the Distinct Contributions of Region, Age, and Sex to Glia diversity and CNS Function",15,-0.04472279070219706,tf_sapiens,True,15.46955126845811
+"Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls",12,0.10877259940248811,tf_sapiens,True,11.571516131633473
+Molecular Signatures of Resilience to Alzheimer’s Disease in Neocortical Layer 4 Neurons,15,-0.07699222038954942,tf_sapiens,False,25.128407146693988
+SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas,24,0.3542492067382135,tf_sapiens,True,18.67509475617566
+Single-cell analysis of prenatal and postnatal human cortical development,13,0.5914723614717842,tf_sapiens,True,36.38506459822861
+A multi-region single nucleus transcriptomic atlas of Parkinson’s disease,23,-0.009408292730694287,scvi,False,21.53046462396129
+"Brain matters: Unveiling the Distinct Contributions of Region, Age, and Sex to Glia diversity and CNS Function",15,0.2915925953783248,scvi,True,15.802657317437596
+"Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls",12,-0.33684417879480183,scvi,True,14.22447759579388
+Molecular Signatures of Resilience to Alzheimer’s Disease in Neocortical Layer 4 Neurons,15,-0.08415428740253077,scvi,False,9.572419400633654
+SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas,24,0.1010895645304619,scvi,True,18.67697664120001
+Single-cell analysis of prenatal and postnatal human cortical development,13,-0.19257239675825533,scvi,True,37.333550860928156
+A multi-region single nucleus transcriptomic atlas of Parkinson’s disease,23,0.29413294115960026,hvg,False,9.333426871907998
+"Brain matters: Unveiling the Distinct Contributions of Region, Age, and Sex to Glia diversity and CNS Function",15,0.6440081861116377,hvg,True,13.342639453972875
+"Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls",12,-0.3193002111492393,hvg,True,10.327389475687601
+Molecular Signatures of Resilience to Alzheimer’s Disease in Neocortical Layer 4 Neurons,15,0.014324134025962682,hvg,False,11.472798434872773
+SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas,24,0.254466834852542,hvg,True,13.659903985907695
+Single-cell analysis of prenatal and postnatal human cortical development,13,0.3328751429678413,hvg,True,29.81849903153256

@@ -159,3 +159,123 @@ blood,tf_sapiens,50.0,Multi-omic profiling reveals age-related immune dynamics i
 blood,tf_sapiens,50.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,2,0.6701948236992992,0.6527608484260294,9.849579932570672,14.014792899408288
 blood,tf_sapiens,50.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,3,0.6120938605765784,0.6245178346587323,9.919074204168124,14.014792899408288
 blood,tf_sapiens,50.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,4,0.6606469130313797,0.6535704633602475,9.699019806286724,14.014792899408288
+blood,tf_exemplar,10.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,0,0.5494684402691841,0.5538226988790502,10.691866840166004,12.7334889814566
+blood,tf_exemplar,10.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,1,0.5374272308919487,0.5377561428916946,10.773327945240476,12.7334889814566
+blood,tf_exemplar,10.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,2,0.544480672754054,0.548287180331769,10.736642629364896,12.7334889814566
+blood,tf_exemplar,10.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,3,0.5515266909597815,0.5524950942041753,10.690127657039689,12.7334889814566
+blood,tf_exemplar,10.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,4,0.5459249160533036,0.5399785282243397,10.714150523738054,12.7334889814566
+blood,tf_exemplar,10.0,Asian Immune Diversity Atlas (AIDA),624,0,0.6177057923798541,0.5968046621275769,7.977451431357385,10.285122863247862
+blood,tf_exemplar,10.0,Asian Immune Diversity Atlas (AIDA),624,1,0.6191998299749014,0.5983200199238765,7.941876578429943,10.285122863247862
+blood,tf_exemplar,10.0,Asian Immune Diversity Atlas (AIDA),624,2,0.6229846017006747,0.6010331496523087,7.931955697881463,10.285122863247862
+blood,tf_exemplar,10.0,Asian Immune Diversity Atlas (AIDA),624,3,0.6149129697220225,0.5904639472152234,8.003136040358683,10.285122863247862
+blood,tf_exemplar,10.0,Asian Immune Diversity Atlas (AIDA),624,4,0.6211631505096494,0.5974422063296001,7.92893896049557,10.285122863247862
+blood,tf_exemplar,10.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,0,0.391921181223426,0.5297353488965735,9.148756989738496,11.663911845730029
+blood,tf_exemplar,10.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,1,0.3275402344105648,0.4626830517648348,9.531064089166971,11.663911845730029
+blood,tf_exemplar,10.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,2,0.3642391080940023,0.4779526484599201,9.584128191983508,11.663911845730029
+blood,tf_exemplar,10.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,3,0.3582444220113888,0.4665334594544972,9.573044297395295,11.663911845730029
+blood,tf_exemplar,10.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,4,0.367991979753159,0.465510029064925,9.550272454075436,11.663911845730029
+blood,tf_exemplar,10.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,0,0.5776700032805816,0.585416028962888,9.85614790506428,14.014792899408288
+blood,tf_exemplar,10.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,1,0.5161009649825179,0.5238445696754167,10.503782951776278,14.014792899408288
+blood,tf_exemplar,10.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,2,0.5863187833474862,0.623031203403189,9.817761442287,14.014792899408288
+blood,tf_exemplar,10.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,3,0.5383651512933615,0.5821253628935347,9.819259144659396,14.014792899408288
+blood,tf_exemplar,10.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,4,0.524150324648746,0.5946046431527747,10.1060200101106,14.014792899408288
+blood,tf_exemplar,20.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,0,0.5588396961256284,0.5690401342633236,10.565175951566324,12.7334889814566
+blood,tf_exemplar,20.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,1,0.5440763610616481,0.5546019637325124,10.676187632470029,12.7334889814566
+blood,tf_exemplar,20.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,2,0.5578215642471226,0.5669664854654723,10.565884288894903,12.7334889814566
+blood,tf_exemplar,20.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,3,0.5550957202768353,0.5674828605358035,10.605041752885615,12.7334889814566
+blood,tf_exemplar,20.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,4,0.5556171514454725,0.5590963154153749,10.6022187155097,12.7334889814566
+blood,tf_exemplar,20.0,Asian Immune Diversity Atlas (AIDA),624,0,0.647320690567209,0.6268586942076424,7.652202967632781,10.285122863247862
+blood,tf_exemplar,20.0,Asian Immune Diversity Atlas (AIDA),624,1,0.631266431528141,0.6168968038280309,7.724597219837726,10.285122863247862
+blood,tf_exemplar,20.0,Asian Immune Diversity Atlas (AIDA),624,2,0.6363699977487753,0.6137838502153841,7.754829728656525,10.285122863247862
+blood,tf_exemplar,20.0,Asian Immune Diversity Atlas (AIDA),624,3,0.6369847566705734,0.6120642019534734,7.702176783994032,10.285122863247862
+blood,tf_exemplar,20.0,Asian Immune Diversity Atlas (AIDA),624,4,0.6417021655551335,0.6194771180336378,7.62998131116746,10.285122863247862
+blood,tf_exemplar,20.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,0,0.3600775078383036,0.4577991714192069,9.835244192404994,11.663911845730029
+blood,tf_exemplar,20.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,1,0.3598112149647991,0.4709970972673286,9.669385428880164,11.663911845730029
+blood,tf_exemplar,20.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,2,0.3702090227465223,0.4940520313319652,9.673412958048749,11.663911845730029
+blood,tf_exemplar,20.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,3,0.3392942779899041,0.5017967984852649,9.436402036512446,11.663911845730029
+blood,tf_exemplar,20.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,4,0.3833750378411878,0.4961509813030352,9.700988514210897,11.663911845730029
+blood,tf_exemplar,20.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,0,0.6206998249005775,0.5871482218292514,9.95842442765447,14.014792899408288
+blood,tf_exemplar,20.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,1,0.5548063965690615,0.5788010856038466,9.9506999725123,14.014792899408288
+blood,tf_exemplar,20.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,2,0.7362166992595317,0.702096401498979,8.95877213737201,14.014792899408288
+blood,tf_exemplar,20.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,3,0.6176599071542893,0.5890060335465583,10.275057075163366,14.014792899408288
+blood,tf_exemplar,20.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,4,0.7249989746182989,0.6905107457283304,9.35064615690634,14.014792899408288
+blood,tf_exemplar,50.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,0,0.6271508910453051,0.6518432265783697,9.753018405406465,12.7334889814566
+blood,tf_exemplar,50.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,1,0.6008320925792854,0.6299045807700481,10.074511307738671,12.7334889814566
+blood,tf_exemplar,50.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,2,0.5997107331450051,0.6296498980845647,9.984315128543852,12.7334889814566
+blood,tf_exemplar,50.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,3,0.6151716724265028,0.6490586525644293,9.876194468641328,12.7334889814566
+blood,tf_exemplar,50.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,4,0.6132262871342645,0.6352046446750355,9.920379743019026,12.7334889814566
+blood,tf_exemplar,50.0,Asian Immune Diversity Atlas (AIDA),624,0,0.7375157006554057,0.7138913803693676,6.860096611002689,10.285122863247862
+blood,tf_exemplar,50.0,Asian Immune Diversity Atlas (AIDA),624,1,0.7413669728640805,0.7248521800273049,6.705171484416888,10.285122863247862
+blood,tf_exemplar,50.0,Asian Immune Diversity Atlas (AIDA),624,2,0.7342739997379907,0.7112599046702903,6.827631207003591,10.285122863247862
+blood,tf_exemplar,50.0,Asian Immune Diversity Atlas (AIDA),624,3,0.7314321910260755,0.716070740262559,6.797745630137056,10.285122863247862
+blood,tf_exemplar,50.0,Asian Immune Diversity Atlas (AIDA),624,4,0.7236324896996433,0.7059172993073191,6.952827969775473,10.285122863247862
+blood,tf_exemplar,50.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,0,0.4570143066514738,0.5255180232636223,9.675037512960378,11.663911845730029
+blood,tf_exemplar,50.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,1,0.4099052394712665,0.4827706830898007,9.828970907343242,11.663911845730029
+blood,tf_exemplar,50.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,2,0.5335827970703096,0.5932422586423743,9.025717314521302,11.663911845730029
+blood,tf_exemplar,50.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,3,0.4234180545872403,0.5226078334195526,9.87344823692107,11.663911845730029
+blood,tf_exemplar,50.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,4,0.480621479530526,0.5608275264641936,9.213583109613277,11.663911845730029
+blood,tf_exemplar,50.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,0,0.5951816421289182,0.5794576694275525,10.42091040961574,14.014792899408288
+blood,tf_exemplar,50.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,1,0.5736025077045621,0.5796555628315756,10.56463654002461,14.014792899408288
+blood,tf_exemplar,50.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,2,0.6505423977056892,0.6180628245438406,10.199591973926792,14.014792899408288
+blood,tf_exemplar,50.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,3,0.6039588694245394,0.602807673157547,10.401956356011564,14.014792899408288
+blood,tf_exemplar,50.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,4,0.6483159790746047,0.6431513389550082,10.02018739623037,14.014792899408288
+blood,hvg,10.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,0,0.5742907458057599,0.5838462062354888,10.393708946758025,12.733488981456599
+blood,hvg,10.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,1,0.5661263699050705,0.5782458667274754,10.466625414448657,12.733488981456599
+blood,hvg,10.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,2,0.5653731786396653,0.5755851179212061,10.508675898028136,12.733488981456599
+blood,hvg,10.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,3,0.5610830540741728,0.5686164641304396,10.517061225608712,12.733488981456599
+blood,hvg,10.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,4,0.5621398987068514,0.5698734669799832,10.495735275093883,12.733488981456599
+blood,hvg,10.0,Asian Immune Diversity Atlas (AIDA),624,0,0.6105454047597683,0.5956030437774056,8.00464553434427,10.285122863247862
+blood,hvg,10.0,Asian Immune Diversity Atlas (AIDA),624,1,0.6117677834356234,0.5953924558750796,7.990962374244694,10.285122863247862
+blood,hvg,10.0,Asian Immune Diversity Atlas (AIDA),624,2,0.6167828387980724,0.6016348246616857,7.967687658040138,10.285122863247862
+blood,hvg,10.0,Asian Immune Diversity Atlas (AIDA),624,3,0.5995818169739965,0.5848225604183992,8.079574375260677,10.285122863247862
+blood,hvg,10.0,Asian Immune Diversity Atlas (AIDA),624,4,0.611844338040568,0.5958197698663805,7.9852818945159605,10.285122863247862
+blood,hvg,10.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,0,0.4482204489683012,0.48541157734428786,9.167083142162568,11.663911845730027
+blood,hvg,10.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,1,0.3767301017186214,0.43473614099019137,9.527980606661561,11.663911845730027
+blood,hvg,10.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,2,0.42263156168177335,0.4641800125564422,9.329124616240964,11.663911845730027
+blood,hvg,10.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,3,0.38715887378796143,0.4573488754887371,9.393810984695524,11.663911845730027
+blood,hvg,10.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,4,0.3556310361365305,0.4321887170455816,9.522272838524218,11.663911845730027
+blood,hvg,10.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,0,0.23373114052095278,0.35504467077006374,12.343766656961332,14.014792899408288
+blood,hvg,10.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,1,0.3553278503724835,0.4118469306975146,12.281407260561023,14.014792899408288
+blood,hvg,10.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,2,0.4342800802901675,0.4515649398706807,11.879008355286329,14.014792899408288
+blood,hvg,10.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,3,0.42173506761886514,0.4509407354047094,11.99704931842322,14.014792899408288
+blood,hvg,10.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,4,0.29765504467881737,0.40506435605523855,12.128284493192261,14.014792899408288
+blood,hvg,20.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,0,0.6243213547338006,0.6390057117870371,9.917799360310417,12.733488981456599
+blood,hvg,20.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,1,0.6139248402887276,0.6293479068744916,9.968152234809297,12.733488981456599
+blood,hvg,20.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,2,0.6218010750362968,0.6355296817902002,9.951404268690593,12.733488981456599
+blood,hvg,20.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,3,0.6196641142220326,0.6313187725815738,9.972870849242677,12.733488981456599
+blood,hvg,20.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,4,0.6124289606178539,0.6250644843392011,9.997751933860423,12.733488981456599
+blood,hvg,20.0,Asian Immune Diversity Atlas (AIDA),624,0,0.6672807907476147,0.6456416024607761,7.5381239195942245,10.285122863247862
+blood,hvg,20.0,Asian Immune Diversity Atlas (AIDA),624,1,0.6627614011316046,0.6450365480141489,7.592884523556363,10.285122863247862
+blood,hvg,20.0,Asian Immune Diversity Atlas (AIDA),624,2,0.6647413467870781,0.6484675222801346,7.498709428810772,10.285122863247862
+blood,hvg,20.0,Asian Immune Diversity Atlas (AIDA),624,3,0.6545579539312728,0.6378444389282418,7.611070880499556,10.285122863247862
+blood,hvg,20.0,Asian Immune Diversity Atlas (AIDA),624,4,0.6593328961088036,0.6414146647977587,7.586997878398302,10.285122863247862
+blood,hvg,20.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,0,0.435748033916252,0.4727805298445862,9.415312209232699,11.663911845730027
+blood,hvg,20.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,1,0.35789762199008057,0.4170763888271446,9.812282830331473,11.663911845730027
+blood,hvg,20.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,2,0.4296418763982181,0.4752717678582891,9.4909598795156,11.663911845730027
+blood,hvg,20.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,3,0.379467344743947,0.435775731376296,9.584445763269605,11.663911845730027
+blood,hvg,20.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,4,0.3482739213987775,0.4145099811863587,9.805002145348059,11.663911845730027
+blood,hvg,20.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,0,0.3089155850629555,0.4255203026595695,11.80979290090908,14.014792899408288
+blood,hvg,20.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,1,0.4377481554655105,0.4918231361061848,11.70443019655666,14.014792899408288
+blood,hvg,20.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,2,0.49088249241119697,0.5300705580595817,11.418041417028345,14.014792899408288
+blood,hvg,20.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,3,0.5266336377372631,0.5465519130461385,11.339074473330514,14.014792899408288
+blood,hvg,20.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,4,0.4028105092546481,0.4960780978896854,11.347000321128455,14.014792899408288
+blood,hvg,50.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,0,0.6306490664037461,0.6472401236571312,9.761739841712668,12.733488981456599
+blood,hvg,50.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,1,0.6219856723213274,0.6429317400208412,9.811572902666303,12.733488981456599
+blood,hvg,50.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,2,0.6378317250743022,0.6532406048924553,9.719020578086045,12.733488981456599
+blood,hvg,50.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,3,0.6227791385364215,0.6380010573969579,9.88380838081178,12.733488981456599
+blood,hvg,50.0,Single-cell eQTL mapping identifies cell type specific genetic control of autoimmune disease,976,4,0.6276603217120237,0.6432026554574001,9.80234673546161,12.733488981456599
+blood,hvg,50.0,Asian Immune Diversity Atlas (AIDA),624,0,0.757926037760536,0.7391304442488704,6.694556447656126,10.285122863247862
+blood,hvg,50.0,Asian Immune Diversity Atlas (AIDA),624,1,0.7517524362808561,0.7333194104001963,6.727530549483482,10.285122863247862
+blood,hvg,50.0,Asian Immune Diversity Atlas (AIDA),624,2,0.7523801395759975,0.7365486549018515,6.791019903709973,10.285122863247862
+blood,hvg,50.0,Asian Immune Diversity Atlas (AIDA),624,3,0.7478450141473543,0.7361249805410425,6.652822089595224,10.285122863247862
+blood,hvg,50.0,Asian Immune Diversity Atlas (AIDA),624,4,0.7585086580759987,0.7424813579729828,6.616600610252074,10.285122863247862
+blood,hvg,50.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,0,0.41402968258182493,0.4467895247893505,9.593382469718188,11.663911845730027
+blood,hvg,50.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,1,0.34480592118569536,0.3997189687559448,9.843114145327617,11.663911845730027
+blood,hvg,50.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,2,0.4247371332397161,0.4640350073863755,9.530531340443071,11.663911845730027
+blood,hvg,50.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,3,0.38232844491973983,0.421626881143517,9.68753917067674,11.663911845730027
+blood,hvg,50.0,Single-cell RNA-seq reveals the cell-type-specific molecular and genetic associations to lupus,99,4,0.3220595555023903,0.3879417467924505,9.942864293304059,11.663911845730027
+blood,hvg,50.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,0,0.4123584199225676,0.5018638074718098,11.381582166506615,14.014792899408288
+blood,hvg,50.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,1,0.508436947002439,0.5322448080236601,11.3749891078702,14.014792899408288
+blood,hvg,50.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,2,0.6034022647667682,0.5991397984665732,11.003838933773165,14.014792899408288
+blood,hvg,50.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,3,0.5759145578214575,0.598100143456407,10.981147176524784,14.014792899408288
+blood,hvg,50.0,Multi-omic profiling reveals age-related immune dynamics in healthy adults,52,4,0.4749122203074571,0.5200521769695219,11.301421646459513,14.014792899408288

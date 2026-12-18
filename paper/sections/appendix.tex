@@ -1,0 +1,35 @@
+\section{Leakage and metric tests}
+\label{app:tests}
+The evaluation code (\texttt{scripts/evalkit.py}) is covered by unit tests (\texttt{tests/test\_evalkit.py}) that run on synthetic data with known structure:
+(i) the donor 5-fold (R1) and leave-one-collection-out (R2) splits yield disjoint training and test donors and assigns every donor to exactly one test fold, and LOCO folds never share a collection;
+(ii) fitted preprocessing is a function of training rows only: replacing all test-row features by extreme values (or, for count data, by counts drawn with a 100-fold higher mean) leaves predictions for training donors unchanged, both for the PCA and for the HVG-selection pipelines;
+(iii) imputation uses training-fold means;
+(iv) under LOCO the dataset prior reduces to the global training mean;
+(v) when features encode only collection identity, pooled correlation is inflated (in the simulation $r > 0.4$) while the within-collection meta-analytic correlation is near zero ($|\rho| < 0.15$) under both donor and LOCO splits;
+(vi) when features contain a true age signal, the within-collection correlation recovers it under LOCO;
+(vii) the DerSimonian--Laird implementation returns the common value with $\tau^2=0$ for homogeneous inputs and detects heterogeneity ($\tau^2>0$, $I^2>0.5$) for heterogeneous inputs; and
+(viii) the closed-form ridge path matches \texttt{scikit-learn}. All tests pass.
+
+\section{Deviations from the pre-registered plan}
+\label{app:deviations}
+\begin{enumerate}
+  \item \textbf{Pooling of the primary endpoint.} The plan specified a headline estimate pooled over held-out collections with $\ge$40 donors, with collections of 10--39 donors pooled separately. Only one brain collection (PsychAD) and one lung collection (HLCA) have $\ge$40 donors, so the pre-registered headline is a single-collection estimate in these tissues. We therefore report the random-effects pool over all collections with $\ge$10 donors as the primary estimate, and used it for the permutation tests, the paired comparisons and the FDR family. The pre-registered $\ge$40-donor and 10--39-donor pools, with their permutation $p$-values, are given in \cref{tab:meta}. The choice matters mainly in blood: under the $\ge$40-donor pool (four collections), composition ($\rho=\BloodCompBigRho$) and QC-only ($\rho=\BloodQCBigRho$) models reach nominal permutation significance (both $p=\BloodCompBigP$), although their 10--39-donor pools are negative. In the exploratory lung cohort, where the $\ge$40-donor pool is the HLCA alone, random projection is nominally significant only under that pool ($p=\LungRPBigP$) and scVI only under the $\ge$10-donor pool ($p=\LungScviPermP$).
+  \item \textbf{Brain collections.} The plan listed 11 qualifying brain collections; after the pre-specified cortex criterion ($\ge$50\% cortical cells) the primary brain cohort comprises \NdonorsBrain{} donors from \NcollBrain{} collections. The donor count matches the plan.
+  \item \textbf{Fit-free audit values.} The collection $\eta^2$ values in the plan were computed on all qualifying collections before the primary exclusions; values on the primary cohort are reported in the main text (blood \EtaBlood, brain \EtaBrain, lung \EtaLung).
+  \item \textbf{Cell-level regimes.} To bound memory, the cell-level regimes (R0, R0g) use up to 30 sampled cells per donor for embeddings and 10 for expression, rather than all sampled cells.
+  \item \textbf{Learning curves.} To bound compute, the ridge penalty in the learning-curve analysis was fixed at the value selected in the corresponding full LOCO fold instead of being re-tuned for every subsample; all preprocessing was refitted on each subsample. A sensitivity analysis with the penalty re-tuned within every subsample ($n\le400$, 10 repetitions) is reported in \cref{sec:results}.
+  \item \textbf{Permutation test.} Because all preprocessing is label-free, transformed fold matrices were computed once and reused across permutations. For the preprocessing this is identical to refitting. The ridge penalty was fixed at the value selected in the observed run rather than re-tuned for each permutation.
+  \item \textbf{Geneformer coverage.} Census Geneformer embeddings exist only for datasets present in release \texttt{2025-01-30}; most AIDA cells and all PsychAD cells lack them. The Geneformer audit therefore uses much smaller donor subsets than planned (\cref{sec:geneformer}).
+  \item \textbf{Cells per donor (A3).} Features were extracted once, from at most 300 sampled cells per donor, so the planned comparison of 50, 100 and 300 cells per donor could not be run without re-extraction. We report only the comparison of sampled cells with all of a donor's cells for pseudobulk.
+  \item \textbf{No de-duplication (Rb6).} Cross-collection duplicate donors (\NdupBrain{} in brain, none in blood or lung) were removed before cell sampling, so no features exist for them and Rb6 was not run. In blood and lung it would be identical to the primary analysis.
+  \item \textbf{Geneformer seen/unseen rule.} The plan defined a collection as seen if its dataset was present in Census \texttt{2024-07-01}. Because most collections contain several datasets, we classified a collection as seen if at least half of its datasets were present, using release \texttt{2024-05-20}, whose dataset list is identical to that of \texttt{2024-07-01}. Only the four feature sets that the audit compares (Geneformer, scVI, TF-Sapiens and HVG pseudobulk) were re-evaluated on the Geneformer subset, and no formal seen-versus-unseen test statistic was computed (\cref{sec:geneformer}).
+  \item \textbf{Rb3.} The plan excluded PsychAD donors aged 89 and over. The analysis excluded all brain donors aged 89 and over, in every collection (15 donors, 10 of them from PsychAD).
+  \item \textbf{A4.} Composition was concatenated with the embeddings and with the technical features, but not with HVG pseudobulk or the random projection.
+  \item \textbf{Within-collection probe in lung.} The lung HLCA collection ($\ge$40 donors) was probed after the initial analysis; its results are reported with the other probes (\cref{fig:within}).
+  \item \textbf{Post hoc analyses.} The following were added after an internal review of the first draft and are exploratory: heterogeneity statistics, Hartung--Knapp--Sidik--Jonkman and prediction intervals (\cref{tab:meta}); paired comparisons in the robustness settings; the null recalibration baseline for transfer; the within-(collection$\times$dataset) and QC-adjusted partial correlations; and the learning curves with re-tuned penalties.
+  \item \textbf{Robustness scope.} Ablations and robustness analyses were run under LOCO only, with 200 instead of 1{,}000 bootstrap resamples for MAE intervals.
+\end{enumerate}
+
+\section{Source publications}
+\label{app:sources}
+\input{generated/table_sources.tex}
