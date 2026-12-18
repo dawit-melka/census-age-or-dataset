@@ -1,5 +1,7 @@
 # Age or dataset?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25370694.svg)](https://doi.org/10.5281/zenodo.25370694)
+
 **Collection-held-out evaluation of donor-age signal in single-cell atlas embeddings**
 
 Single-cell aging clocks and age probes of foundation-model embeddings are usually scored with cell-level or donor-level splits. In aggregated atlases such as the CZ CELLxGENE Census, donor age is strongly confounded with the study a donor comes from. This repository asks how much apparent donor-age signal survives when **entire collections are held out**, in human blood, brain and lung.
@@ -55,6 +57,10 @@ python -m pytest -q tests
 - In the pre-registered linear analysis, no hosted embedding beats HVG pseudobulk. TranscriptFormer embeddings are more robust when training data are small or heterogeneous.
 - scVI's age signal sits in its cell-type-specific means. The donor-mean embedding carries none in blood.
 - Composition clocks work within a cohort but transfer nothing across collections. Cross-cohort transfer needs recalibration.
+
+## Citation and licence
+
+The code and results of the version submitted to bioRxiv are archived on Zenodo: https://doi.org/10.5281/zenodo.25370694 (version `v1.0-preprint`). The code is released under the MIT licence (see `LICENSE`).
 
 ## Status
 

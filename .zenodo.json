@@ -3,7 +3,18 @@
   "upload_type": "software",
   "description": "Code, pre-registered analysis plan, sampled cell identifiers, fold assignments, out-of-fold predictions and result tables for the study 'Age or dataset? Collection-held-out evaluation of donor-age signal in single-cell atlas embeddings'. The analysis uses public data from the CZ CELLxGENE Census (release 2025-11-08).",
   "creators": [
-    { "name": "Melka, Dawit", "affiliation": "Rejuve.bio" }
+    {
+      "name": "Melka, Dawit",
+      "affiliation": "Rejuve.bio"
+    }
   ],
-  "keywords": ["aging clock", "single-cell foundation models", "CELLxGENE Census", "batch effects", "benchmark", "data leakage"]
+  "keywords": [
+    "aging clock",
+    "single-cell foundation models",
+    "CELLxGENE Census",
+    "batch effects",
+    "benchmark",
+    "data leakage"
+  ],
+  "license": "MIT"
 }
