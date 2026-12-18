@@ -1,6 +1,6 @@
 # Age or dataset?
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25370694.svg)](https://doi.org/10.5281/zenodo.25370694)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25371668.svg)](https://doi.org/10.5281/zenodo.25371668)
 
 **Collection-held-out evaluation of donor-age signal in single-cell atlas embeddings**
 
@@ -62,7 +62,7 @@ The sampled cell identifiers and fold assignments are in [`results/release/`](re
 
 ## Citation and licence
 
-The code and results of the version submitted to bioRxiv are archived on Zenodo: https://doi.org/10.5281/zenodo.25370694 (version `v1.0-preprint`). The code is released under the MIT licence (see `LICENSE`).
+The code and results of the version submitted to bioRxiv are archived on Zenodo: https://doi.org/10.5281/zenodo.25371668 (version `v1.1-preprint`). The code is released under the MIT licence (see `LICENSE`).
 
 ## Status
 

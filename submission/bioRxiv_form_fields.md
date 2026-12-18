@@ -22,7 +22,7 @@ Donor-age prediction from aggregated single-cell atlases is increasingly used to
 ## Statements (as printed in the PDF)
 - **Competing interests:** The author declares no competing interests.
 - **Funding:** This work received no specific funding.
-- **Data availability:** All data are publicly available from the CZ CELLxGENE Census (release 2025-11-08). Code, the pre-registered analysis plan, sampled cell identifiers, fold assignments, out-of-fold predictions and result tables are available at https://github.com/dawit-melka/census-age-or-dataset and archived on Zenodo (https://doi.org/10.5281/zenodo.25370694).
+- **Data availability:** All data are publicly available from the CZ CELLxGENE Census (release 2025-11-08). Code, the pre-registered analysis plan, sampled cell identifiers, fold assignments, out-of-fold predictions and result tables are available at https://github.com/dawit-melka/census-age-or-dataset and archived on Zenodo (https://doi.org/10.5281/zenodo.25371668).
 - **Licence:** CC BY 4.0 (recommended).
 - **Human subjects:** the study uses only public, de-identified data, so no ethics approval is needed.
 - **Corresponding-author e-mail:** enter dawit@rejuve.bio on the author step so that it matches the PDF; bioRxiv pre-fills it from your account e-mail.
