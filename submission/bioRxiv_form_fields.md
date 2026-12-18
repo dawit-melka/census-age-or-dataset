@@ -22,6 +22,6 @@ Donor-age prediction from aggregated single-cell atlases is increasingly used to
 ## Statements (confirm each before submitting)
 - **Competing interests:** you are affiliated with Rejuve.bio. If Rejuve.bio has no commercial interest in the results, write: "The author is affiliated with Rejuve.bio. The author declares no competing interests." Otherwise, describe the interest.
 - **Funding:** "This work received no specific funding." (Change this if Rejuve.bio supported it.)
-- **Data availability:** "All data are publicly available from the CZ CELLxGENE Census (release 2025-11-08). Code, sampled cell identifiers, fold assignments and out-of-fold predictions are available at https://github.com/dawit-melka/census-age-or-dataset."
+- **Data availability:** "All data are publicly available from the CZ CELLxGENE Census (release 2025-11-08). Code, sampled cell identifiers, fold assignments and out-of-fold predictions are available at https://github.com/dawit-melka/census-age-or-dataset (archived version: https://doi.org/10.5281/zenodo.25370694)."
 - **Licence:** CC BY 4.0 (recommended).
 - **Human subjects:** the study uses only public, de-identified data, so no ethics approval is needed.
