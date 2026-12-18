@@ -1,30 +1,28 @@
 # bioRxiv submission checklist
 
-## Files
-- [ ] `paper/main.pdf`: compiled manuscript, figures embedded. bioRxiv accepts a single PDF.
-- [ ] Optional supplementary file: a zip of `results/metrics/*.csv`. This is not required, because everything is in the repository.
+## Done
+- [x] Author name, affiliation and e-mail set: Dawit Melka, Rejuve.bio, dawit@rejuve.bio.
+- [x] Repository public; MIT licence added.
+- [x] Zenodo archiving switched on.
+- [x] AI-use, funding and competing-interest statements in the PDF.
+- [x] Sampled cell identifiers and fold assignments released (`results/release/`).
+- [x] Three internal review rounds; all confirmed findings fixed.
 
-## Metadata to enter on the submission form
+## Before submitting
+- [ ] Create a new GitHub release from the latest `main` (e.g. `v1.1-preprint`). Zenodo archives it as a new version with the final PDF, licence and released files.
+- [ ] Put the Zenodo **concept DOI** ("Cite all versions") in the paper and form fields. It always resolves to the newest version, so it never goes stale.
+- [ ] Download the final `paper/main.pdf` from `main`.
+
+## Submission form
+All values are in `submission/bioRxiv_form_fields.md`.
+
 | Field | Value |
 |---|---|
-| Title | Age or dataset? Collection-held-out evaluation of donor-age signal in single-cell atlas embeddings |
 | Article type | New Results |
-| Subject area | Bioinformatics (alternative: Genomics) |
-| Authors | Dawit Melka, Rejuve.bio (dawit@rejuve.bio) |
-| Corresponding author | Same as above |
-| Abstract | Copy from `paper/sections/abstract.tex`, with the macros resolved. Use the PDF text. |
-| Licence | CC BY 4.0 is recommended. It allows reuse and is accepted by most journals. |
-| Competing interests | None declared (confirm) |
-| Funding | None (confirm) |
-| Data/code availability | https://github.com/dawit-melka/census-age-or-dataset. Make the repository **public** before posting, and tag the submitted version (e.g. `v1.0-preprint`). |
-| Pre-registration | `ANALYSIS_PLAN.md`, tag `prereg-v1`. This only becomes verifiable once the repository is public. |
-
-## Before posting
-- [x] Author name, affiliation and e-mail confirmed and set in `scripts/13_stats.py`.
-- [ ] Repository made public and the submission tag created.
-- [ ] Open items in `research/REFERENCES_TODO.md` checked: the Kendiukhov journal version and the TranscriptFormer volume.
-- [ ] The AI-use disclosure in the acknowledgements is acceptable to you. bioRxiv requires that AI tools not be listed as authors.
-- [ ] Read the full PDF once.
+| Subject area | Bioinformatics |
+| Licence | CC BY 4.0 |
+| Corresponding author e-mail | dawit@rejuve.bio, to match the PDF (bioRxiv pre-fills your account e-mail) |
 
 ## After posting
-- Cross-post to arXiv (q-bio.GN or q-bio.QM) once you have an endorser, or link the bioRxiv DOI in the application.
+- Send the bioRxiv DOI; it goes into the README and `CITATION.cff`.
+- Optional: on the Zenodo record, add the bioRxiv DOI as a related identifier ("is supplement to").
