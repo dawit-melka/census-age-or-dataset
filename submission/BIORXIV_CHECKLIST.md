@@ -10,7 +10,7 @@
 | Title | Age or dataset? Collection-held-out evaluation of donor-age signal in single-cell atlas embeddings |
 | Article type | New Results |
 | Subject area | Bioinformatics (alternative: Genomics) |
-| Authors | **To confirm:** name, affiliation and e-mail as they should appear (currently the macros `\AuthorName`, `\AuthorAffiliation`, `\AuthorEmail` in `scripts/13_stats.py`) |
+| Authors | Dawit Melka, Rejuve.bio (dawit@rejuve.bio) |
 | Corresponding author | Same as above |
 | Abstract | Copy from `paper/sections/abstract.tex`, with the macros resolved. Use the PDF text. |
 | Licence | CC BY 4.0 is recommended. It allows reuse and is accepted by most journals. |
@@ -20,7 +20,7 @@
 | Pre-registration | `ANALYSIS_PLAN.md`, tag `prereg-v1`. This only becomes verifiable once the repository is public. |
 
 ## Before posting
-- [ ] Author name, affiliation and e-mail confirmed and set in `scripts/13_stats.py`. Then re-run `python scripts/13_stats.py` and `latexmk -pdf main.tex`.
+- [x] Author name, affiliation and e-mail confirmed and set in `scripts/13_stats.py`.
 - [ ] Repository made public and the submission tag created.
 - [ ] Open items in `research/REFERENCES_TODO.md` checked: the Kendiukhov journal version and the TranscriptFormer volume.
 - [ ] The AI-use disclosure in the acknowledgements is acceptable to you. bioRxiv requires that AI tools not be listed as authors.
