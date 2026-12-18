@@ -11,8 +11,10 @@
 \usepackage{siunitx}
 \usepackage{xcolor}
 \usepackage[numbers,sort&compress]{natbib}
+\usepackage{xurl}
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 \usepackage[capitalise,noabbrev]{cleveref}
+\providecommand{\doi}[1]{}\renewcommand{\doi}[1]{doi:\href{https://doi.org/#1}{\nolinkurl{#1}}}
 \hypersetup{pdftitle={Age or dataset? Collection-held-out evaluation of donor-age signal in single-cell atlas embeddings},pdfauthor={Dawit Melka},pdfkeywords={aging clock, single-cell foundation models, CELLxGENE Census, batch effects, evaluation, data leakage}}
 \usepackage{caption}
 \captionsetup{font=small,labelfont=bf}
@@ -20,6 +22,7 @@
 
 \input{generated/macros.tex}
 \input{generated/macros_supp.tex}
+\newcommand{\ZenodoDOI}{10.5281/zenodo.25370694}
 
 \title{Age or dataset? Collection-held-out evaluation of donor-age signal in single-cell atlas embeddings}
 \author{\AuthorName\\\small \AuthorAffiliation\\\small \texttt{\AuthorEmail}}
@@ -36,6 +39,12 @@
 
 \section*{Acknowledgements}
 \input{sections/acknowledgements.tex}
+
+\section*{Funding}
+This work received no specific funding.
+
+\section*{Competing interests}
+The author declares no competing interests.
 
 \bibliographystyle{unsrtnat}
 \bibliography{references}

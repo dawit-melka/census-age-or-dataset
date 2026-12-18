@@ -5,6 +5,12 @@ sys.path.insert(0, "/home/user/aging-research/scripts")
 import evalkit as ek
 from scipy import stats
 R = ek.ROOT; GEN = f"{R}/paper/generated"; os.makedirs(GEN, exist_ok=True)
+import re as _re
+def texnum(s):
+    """Typeset negatives with a true minus sign and print values that round to zero without a sign."""
+    s = _re.sub(r"(?<![\w$\-.])-(0\.0+)(?![\d])", r"\1", s)
+    return _re.sub(r"(?<![\w$\-{])-(\d)", r"\\ensuremath{-}\1", s)
+
 TISSUES = ["blood", "brain", "lung"]
 FEATS = ["scvi", "tf_sapiens", "tf_exemplar", "hvg", "randproj", "composition", "qc"]
 FN = {"scvi": "scVI", "tf_sapiens": "TF-Sapiens", "tf_exemplar": "TF-Exemplar", "geneformer": "Geneformer", "hvg": "HVG pseudobulk",
@@ -142,7 +148,7 @@ with open(f"{GEN}/macros.tex", "w") as fh:
     fh.write("\\providecommand{\\AuthorName}{Dawit Melka}\n\\providecommand{\\AuthorAffiliation}{Rejuve.bio}\n\\providecommand{\\AuthorEmail}{dawit@rejuve.bio}\n")
     fh.write("\\providecommand{\\RepoURL}{https://github.com/dawit-melka/census-age-or-dataset}\n")
     for k, v in sorted(mac.items()):
-        fh.write(f"\\newcommand{{\\{k}}}{{{v}}}\n")
+        fh.write(f"\\newcommand{{\\{k}}}{{{texnum(v)}}}\n")
 print(f"{len(mac)} macros written")
 
 # ---------------- tables
@@ -165,7 +171,7 @@ def tab_cohort():
         d = ek.load_donors(t); sa = pd.read_parquet(f"{R}/data/sample_{t}.parquet", columns=["donor_unit"]); ns = sa.donor_unit.isin(d.donor_unit).sum()
         for c, g in sorted(d.groupby("collection_name"), key=lambda x: -len(x[1])):
             rows.append((t.capitalize(), ek.short_name(c, 34) + ("$^\\dagger$" if "Tissue immune" in ek.short_name(c, 34) else ""), len(g), f"{g.age.mean():.1f}", f"{g.age.std():.1f}", f"{int(g.age.min())}--{int(g.age.max())}", assay_label(g.assay)))
-    L = ["\\begin{table}[t]\\centering\\scriptsize", "\\caption{Primary cohort: collections, donors and age distribution (Census 2025-11-08). Brain is restricted to donors with $\\ge$50\\% cortical cells. $^\\dagger$The same 12 donors contribute to blood and lung. n.s.: chemistry version not specified. Source publications are listed in \\cref{tab:sources}.}\\label{tab:cohort}",
+    L = ["\\begin{table}[tbp]\\centering\\scriptsize", "\\caption{Primary cohort: collections, donors and age distribution (Census 2025-11-08). Brain is restricted to donors with $\\ge$50\\% cortical cells. $^\\dagger$The same 12 donors contribute to blood and lung. n.s.: chemistry version not specified. Source publications are listed in \\cref{tab:sources}.}\\label{tab:cohort}",
          "\\setlength{\\tabcolsep}{4pt}\\begin{tabular}{llrrrl>{\\raggedright\\arraybackslash}p{3.6cm}}\\toprule Tissue & Collection & Donors & Mean age & SD & Range & Assay(s)\\\\\\midrule"]
     last = None
     for r in rows:
@@ -174,7 +180,7 @@ def tab_cohort():
     L += ["\\bottomrule\\end{tabular}\\end{table}"]; open(f"{GEN}/table_cohort.tex", "w").write("\n".join(L))
 
 def tab_main():
-    L = ["\\begin{table}[t]\\centering\\scriptsize", "\\caption{Donor-level results under donor 5-fold (R1) and leave-one-collection-out (R2) evaluation. Skill is relative to the dataset prior B0 (negative = worse than predicting each collection's mean training age; under R2, the training mean). WC $\\rho$: within-held-out-collection Spearman correlation, random-effects pooled over collections with $\\ge$10 donors [95\\% CI]. Values in parentheses: BH-adjusted $q$ of the one-sided within-collection permutation test (200 permutations; minimum attainable $p=0.005$). MAE in years.}\\label{tab:main}",
+    L = ["\\begin{table}[tbp]\\centering\\scriptsize", "\\caption{Donor-level results under donor 5-fold (R1) and leave-one-collection-out (R2) evaluation. Skill is relative to the dataset prior B0 (negative = worse than predicting each collection's mean training age; under R2, the training mean). WC $\\rho$: within-held-out-collection Spearman correlation, random-effects pooled over collections with $\\ge$10 donors [95\\% CI]. Values in parentheses: BH-adjusted $q$ of the one-sided within-collection permutation test (200 permutations; minimum attainable $p=0.005$). MAE in years. In brain under R1, the composition and QC-only models both selected the largest penalty ($10^5$) in every fold, so their predictions are close to fold means and agree to the displayed precision.}\\label{tab:main}",
          "\\begin{tabular}{llrrrrrrl}\\toprule", "& & \\multicolumn{3}{c}{R1: donor 5-fold} & \\multicolumn{4}{c}{R2: leave-one-collection-out}\\\\\\cmidrule(lr){3-5}\\cmidrule(lr){6-9}",
          "Tissue & Features & MAE & $r$ & $R^2$ & MAE & $r$ & Skill & WC $\\rho$ [95\\% CI] ($q$)\\\\\\midrule"]
     for t in TISSUES:
@@ -188,7 +194,7 @@ def tab_main():
             L.append(f"{t.capitalize() if first else ''} & {FN[f]} & {a.mae:.1f} & {a.r:.2f} & {a.r2:.2f} & {b.mae:.1f} & {b.r:.2f} & {b.skill_vs_b0:.2f} & {b.wc_rho_all:.2f} [{b.wc_lo_all:.2f}, {b.wc_hi_all:.2f}]{qs}\\\\"); first = False
         L.append(f" & \\textit{{Dataset prior B0}} & & & {b0:.2f} & & & 0 & --\\\\")
         if t != TISSUES[-1]: L.append("\\midrule")
-    L += ["\\bottomrule\\end{tabular}\\end{table}"]; open(f"{GEN}/table_main.tex", "w").write("\n".join(L))
+    L += ["\\bottomrule\\end{tabular}\\end{table}"]; open(f"{GEN}/table_main.tex", "w").write(texnum("\n".join(L)))
 
 def tab_sources():
     m = pd.read_csv(f"{R}/results/collection_dois.csv").set_index("collection_name").collection_doi

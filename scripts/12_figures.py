@@ -59,7 +59,7 @@ def fig1():
         for b in bp["boxes"]: b.set_facecolor("#b6d5f8")
         for i, x in enumerate(data):
             ax.scatter(x, np.full(len(x), i + 1) + np.random.default_rng(i).uniform(-0.18, 0.18, len(x)), s=2, color="#1b64be", alpha=0.35, linewidths=0)
-        ax.set_yticks(range(1, len(order) + 1)); ax.set_yticklabels([f"{short(c, 30)} (n={len(x)})" for c, x in zip(order, data)], fontsize=5.5)
+        ax.set_yticks(range(1, len(order) + 1)); ax.set_yticklabels([f"{short(c, 40)} (n={len(x)})" for c, x in zip(order, data)], fontsize=5.5)
         ss_b = ((g.transform("mean") - d.age.mean()) ** 2).sum(); ss_t = ((d.age - d.age.mean()) ** 2).sum(); eta[t] = ss_b / ss_t
         ax.set_title(f"{TNAME[t]}: {len(d)} donors, {d.collection_name.nunique()} collections\ncollection η² for age = {eta[t]:.2f}", fontsize=7.5)
         ax.set_xlabel("Donor age (years)"); ax.grid(axis="y", visible=False)
@@ -100,10 +100,11 @@ def fig3():
         ax.barh(y + 0.2, r1, height=0.36, color=[FAM_COL[FFAM[f]] for f in feats], label="R² (donor 5-fold)")
         ax.barh(y - 0.2, sk, height=0.36, color=[FAM_COL[FFAM[f]] for f in feats], alpha=0.45, hatch="////", edgecolor=SURF, linewidth=0, label="Skill vs B0 (LOCO)")
         ax.axvline(b0, color=FAM_COL["prior"], linestyle="--", linewidth=1.2)
-        ax.text(b0, len(feats) - 0.4, f" B0 R²={b0:.2f}", color=TEXT2, fontsize=6, va="bottom")
+        ax.text(b0, -0.85, f" B0 R²={b0:.2f}", color=TEXT2, fontsize=6, va="center"); ax.set_ylim(-1.25, len(feats) - 0.45)
         ax.axvline(0, color=TEXT2, linewidth=0.6); ax.set_yticks(y); ax.set_yticklabels([FNAME[f] for f in feats]); ax.set_title(TNAME[t])
         ax.set_xlabel("R²  /  skill score"); ax.grid(axis="y", visible=False); ax.set_xlim(-1.0, 0.85)
-    axes[0].legend(loc="lower left", fontsize=6); fig.tight_layout(); save(fig, "fig3_dataset_identity")
+    h, l = axes[0].get_legend_handles_labels(); fig.legend(h, l, loc="lower center", ncol=2, fontsize=7, frameon=False, bbox_to_anchor=(0.5, -0.01))
+    fig.tight_layout(rect=(0, 0.07, 1, 1)); save(fig, "fig3_dataset_identity")
 
 # ---------------------------------------------------------------- Fig 4: forest plot (primary endpoint)
 def fig4():
@@ -149,10 +150,10 @@ def fig5():
             ax.bar(x, s["mean"], width=w * 0.92, color=FAM_COL[FFAM[f]], alpha=1.0 if FFAM[f] != "baseline" else 0.75)
             ax.errorbar(x, s["mean"], yerr=s["std"], fmt="none", ecolor=TEXT2, elinewidth=0.6, capsize=0)
             for xi, v in zip(x, s["mean"]):
-                if np.isfinite(v): ax.text(xi, -0.04, FNAME[f].split()[0][:6], rotation=90, fontsize=4.5, ha="center", va="top", color=TEXT2)
+                if np.isfinite(v): ax.text(xi, -0.04, {"scvi": "scVI", "tf_sapiens": "TF-S", "tf_exemplar": "TF-E", "hvg": "HVG", "composition": "Comp.", "qc": "QC"}[f], rotation=90, fontsize=5.5, ha="center", va="top", color=TEXT2)
         n = d.groupby("collection").n.first()
         ax.set_xticks(np.arange(len(cols))); ax.set_xticklabels([f"{short(c, 26)}\n(n={n[c]})" for c in cols], fontsize=5.5)
-        ax.tick_params(axis="x", pad=22); ax.set_ylim(-0.05, 0.95); ax.set_ylabel("Within-collection ρ (5-fold CV)")
+        ax.tick_params(axis="x", pad=22, length=0); ax.set_ylim(-0.05, 0.95); ax.set_ylabel("Within-collection ρ (5-fold CV)")
         ax.set_title({"blood": "Blood", "brain": "Brain (cortex)", "lung": "Lung"}[ts[0]]); ax.grid(axis="x", visible=False)
         if ts != ["blood"]: ax.set_ylabel("")
     fam_legend(axes[0], loc="upper right"); fig.tight_layout(); save(fig, "fig5_within_collection")
@@ -195,7 +196,10 @@ def fig6():
     ax.set_xscale("log"); ax.xaxis.set_major_locator(FixedLocator([25, 50, 100, 200, 400, 800])); ax.xaxis.set_major_formatter(FixedFormatter(["25", "50", "100", "200", "400", "800"]))
     ax.xaxis.set_minor_locator(NullLocator()); ax.xaxis.set_minor_formatter(NullFormatter())
     ax.set_xlabel("Training donors (LOCO)"); ax.set_ylabel("Within-collection ρ"); ax.set_title("b  Data efficiency", loc="left"); ax.set_ylim(-0.3, 0.7)
-    ax.legend(fontsize=5.5, ncol=2, loc="lower right", title="solid: blood   dashed: brain", title_fontsize=5.5)
+    from matplotlib.lines import Line2D as _L
+    hh, ll = ax.get_legend_handles_labels()
+    hh += [_L([], [], color=TEXT2, ls="-", lw=1.2), _L([], [], color=TEXT2, ls="--", lw=1.2)]; ll += ["blood", "brain"]
+    ax.legend(hh, ll, fontsize=6, ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.24), frameon=False)
     fig.tight_layout(); save(fig, "fig6_transfer_learning")
 
 if __name__ == "__main__":
