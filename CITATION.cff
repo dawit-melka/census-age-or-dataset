@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the preprint and this repository."
+title: "Age or dataset? Collection-held-out evaluation of donor-age signal in single-cell atlas embeddings"
+type: software
+authors:
+  - family-names: Melka
+    given-names: Dawit
+    affiliation: Rejuve.bio
+repository-code: "https://github.com/dawit-melka/census-age-or-dataset"
+keywords:
+  - aging clock
+  - single-cell foundation models
+  - CELLxGENE Census
+  - benchmark
